@@ -245,6 +245,16 @@
   .notice strong{color:var(--amber)}
   ul.clean{margin:10px 0 0; padding-left:20px; display:grid; gap:7px}
   ul.clean li::marker{color:var(--amber)}
+  .save-status{display:flex; align-items:center; gap:8px; margin-top:14px; font-size:.88rem; font-weight:700; color:var(--ok)}
+  .save-status::before{content:""; width:9px; height:9px; border-radius:50%; background:var(--ok); flex:none}
+  .save-status.warn{color:var(--danger)} .save-status.warn::before{background:var(--danger)}
+  .resume-line{margin-top:8px; color:var(--muted); font-size:.92rem}
+  .btn-danger{background:transparent; color:var(--danger); border:1.5px solid var(--danger)}
+  .btn-danger-solid{background:var(--danger); color:#fff}
+  .confirm-box{display:none; margin-top:14px; border:1px solid var(--danger); border-radius:14px; padding:16px}
+  .confirm-box.show{display:block}
+  .confirm-box .row{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
+  .gov-card{margin-bottom:16px}
   footer{padding:34px 0 10px; color:var(--muted); font-size:.9rem}
   .toast{
     position:fixed; left:50%; transform:translate(-50%, 20px); bottom:calc(92px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
@@ -269,7 +279,7 @@
       <button data-nav="criar">Criar</button>
       <button data-nav="cuidado">Cuidado</button>
     </nav>
-    <div class="points-pill" title="Pontos da jornada nesta sessão">
+    <div class="points-pill" title="Pontos da jornada, salvos neste aparelho">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.2 6.7.6-5 4.4 1.5 6.5L12 16.2 6.2 19.7 7.7 13.2l-5-4.4 6.7-.6z"/></svg>
       <span id="pointsTop">0</span> pts
     </div>
@@ -311,10 +321,12 @@
           <span class="progress-num" id="pointsBig">0</span>
           <span class="muted">pontos · <span id="screensDone">0</span> telas concluídas</span>
         </div>
-        <div class="bar" aria-hidden="true"><div id="progressBar"></div></div>
+        <div class="bar" role="progressbar" aria-label="Progresso da jornada" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBarWrap"><div id="progressBar"></div></div>
         <p class="muted small" id="progressText">Nenhuma tela concluída ainda. A primeira leva cerca de 3 minutos.</p>
         <div class="badges" id="badges"></div>
-        <p class="muted small" style="margin-top:16px">Os pontos são só um incentivo de constância — não medem saúde, não comparam você com ninguém e valem apenas nesta sessão.</p>
+        <p class="save-status" id="saveStatus">Seu progresso é salvo automaticamente neste aparelho.</p>
+        <p class="resume-line" id="resumeInfo"></p>
+        <p class="muted small" style="margin-top:12px">Os pontos são só um incentivo de constância — não medem saúde e não comparam você com ninguém. Progresso, reflexões e check-in ficam <strong>só neste aparelho</strong>: sem conta, sem servidor, sem coleta. Para apagar ou fazer backup, veja a aba <strong>Cuidado</strong>.</p>
       </div>
     </div>
   </section>
@@ -375,6 +387,18 @@
       <div><strong>4 · Tipos de tela</strong><p>Conteúdo, reflexão, exercício prático ou check-in.</p></div>
     </div>
 
+    <div class="card gov-card">
+      <h3 class="serif" style="font-size:1.3rem">Governança do conteúdo</h3>
+      <p class="muted small" style="margin-top:6px">Todo módulo novo nasce como <strong>rascunho para revisão</strong> e só vira oficial depois de passar por esta checagem — é o que separa psicoeducação de promessa clínica:</p>
+      <ul class="clean">
+        <li><strong>Revisão profissional:</strong> leitura e aprovação de um psicólogo antes de publicar.</li>
+        <li><strong>Linguagem não diagnóstica:</strong> nenhum texto conclui transtorno, promete cura ou substitui terapia.</li>
+        <li><strong>Sinais e encaminhamento:</strong> conteúdo sensível aponta quando buscar ajuda e mantém o CVV 188 visível.</li>
+        <li><strong>Versionamento:</strong> alterações relevantes geram nova versão do conteúdo; o progresso de quem já usa é preservado na atualização.</li>
+        <li><strong>Privacidade por desenho:</strong> nada do que a pessoa escreve sai do aparelho dela; backup só por exportação manual.</li>
+      </ul>
+    </div>
+
     <div class="grid grid-2">
       <div class="card">
         <h3 class="serif" style="font-size:1.3rem; margin-bottom:14px">Novo módulo</h3>
@@ -422,14 +446,14 @@
         </div>
 
         <div class="card">
-          <h3 class="serif" style="font-size:1.3rem; margin-bottom:6px">Exportar / importar a estrutura</h3>
-          <p class="muted small" style="margin-bottom:12px">As alterações valem nesta sessão. Exporte o JSON para guardar ou enviar a quem for revisar e publicar os módulos.</p>
+          <h3 class="serif" style="font-size:1.3rem; margin-bottom:6px">Backup: exportar / importar</h3>
+          <p class="muted small" style="margin-bottom:12px">Módulos criados e telas adicionadas ficam salvos neste aparelho. O backup em JSON guarda a estrutura <strong>e o progresso</strong> — use para trocar de aparelho ou enviar a quem for revisar e publicar. Importar substitui a estrutura atual neste aparelho (apagar os dados na aba Cuidado restaura os módulos oficiais).</p>
           <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px">
-            <button class="btn btn-ghost" id="btnExport">Baixar JSON</button>
-            <button class="btn btn-ghost" id="btnCopy">Copiar JSON</button>
+            <button class="btn btn-ghost" id="btnExport">Baixar backup JSON</button>
+            <button class="btn btn-ghost" id="btnCopy">Copiar backup JSON</button>
           </div>
-          <label for="importBox" style="font-weight:700; font-size:.94rem; display:block; margin-bottom:6px">Importar estrutura (cole o JSON)</label>
-          <textarea class="export-box" id="importBox" placeholder='[{"titulo":"...","tema":"...","etapa":"Reconhecer","descricao":"...","telas":[...]}]'></textarea>
+          <label for="importBox" style="font-weight:700; font-size:.94rem; display:block; margin-bottom:6px">Importar backup ou estrutura (cole o JSON)</label>
+          <textarea class="export-box" id="importBox" placeholder='Backup exportado daqui, ou [{"titulo":"...","tema":"...","etapa":"Reconhecer","descricao":"...","telas":[...]}]'></textarea>
           <button class="btn btn-primary" id="btnImport" style="margin-top:10px">Importar e substituir</button>
         </div>
       </div>
@@ -470,6 +494,28 @@
           <li>Pensamentos de se machucar — nesses casos, não espere a jornada.</li>
         </ul>
       </div>
+      <div class="card">
+        <h3 class="serif" style="font-size:1.3rem">Seus dados neste aparelho</h3>
+        <p class="save-status" id="saveStatus2">Seu progresso é salvo automaticamente neste aparelho.</p>
+        <ul class="clean">
+          <li><strong>O que fica salvo:</strong> telas concluídas, pontos, reflexões escritas, check-in do dia e módulos/telas que você criar — tudo no armazenamento local do navegador, neste aparelho.</li>
+          <li><strong>O que não acontece:</strong> sem conta, sem servidor e sem coleta. Ninguém recebe o que você escreve; fechar e reabrir retoma de onde você parou.</li>
+          <li><strong>Aparelho compartilhado:</strong> quem usa o mesmo navegador pode ver seu progresso e reflexões. Nesse caso, exporte um backup e apague os dados ao terminar.</li>
+          <li><strong>Backup manual:</strong> o JSON exportado é a única cópia fora daqui — guarde-o como guardaria um diário.</li>
+        </ul>
+        <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:16px">
+          <button class="btn btn-ghost" id="btnExport2">Baixar backup JSON</button>
+          <button class="btn btn-danger" id="btnErase">Apagar dados salvos</button>
+        </div>
+        <div class="confirm-box" id="eraseConfirm" role="alertdialog" aria-labelledby="eraseTitle">
+          <strong id="eraseTitle">Apagar tudo deste aparelho?</strong>
+          <p class="muted small" style="margin-top:6px">Progresso, pontos, reflexões, check-in e módulos criados serão removidos e os módulos oficiais serão restaurados. Não há como desfazer — se quiser guardar, baixe o backup antes.</p>
+          <div class="row">
+            <button class="btn btn-danger-solid" id="btnEraseYes">Sim, apagar tudo</button>
+            <button class="btn btn-ghost" id="btnEraseNo">Cancelar</button>
+          </div>
+        </div>
+      </div>
       <div class="notice">
         <strong>Se você está em sofrimento agora</strong>
         <p style="margin-top:8px">Ligue para o <strong>CVV — 188</strong> (Centro de Valorização da Vida): gratuito, sigiloso, 24 horas, em todo o Brasil. Em emergência, <strong>192</strong> (SAMU) ou o pronto-socorro mais próximo. Pedir ajuda é parte da verdade, não o oposto dela.</p>
@@ -478,7 +524,7 @@
   </section>
 
   <footer>
-    <p>VERDADE · autoconhecimento e psicoeducação sobre estresse ocupacional. Conteúdo em construção, para revisão por psicólogos. Em sofrimento intenso, ligue <strong>188</strong> (CVV).</p>
+    <p>VERDADE · autoconhecimento e psicoeducação sobre estresse ocupacional. Conteúdo em construção, para revisão por psicólogos. Seu progresso fica salvo só neste aparelho, sem conta e sem coleta. Em sofrimento intenso, ligue <strong>188</strong> (CVV).</p>
   </footer>
 </main>
 
@@ -606,12 +652,28 @@ var MODULES = [
   }
 ];
 
-/* ================= estado (só nesta sessão) ================= */
+/* ================= estado + persistência local (degrau 1) =================
+   Sem conta, sem servidor, sem coleta: progresso, pontos, reflexões,
+   check-in do dia e conteúdo criado ficam no localStorage deste aparelho.
+   O esquema é versionado; ao publicar conteúdo oficial novo, basta subir
+   CONTEUDO_VERSAO — módulos oficiais são atualizados e o progresso e os
+   rascunhos da pessoa são preservados na migração. */
+var CONTEUDO_VERSAO = 2;
+var STORAGE_KEY = "verdade:degrau1:v1";
+var MODULOS_OFICIAIS = JSON.parse(JSON.stringify(MODULES));
+var IDS_OFICIAIS = {};
+MODULOS_OFICIAIS.forEach(function(m){ IDS_OFICIAIS[m.id] = true; });
+var estruturaImportada = false;
+var armazenamentoOk = true;
+var ultimoSalvamento = null;
+
 var state = {
   pontos: 0,
   concluidas: {},        /* "moduloId:indice" -> true */
   reflexoes: {},         /* "moduloId:indice" -> texto */
   checkin: {},
+  checkinData: null,     /* check-in só vale para o dia em que foi feito */
+  ultimaPosicao: null,   /* { modulo, tela } para retomar de onde parou */
   filtro: "Todas",
   moduloAtual: null,
   telaAtual: 0
@@ -644,6 +706,174 @@ function toast(msg){
   toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 3200);
 }
 
+function hojeISO(){
+  var d = new Date();
+  return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+}
+function serializarTela(t){
+  var o = { tipo:t.tipo, titulo:t.titulo, texto:t.texto };
+  if (t.prompt) o.prompt = t.prompt;
+  if (t.respiracao) o.respiracao = true;
+  if (t.extra) o.extra = true;
+  return o;
+}
+function serializarModulo(m){
+  return { id:m.id, titulo:m.titulo, tema:m.tema, etapa:m.etapa, descricao:m.descricao,
+           telas: m.telas.map(serializarTela) };
+}
+function sanitizarModulos(dados){
+  if (!Array.isArray(dados) || !dados.length) throw new Error("formato");
+  var usados = {};
+  return dados.map(function(m){
+    if (!m || !m.titulo || !Array.isArray(m.telas) || !m.telas.length) throw new Error("formato");
+    var base = slug(String(m.id || m.titulo)), id = base, n = 2;
+    while (usados[id]) { id = base + "-" + n; n++; }
+    usados[id] = true;
+    return {
+      id: id,
+      titulo: String(m.titulo),
+      tema: String(m.tema || "Tema livre"),
+      etapa: ETAPAS.some(function(e){ return e.nome === m.etapa; }) ? m.etapa : "Reconhecer",
+      descricao: String(m.descricao || ""),
+      telas: m.telas.map(function(t){
+        return {
+          tipo: ["Conteúdo","Reflexão","Exercício","Check-in"].indexOf(t.tipo) >= 0 ? t.tipo : "Conteúdo",
+          titulo: String(t.titulo || "Tela sem título"),
+          texto: String(t.texto || ""),
+          prompt: t.prompt ? String(t.prompt) : undefined,
+          respiracao: !!t.respiracao,
+          extra: !!t.extra
+        };
+      })
+    };
+  });
+}
+function podarProgresso(){
+  var validas = {};
+  MODULES.forEach(function(m){
+    m.telas.forEach(function(_, i){ validas[m.id + ":" + i] = true; });
+  });
+  Object.keys(state.concluidas).forEach(function(k){ if (!validas[k]) delete state.concluidas[k]; });
+  Object.keys(state.reflexoes).forEach(function(k){ if (!validas[k]) delete state.reflexoes[k]; });
+  /* pontos derivados das telas concluídas: nunca dessincronizam */
+  state.pontos = totalConcluidas() * 10;
+  if (state.ultimaPosicao) {
+    var m = acharModulo(state.ultimaPosicao.modulo);
+    if (!m || !m.telas[state.ultimaPosicao.tela]) state.ultimaPosicao = null;
+  }
+}
+function atualizarStatusSalvamento(){
+  var texto, warn = false;
+  if (!armazenamentoOk) {
+    texto = "Não foi possível salvar neste navegador (modo privado?). Exporte um backup para não perder o progresso.";
+    warn = true;
+  } else if (ultimoSalvamento) {
+    var h = ("0" + ultimoSalvamento.getHours()).slice(-2), min = ("0" + ultimoSalvamento.getMinutes()).slice(-2);
+    texto = "Salvo neste aparelho às " + h + ":" + min + " · sem conta, sem servidor.";
+  } else {
+    texto = "Seu progresso é salvo automaticamente neste aparelho.";
+  }
+  ["saveStatus", "saveStatus2"].forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) { el.textContent = texto; el.classList.toggle("warn", warn); }
+  });
+}
+function salvar(){
+  try {
+    var telasExtras = {};
+    MODULES.forEach(function(m){
+      if (IDS_OFICIAIS[m.id]) {
+        var extras = m.telas.filter(function(t){ return t.extra; }).map(serializarTela);
+        if (extras.length) telasExtras[m.id] = extras;
+      }
+    });
+    var dados = {
+      app: "VERDADE", esquema: 1, conteudoVersao: CONTEUDO_VERSAO,
+      atualizadoEm: new Date().toISOString(),
+      progresso: {
+        concluidas: state.concluidas, reflexoes: state.reflexoes,
+        checkin: state.checkin, checkinData: state.checkinData,
+        ultimaPosicao: state.ultimaPosicao
+      },
+      estrutura: estruturaImportada
+        ? { importada: true, modulos: MODULES.map(serializarModulo) }
+        : { importada: false,
+            modulosExtras: MODULES.filter(function(m){ return !IDS_OFICIAIS[m.id]; }).map(serializarModulo),
+            telasExtras: telasExtras }
+    };
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(dados));
+    armazenamentoOk = true;
+    ultimoSalvamento = new Date();
+  } catch (e) {
+    armazenamentoOk = false;
+  }
+  atualizarStatusSalvamento();
+}
+var salvarTimer = null;
+function salvarLogo(){ /* reflexões: salva com leve atraso enquanto digita */
+  clearTimeout(salvarTimer);
+  salvarTimer = setTimeout(salvar, 400);
+}
+function carregar(){
+  MODULES = JSON.parse(JSON.stringify(MODULOS_OFICIAIS));
+  estruturaImportada = false;
+  var bruto = null;
+  try { bruto = localStorage.getItem(STORAGE_KEY); }
+  catch (e) { armazenamentoOk = false; }
+  if (!bruto) { atualizarStatusSalvamento(); return; }
+  try {
+    var dados = JSON.parse(bruto);
+    if (!dados || dados.app !== "VERDADE") return;
+    var est = dados.estrutura || {};
+    if (est.importada && Array.isArray(est.modulos)) {
+      MODULES = sanitizarModulos(est.modulos);
+      estruturaImportada = true;
+    } else {
+      if (est.telasExtras) Object.keys(est.telasExtras).forEach(function(id){
+        var m = acharModulo(id);
+        if (m && Array.isArray(est.telasExtras[id])) {
+          sanitizarModulos([{ titulo: m.titulo, telas: est.telasExtras[id] }])[0].telas.forEach(function(t){
+            t.extra = true; m.telas.push(t);
+          });
+        }
+      });
+      if (Array.isArray(est.modulosExtras) && est.modulosExtras.length) {
+        sanitizarModulos(est.modulosExtras).forEach(function(m){
+          if (!acharModulo(m.id)) MODULES.push(m);
+        });
+      }
+    }
+    var pr = dados.progresso || {};
+    state.concluidas = (pr.concluidas && typeof pr.concluidas === "object") ? pr.concluidas : {};
+    state.reflexoes = (pr.reflexoes && typeof pr.reflexoes === "object") ? pr.reflexoes : {};
+    /* check-in de outro dia não vira "check-in de hoje" */
+    if (pr.checkinData === hojeISO() && pr.checkin) {
+      state.checkin = pr.checkin; state.checkinData = pr.checkinData;
+    }
+    state.ultimaPosicao = pr.ultimaPosicao || null;
+    podarProgresso();
+    if (dados.atualizadoEm) ultimoSalvamento = new Date(dados.atualizadoEm);
+  } catch (e) { /* dado corrompido: começa limpo, sem travar o app */ }
+  atualizarStatusSalvamento();
+}
+function apagarDados(){
+  try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+  state.concluidas = {}; state.reflexoes = {}; state.checkin = {};
+  state.checkinData = null; state.ultimaPosicao = null; state.pontos = 0;
+  MODULES = JSON.parse(JSON.stringify(MODULOS_OFICIAIS));
+  estruturaImportada = false; ultimoSalvamento = null;
+  renderCheckin(); atualizarTudo();
+  $("#suggestion").classList.remove("show");
+  $("#checkinBtn").disabled = true;
+  mostrar("inicio");
+  toast("Dados apagados deste aparelho. Jornada zerada, módulos oficiais restaurados.");
+}
+/* outra aba do mesmo aparelho salvou: sincroniza sem recarregar */
+window.addEventListener("storage", function(ev){
+  if (ev.key !== STORAGE_KEY) return;
+  carregar(); renderCheckin(); atualizarTudo();
+});
+
 /* ================= navegação ================= */
 var VIEWS = ["inicio","jornada","modulos","modulo","player","criar","cuidado"];
 function mostrar(view){
@@ -669,7 +899,9 @@ function renderProgresso(){
   $("#pointsBig").textContent = state.pontos;
   var done = totalConcluidas(), total = totalTelas();
   $("#screensDone").textContent = done;
-  $("#progressBar").style.width = (total ? Math.round(done / total * 100) : 0) + "%";
+  var pct = total ? Math.round(done / total * 100) : 0;
+  $("#progressBar").style.width = pct + "%";
+  $("#progressBarWrap").setAttribute("aria-valuenow", pct);
   $("#progressText").textContent = done === 0
     ? "Nenhuma tela concluída ainda. A primeira leva cerca de 3 minutos."
     : done + " de " + total + " telas concluídas (" + Math.round(done / total * 100) + "% da estrutura atual).";
@@ -677,7 +909,15 @@ function renderProgresso(){
     var earned = b.teste();
     return '<span class="badge' + (earned ? " earned" : "") + '">' + (earned ? "✓ " : "") + esc(b.nome) + "</span>";
   }).join("");
-  $("#ctaContinue").textContent = done === 0 ? "Começar a jornada" : "Continuar a jornada";
+  $("#ctaContinue").textContent = done === 0 ? "Começar a jornada" : "Continuar de onde parei";
+  var ret = $("#resumeInfo");
+  if (ret) {
+    if (state.ultimaPosicao && done > 0) {
+      var mp = acharModulo(state.ultimaPosicao.modulo);
+      ret.textContent = mp ? "Você parou em “" + mp.titulo + "”, tela " + (state.ultimaPosicao.tela + 1) + " de " + mp.telas.length + "." : "";
+    } else ret.textContent = "";
+  }
+  atualizarStatusSalvamento();
 }
 
 /* ================= check-in ================= */
@@ -698,6 +938,8 @@ function renderCheckin(){
   document.querySelectorAll("[data-checkin]").forEach(function(b){
     b.addEventListener("click", function(){
       state.checkin[b.getAttribute("data-checkin")] = Number(b.getAttribute("data-valor"));
+      state.checkinData = hojeISO();
+      salvar();
       renderCheckin();
       $("#checkinBtn").disabled = CHECKIN.some(function(c){ return !state.checkin[c.id]; });
     });
@@ -786,6 +1028,7 @@ function abrirModulo(id){
     '<p class="muted" style="margin-top:8px; max-width:40rem">' + esc(m.descricao) + "</p>" +
     '<p class="small muted" style="margin-top:10px">' + m.telas.length + " telas · cerca de " + (m.telas.length * 3) +
     " minutos · " + done + " concluída" + (done === 1 ? "" : "s") + "</p>" +
+    acaoDoModulo(m) +
     '<div class="screen-list">' + m.telas.map(function(t, i){
       var ok = state.concluidas[m.id + ":" + i];
       return '<button type="button" class="screen-item' + (ok ? " done" : "") + '" data-tela="' + i + '">' +
@@ -795,7 +1038,27 @@ function abrirModulo(id){
   document.querySelectorAll("[data-tela]").forEach(function(b){
     b.addEventListener("click", function(){ abrirTela(Number(b.getAttribute("data-tela"))); });
   });
+  var btnCont = document.querySelector("[data-continuar]");
+  if (btnCont) btnCont.addEventListener("click", function(){ abrirTela(Number(btnCont.getAttribute("data-continuar"))); });
+  var btnProx = document.querySelector("[data-proximo]");
+  if (btnProx) btnProx.addEventListener("click", function(){ abrirModulo(btnProx.getAttribute("data-proximo")); });
   mostrar("modulo");
+}
+
+function acaoDoModulo(m){
+  var proxima = -1;
+  for (var i = 0; i < m.telas.length; i++) if (!state.concluidas[m.id + ":" + i]) { proxima = i; break; }
+  if (proxima > 0)
+    return '<p style="margin-top:14px"><button class="btn btn-primary" data-continuar="' + proxima + '">Continuar da tela ' + (proxima + 1) + "</button></p>";
+  if (proxima === -1) {
+    var idx = MODULES.indexOf(m), seguinte = null;
+    for (var j = idx + 1; j < MODULES.length; j++) if (!moduloCompleto(MODULES[j])) { seguinte = MODULES[j]; break; }
+    if (!seguinte) for (var k = 0; k < idx; k++) if (!moduloCompleto(MODULES[k])) { seguinte = MODULES[k]; break; }
+    return '<p class="muted" style="margin-top:14px">Módulo completo. ✓</p>' + (seguinte
+      ? '<p style="margin-top:10px"><button class="btn btn-primary" data-proximo="' + esc(seguinte.id) + '">Próximo módulo: ' + esc(seguinte.titulo) + " →</button></p>"
+      : '<p class="muted" style="margin-top:6px">Você concluiu todos os módulos atuais. Novos temas chegam com a revisão dos psicólogos.</p>');
+  }
+  return "";
 }
 
 /* ================= player ================= */
@@ -808,6 +1071,8 @@ function abrirTela(i){
   if (!m || !m.telas[i]) return;
   pararRespiracao();
   state.telaAtual = i;
+  state.ultimaPosicao = { modulo: m.id, tela: i };
+  salvar();
   var t = m.telas[i];
   $("#playerDots").innerHTML = m.telas.map(function(_, j){
     var cls = j === i ? "on" : (state.concluidas[m.id + ":" + j] ? "done" : "");
@@ -819,7 +1084,7 @@ function abrirTela(i){
     '<p class="body">' + esc(t.texto) + "</p>";
   if (t.tipo === "Reflexão") {
     html += '<p class="body" style="margin-top:14px; font-weight:600">' + esc(t.prompt || "O que isso desperta em você?") + "</p>" +
-      '<textarea id="reflexaoTexto" placeholder="Escreva aqui, só para você, nesta sessão...">' +
+      '<textarea id="reflexaoTexto" placeholder="Escreva aqui, só para você. Fica salvo neste aparelho...">' +
       esc(state.reflexoes[m.id + ":" + i] || "") + "</textarea>";
   }
   if (t.respiracao) {
@@ -828,7 +1093,7 @@ function abrirTela(i){
   }
   $("#playerBody").innerHTML = html;
   var ta = document.getElementById("reflexaoTexto");
-  if (ta) ta.addEventListener("input", function(){ state.reflexoes[m.id + ":" + i] = ta.value; });
+  if (ta) ta.addEventListener("input", function(){ state.reflexoes[m.id + ":" + i] = ta.value; salvarLogo(); });
   var bb = document.getElementById("breathBtn");
   if (bb) bb.addEventListener("click", alternarRespiracao);
   $("#playerPrev").disabled = i === 0;
@@ -871,7 +1136,8 @@ $("#playerNext").addEventListener("click", function(){
   var chave = m.id + ":" + state.telaAtual;
   if (!state.concluidas[chave]) {
     state.concluidas[chave] = true;
-    state.pontos += 10;
+    state.pontos = totalConcluidas() * 10;
+    salvar();
     renderProgresso();
     toast(moduloCompleto(m) ? "Módulo completo. +10 pontos." : "Tela concluída. +10 pontos.");
   }
@@ -880,6 +1146,11 @@ $("#playerNext").addEventListener("click", function(){
   else { renderModulos(); renderJornada(); abrirModulo(m.id); }
 });
 $("#ctaContinue").addEventListener("click", function(){
+  if (state.ultimaPosicao && !state.concluidas[state.ultimaPosicao.modulo + ":" + state.ultimaPosicao.tela]) {
+    state.moduloAtual = state.ultimaPosicao.modulo;
+    abrirTela(state.ultimaPosicao.tela);
+    return;
+  }
   for (var i = 0; i < MODULES.length; i++) {
     var m = MODULES[i];
     for (var j = 0; j < m.telas.length; j++) {
@@ -927,6 +1198,7 @@ $("#formModule").addEventListener("submit", function(ev){
     }]
   };
   MODULES.push(novo);
+  salvar();
   ev.target.reset();
   atualizarTudo();
   toast("Módulo “" + titulo + "” adicionado como rascunho para revisão.");
@@ -939,35 +1211,40 @@ $("#formScreen").addEventListener("submit", function(ev){
   m.telas.push({
     tipo: $("#fsTipo").value,
     titulo: $("#fsTitulo").value.trim(),
-    texto: $("#fsTexto").value.trim()
+    texto: $("#fsTexto").value.trim(),
+    extra: true
   });
+  salvar();
   ev.target.reset();
   atualizarTudo();
   toast("Tela adicionada ao módulo “" + m.titulo + "”.");
   abrirModulo(m.id);
 });
 
-/* exportar / importar */
+/* exportar / importar: backup manual (estrutura + progresso) */
 function estruturaJSON(){
-  return JSON.stringify(MODULES.map(function(m){
-    return { id:m.id, titulo:m.titulo, tema:m.tema, etapa:m.etapa, descricao:m.descricao,
-      telas: m.telas.map(function(t){
-        var o = { tipo:t.tipo, titulo:t.titulo, texto:t.texto };
-        if (t.prompt) o.prompt = t.prompt;
-        if (t.respiracao) o.respiracao = true;
-        return o;
-      }) };
-  }), null, 2);
+  return JSON.stringify({
+    app: "VERDADE", tipo: "backup", esquema: 1, conteudoVersao: CONTEUDO_VERSAO,
+    exportadoEm: new Date().toISOString(),
+    modulos: MODULES.map(serializarModulo),
+    progresso: {
+      concluidas: state.concluidas, reflexoes: state.reflexoes,
+      checkin: state.checkin, checkinData: state.checkinData,
+      ultimaPosicao: state.ultimaPosicao
+    }
+  }, null, 2);
 }
-$("#btnExport").addEventListener("click", function(){
+function baixarBackup(){
   var blob = new Blob([estruturaJSON()], { type: "application/json" });
   var a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
-  a.download = "verdade-modulos.json";
+  a.download = "verdade-backup.json";
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
-  toast("Estrutura exportada em JSON.");
-});
+  toast("Backup exportado: estrutura e progresso em JSON. Guarde como um diário.");
+}
+$("#btnExport").addEventListener("click", baixarBackup);
+$("#btnExport2").addEventListener("click", baixarBackup);
 $("#btnCopy").addEventListener("click", function(){
   var texto = estruturaJSON();
   function ok(){ toast("JSON copiado. Cole onde quiser guardar ou enviar."); }
@@ -981,46 +1258,55 @@ $("#btnCopy").addEventListener("click", function(){
 });
 $("#btnImport").addEventListener("click", function(){
   var bruto = $("#importBox").value.trim();
-  if (!bruto) { toast("Cole o JSON da estrutura antes de importar."); return; }
+  if (!bruto) { toast("Cole o JSON do backup ou da estrutura antes de importar."); return; }
   try {
     var dados = JSON.parse(bruto);
-    if (!Array.isArray(dados) || !dados.length) throw new Error("formato");
-    var usados = {};
-    var limpos = dados.map(function(m){
-      if (!m || !m.titulo || !Array.isArray(m.telas) || !m.telas.length) throw new Error("formato");
-      var base = slug(String(m.id || m.titulo)), id = base, n = 2;
-      while (usados[id]) { id = base + "-" + n; n++; }
-      usados[id] = true;
-      return {
-        id: id,
-        titulo: String(m.titulo),
-        tema: String(m.tema || "Tema livre"),
-        etapa: ETAPAS.some(function(e){ return e.nome === m.etapa; }) ? m.etapa : "Reconhecer",
-        descricao: String(m.descricao || ""),
-        telas: m.telas.map(function(t){
-          return {
-            tipo: ["Conteúdo","Reflexão","Exercício","Check-in"].indexOf(t.tipo) >= 0 ? t.tipo : "Conteúdo",
-            titulo: String(t.titulo || "Tela sem título"),
-            texto: String(t.texto || ""),
-            prompt: t.prompt ? String(t.prompt) : undefined,
-            respiracao: !!t.respiracao
-          };
-        })
-      };
-    });
+    var listaModulos = Array.isArray(dados) ? dados : dados.modulos;
+    var limpos = sanitizarModulos(listaModulos);
     MODULES = limpos;
-    state.concluidas = {}; state.pontos = 0; state.reflexoes = {};
+    estruturaImportada = true;
+    var pr = (!Array.isArray(dados) && dados.progresso) ? dados.progresso : null;
+    if (pr) {
+      state.concluidas = pr.concluidas || {};
+      state.reflexoes = pr.reflexoes || {};
+      state.checkin = (pr.checkinData === hojeISO() && pr.checkin) ? pr.checkin : {};
+      state.checkinData = state.checkin && Object.keys(state.checkin).length ? pr.checkinData : null;
+      state.ultimaPosicao = pr.ultimaPosicao || null;
+    } else {
+      state.concluidas = {}; state.reflexoes = {}; state.ultimaPosicao = null;
+    }
+    podarProgresso();
+    salvar();
     atualizarTudo();
-    toast(limpos.length + " módulo(s) importado(s). Progresso reiniciado para a nova estrutura.");
+    toast(pr
+      ? "Backup importado: " + limpos.length + " módulo(s) e seu progresso restaurados neste aparelho."
+      : limpos.length + " módulo(s) importado(s). Progresso reiniciado para a nova estrutura.");
     mostrar("modulos");
   } catch (e) {
-    toast("Não consegui importar: confira se o JSON segue o formato exportado.");
+    toast("Não consegui importar: confira se o JSON é um backup ou estrutura exportada daqui.");
   }
 });
 
+/* apagar dados salvos (confirmação em duas etapas, na própria página) */
+$("#btnErase").addEventListener("click", function(){
+  $("#eraseConfirm").classList.add("show");
+  $("#btnEraseYes").focus();
+});
+$("#btnEraseNo").addEventListener("click", function(){
+  $("#eraseConfirm").classList.remove("show");
+});
+$("#btnEraseYes").addEventListener("click", function(){
+  $("#eraseConfirm").classList.remove("show");
+  apagarDados();
+});
+
 /* ================= início ================= */
+carregar();
 renderCheckin();
+if (CHECKIN.every(function(c){ return state.checkin[c.id]; })) $("#checkinBtn").disabled = false;
 atualizarTudo();
+if (totalConcluidas() > 0)
+  toast("Bem-vindo de volta. Seu progresso foi retomado neste aparelho.");
 </script>
 </body>
 </html>
