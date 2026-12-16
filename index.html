@@ -68,7 +68,7 @@
     border-top:1px solid var(--line);
     padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
   }
-  .bottomnav-in{display:grid; grid-template-columns:repeat(5,1fr); max-width:640px; margin:0 auto}
+  .bottomnav-in{display:grid; grid-template-columns:repeat(4,1fr); max-width:640px; margin:0 auto}
   .bottomnav button{
     border:0; background:transparent; color:var(--muted); font-size:.72rem; font-weight:700;
     display:flex; flex-direction:column; align-items:center; gap:2px; padding:9px 2px 7px; min-height:56px;
@@ -276,7 +276,6 @@
       <button data-nav="inicio" aria-current="page">Início</button>
       <button data-nav="jornada">Jornada</button>
       <button data-nav="modulos">Módulos</button>
-      <button data-nav="criar">Criar</button>
       <button data-nav="cuidado">Cuidado</button>
     </nav>
     <div class="points-pill" title="Pontos da jornada, salvos neste aparelho">
@@ -326,7 +325,7 @@
         <div class="badges" id="badges"></div>
         <p class="save-status" id="saveStatus">Seu progresso é salvo automaticamente neste aparelho.</p>
         <p class="resume-line" id="resumeInfo"></p>
-        <p class="muted small" style="margin-top:12px">Os pontos são só um incentivo de constância — não medem saúde e não comparam você com ninguém. Progresso, reflexões e check-in ficam <strong>só neste aparelho</strong>: sem conta, sem servidor, sem coleta. Para apagar ou fazer backup, veja a aba <strong>Cuidado</strong>.</p>
+        <p class="muted small" style="margin-top:12px">Os pontos são só um incentivo de constância — não medem saúde e não comparam você com ninguém. Progresso, reflexões e check-in ficam <strong>só neste aparelho</strong>: sem conta, sem servidor, sem coleta. Para apagar ou guardar uma cópia, veja a aba <strong>Cuidado</strong>.</p>
       </div>
     </div>
   </section>
@@ -335,11 +334,11 @@
   <section class="view" id="view-jornada">
     <div class="view-head">
       <h2>A jornada, em camadas</h2>
-      <p>O VERDADE organiza o caminho como um funil de cuidado: começa amplo, com psicoeducação para todos, e vai aprofundando — até, quando necessário, apontar para o acompanhamento profissional. Cada camada é uma etapa; cada etapa reúne módulos.</p>
+      <p>O caminho é feito em camadas: começa pelo reconhecimento dos sinais e vai aprofundando, passo a passo — até, quando necessário, apontar para o acompanhamento profissional. Cada camada é uma etapa; cada etapa reúne módulos.</p>
     </div>
     <div class="funnel" id="funnel"></div>
     <div class="notice" style="max-width:760px">
-      <strong>Por que “funil”?</strong>
+      <strong>Por que em camadas?</strong>
       <p style="margin-top:6px">Porque nem todo sofrimento pede a mesma resposta. Muita gente se beneficia de entender o estresse e ajustar hábitos; algumas pessoas precisam de escuta profissional. A jornada ajuda a perceber em que ponto você está — sem transformar o app em diagnóstico.</p>
     </div>
   </section>
@@ -347,8 +346,9 @@
   <!-- ================= MÓDULOS ================= -->
   <section class="view" id="view-modulos">
     <div class="view-head">
-      <h2>Módulos abertos</h2>
-      <p>Cada módulo trata de um tema e é feito de telas curtas: conteúdo, reflexão, exercício e check-in. A estrutura é aberta — novos temas e telas podem ser incluídos na aba <strong>Criar</strong>.</p>
+      <h2>Módulos</h2>
+      <p>Cada módulo trata de um tema e é feito de telas curtas: conteúdo, reflexão, exercício e check-in, de poucos minutos cada.</p>
+      <div class="notice" style="margin-top:14px; max-width:760px"><strong>Em construção.</strong> Os módulos abaixo são uma primeira versão e novos temas ainda estão sendo preparados. Você já pode percorrer o que está aqui — só saiba que o conteúdo ainda vai crescer e mudar.</div>
     </div>
     <div class="filters" id="filters" role="group" aria-label="Filtrar por etapa"></div>
     <div class="grid grid-3" id="moduleGrid"></div>
@@ -373,93 +373,6 @@
     </div>
   </section>
 
-  <!-- ================= CRIAR ================= -->
-  <section class="view" id="view-criar">
-    <div class="view-head">
-      <h2>Criar e expandir</h2>
-      <p>O VERDADE nasce modular: psicólogos e criadores de conteúdo incluem temas e telas sem precisar refazer o app. Monte aqui, veja funcionando na hora e exporte a estrutura.</p>
-    </div>
-
-    <div class="arch">
-      <div><strong>1 · Módulo</strong><p>Um tema com começo, meio e fim — ex.: “Limites e comunicação”.</p></div>
-      <div><strong>2 · Etapa</strong><p>Onde o módulo entra na jornada: reconhecer, nomear, compreender, regular, agir, sustentar.</p></div>
-      <div><strong>3 · Telas</strong><p>Unidades curtas de 2–4 minutos, numa sequência pensada.</p></div>
-      <div><strong>4 · Tipos de tela</strong><p>Conteúdo, reflexão, exercício prático ou check-in.</p></div>
-    </div>
-
-    <div class="card gov-card">
-      <h3 class="serif" style="font-size:1.3rem">Governança do conteúdo</h3>
-      <p class="muted small" style="margin-top:6px">Todo módulo novo nasce como <strong>rascunho para revisão</strong> e só vira oficial depois de passar por esta checagem — é o que separa psicoeducação de promessa clínica:</p>
-      <ul class="clean">
-        <li><strong>Revisão profissional:</strong> leitura e aprovação de um psicólogo antes de publicar.</li>
-        <li><strong>Linguagem não diagnóstica:</strong> nenhum texto conclui transtorno, promete cura ou substitui terapia.</li>
-        <li><strong>Sinais e encaminhamento:</strong> conteúdo sensível aponta quando buscar ajuda e mantém o CVV 188 visível.</li>
-        <li><strong>Versionamento:</strong> alterações relevantes geram nova versão do conteúdo; o progresso de quem já usa é preservado na atualização.</li>
-        <li><strong>Privacidade por desenho:</strong> nada do que a pessoa escreve sai do aparelho dela; backup só por exportação manual.</li>
-      </ul>
-    </div>
-
-    <div class="grid grid-2">
-      <div class="card">
-        <h3 class="serif" style="font-size:1.3rem; margin-bottom:14px">Novo módulo</h3>
-        <form id="formModule">
-          <div class="form-grid">
-            <div class="field"><label for="fmTitulo">Título do módulo</label>
-              <input id="fmTitulo" required maxlength="70" placeholder="Ex.: Ansiedade antes de reuniões"></div>
-            <div class="field"><label for="fmTema">Tema</label>
-              <input id="fmTema" required maxlength="50" placeholder="Ex.: Ansiedade no trabalho"></div>
-            <div class="field"><label for="fmEtapa">Etapa da jornada</label>
-              <select id="fmEtapa"></select></div>
-            <div class="field"><label for="fmTipo">Tipo da primeira tela</label>
-              <select id="fmTipo">
-                <option>Conteúdo</option><option>Reflexão</option><option>Exercício</option><option>Check-in</option>
-              </select></div>
-            <div class="field span2"><label for="fmDesc">Descrição curta</label>
-              <textarea id="fmDesc" required maxlength="220" placeholder="O que a pessoa vai entender ou praticar neste módulo?"></textarea></div>
-            <div class="field span2"><label for="fmTelaTitulo">Título da primeira tela</label>
-              <input id="fmTelaTitulo" required maxlength="80" placeholder="Ex.: O que acontece no corpo"></div>
-            <div class="field span2"><label for="fmTelaTexto">Texto da primeira tela</label>
-              <textarea id="fmTelaTexto" required placeholder="Escreva em linguagem simples e acolhedora. Se for reflexão, termine com uma pergunta."></textarea></div>
-          </div>
-          <button class="btn btn-primary" type="submit">Adicionar módulo</button>
-          <p class="muted small" style="margin-top:10px">Ele entra na lista marcado como “rascunho para revisão” — conteúdo novo passa pela leitura de um psicólogo antes de valer como oficial.</p>
-        </form>
-      </div>
-
-      <div>
-        <div class="card" style="margin-bottom:16px">
-          <h3 class="serif" style="font-size:1.3rem; margin-bottom:14px">Nova tela em um módulo</h3>
-          <form id="formScreen">
-            <div class="field"><label for="fsModulo">Módulo</label><select id="fsModulo"></select></div>
-            <div class="form-grid">
-              <div class="field"><label for="fsTipo">Tipo de tela</label>
-                <select id="fsTipo">
-                  <option>Conteúdo</option><option>Reflexão</option><option>Exercício</option><option>Check-in</option>
-                </select></div>
-              <div class="field"><label for="fsTitulo">Título da tela</label>
-                <input id="fsTitulo" required maxlength="80" placeholder="Ex.: Um exercício de 2 minutos"></div>
-            </div>
-            <div class="field"><label for="fsTexto">Texto da tela</label>
-              <textarea id="fsTexto" required placeholder="Conteúdo, pergunta de reflexão ou passo a passo do exercício."></textarea></div>
-            <button class="btn btn-amber" type="submit">Adicionar tela</button>
-          </form>
-        </div>
-
-        <div class="card">
-          <h3 class="serif" style="font-size:1.3rem; margin-bottom:6px">Backup: exportar / importar</h3>
-          <p class="muted small" style="margin-bottom:12px">Módulos criados e telas adicionadas ficam salvos neste aparelho. O backup em JSON guarda a estrutura <strong>e o progresso</strong> — use para trocar de aparelho ou enviar a quem for revisar e publicar. Importar substitui a estrutura atual neste aparelho (apagar os dados na aba Cuidado restaura os módulos oficiais).</p>
-          <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px">
-            <button class="btn btn-ghost" id="btnExport">Baixar backup JSON</button>
-            <button class="btn btn-ghost" id="btnCopy">Copiar backup JSON</button>
-          </div>
-          <label for="importBox" style="font-weight:700; font-size:.94rem; display:block; margin-bottom:6px">Importar backup ou estrutura (cole o JSON)</label>
-          <textarea class="export-box" id="importBox" placeholder='Backup exportado daqui, ou [{"titulo":"...","tema":"...","etapa":"Reconhecer","descricao":"...","telas":[...]}]'></textarea>
-          <button class="btn btn-primary" id="btnImport" style="margin-top:10px">Importar e substituir</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- ================= CUIDADO ================= -->
   <section class="view" id="view-cuidado">
     <div class="view-head">
@@ -472,8 +385,8 @@
         <ul class="clean">
           <li><strong>Psicoeducação:</strong> informação clara sobre estresse, emoções e hábitos, em linguagem simples.</li>
           <li><strong>Autoconhecimento guiado:</strong> reflexões e exercícios curtos para perceber padrões.</li>
-          <li><strong>Um funil de cuidado:</strong> da informação geral ao encaminhamento, quando o caso pede.</li>
-          <li><strong>Construído com psicólogos:</strong> o conteúdo passa por revisão profissional antes de ser oficial.</li>
+          <li><strong>Um caminho em camadas:</strong> da informação geral ao encaminhamento, quando o caso pede.</li>
+          <li><strong>Em construção:</strong> o conteúdo ainda está em desenvolvimento e vai sendo ampliado aos poucos.</li>
         </ul>
       </div>
       <div class="card">
@@ -482,7 +395,7 @@
           <li><strong>Não é diagnóstico.</strong> Nenhum check-in aqui conclui que você tem ou não tem um transtorno.</li>
           <li><strong>Não substitui terapia</strong> nem acompanhamento médico ou psicológico.</li>
           <li><strong>Não é atendimento de urgência.</strong> Em crise, procure ajuda imediata (abaixo).</li>
-          <li><strong>Pontos não são saúde.</strong> A gamificação incentiva constância; não classifica ninguém.</li>
+          <li><strong>Pontos não são saúde.</strong> Eles só incentivam a constância; não classificam ninguém.</li>
         </ul>
       </div>
       <div class="card">
@@ -498,18 +411,20 @@
         <h3 class="serif" style="font-size:1.3rem">Seus dados neste aparelho</h3>
         <p class="save-status" id="saveStatus2">Seu progresso é salvo automaticamente neste aparelho.</p>
         <ul class="clean">
-          <li><strong>O que fica salvo:</strong> telas concluídas, pontos, reflexões escritas, check-in do dia e módulos/telas que você criar — tudo no armazenamento local do navegador, neste aparelho.</li>
+          <li><strong>O que fica salvo:</strong> telas concluídas, pontos, reflexões escritas, check-in do dia — tudo guardado apenas neste aparelho.</li>
           <li><strong>O que não acontece:</strong> sem conta, sem servidor e sem coleta. Ninguém recebe o que você escreve; fechar e reabrir retoma de onde você parou.</li>
-          <li><strong>Aparelho compartilhado:</strong> quem usa o mesmo navegador pode ver seu progresso e reflexões. Nesse caso, exporte um backup e apague os dados ao terminar.</li>
-          <li><strong>Backup manual:</strong> o JSON exportado é a única cópia fora daqui — guarde-o como guardaria um diário.</li>
+          <li><strong>Aparelho compartilhado:</strong> quem usa o mesmo navegador pode ver seu progresso e reflexões. Nesse caso, baixe uma cópia do seu progresso e apague os dados ao terminar.</li>
+          <li><strong>Cópia do progresso:</strong> o arquivo que você baixar é a única cópia fora daqui — guarde-o como guardaria um diário. Você pode restaurá-lo aqui mesmo, em outro aparelho.</li>
         </ul>
         <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:16px">
-          <button class="btn btn-ghost" id="btnExport2">Baixar backup JSON</button>
+          <button class="btn btn-ghost" id="btnExport2">Baixar cópia do meu progresso</button>
+          <label class="btn btn-ghost" for="restoreFile" style="cursor:pointer">Restaurar cópia</label>
+          <input type="file" id="restoreFile" accept="application/json,.json" hidden>
           <button class="btn btn-danger" id="btnErase">Apagar dados salvos</button>
         </div>
         <div class="confirm-box" id="eraseConfirm" role="alertdialog" aria-labelledby="eraseTitle">
           <strong id="eraseTitle">Apagar tudo deste aparelho?</strong>
-          <p class="muted small" style="margin-top:6px">Progresso, pontos, reflexões, check-in e módulos criados serão removidos e os módulos oficiais serão restaurados. Não há como desfazer — se quiser guardar, baixe o backup antes.</p>
+          <p class="muted small" style="margin-top:6px">Progresso, pontos, reflexões e check-in serão removidos deste aparelho. Não há como desfazer — se quiser guardar, baixe uma cópia antes.</p>
           <div class="row">
             <button class="btn btn-danger-solid" id="btnEraseYes">Sim, apagar tudo</button>
             <button class="btn btn-ghost" id="btnEraseNo">Cancelar</button>
@@ -524,7 +439,7 @@
   </section>
 
   <footer>
-    <p>VERDADE · autoconhecimento e psicoeducação sobre estresse ocupacional. Conteúdo em construção, para revisão por psicólogos. Seu progresso fica salvo só neste aparelho, sem conta e sem coleta. Em sofrimento intenso, ligue <strong>188</strong> (CVV).</p>
+    <p>VERDADE · autoconhecimento e psicoeducação sobre estresse ocupacional. Conteúdo em construção. Seu progresso fica salvo só neste aparelho, sem conta e sem coleta. Em sofrimento intenso, ligue <strong>188</strong> (CVV).</p>
   </footer>
 </main>
 
@@ -536,8 +451,6 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20c6-1 4-6 8-8s6-4 8-8"/><circle cx="4" cy="20" r="1.6" fill="currentColor"/><circle cx="20" cy="4" r="1.6" fill="currentColor"/></svg>Jornada</button>
     <button data-nav="modulos">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="8" height="8" rx="2"/><rect x="13" y="4" width="8" height="8" rx="2"/><rect x="3" y="14" width="8" height="8" rx="2"/><rect x="13" y="14" width="8" height="8" rx="2"/></svg>Módulos</button>
-    <button data-nav="criar">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>Criar</button>
     <button data-nav="cuidado">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 20s-7-4.3-9-9c-1.2-3 .8-6 4-6 2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3.2 0 5.2 3 4 6-2 4.7-9 9-9 9z"/></svg>Cuidado</button>
   </div>
@@ -547,9 +460,9 @@
 
 <script>
 "use strict";
-/* ================= dados: estrutura aberta de módulos =================
+/* ================= dados: módulos da jornada =================
    Módulo -> etapa da jornada -> telas (Conteúdo | Reflexão | Exercício | Check-in)
-   Novos temas e telas entram neste mesmo formato (aba Criar / importação JSON). */
+   Novos temas e telas entram neste mesmo formato, publicados pela equipe. */
 var ETAPAS = [
   { nome:"Reconhecer", desc:"Perceber os sinais do estresse no corpo, no humor e no comportamento — antes que eles gritem." },
   { nome:"Nomear",     desc:"Dar nome ao que se sente. Emoção nomeada vira informação; emoção sem nome vira ruído." },
@@ -765,7 +678,7 @@ function podarProgresso(){
 function atualizarStatusSalvamento(){
   var texto, warn = false;
   if (!armazenamentoOk) {
-    texto = "Não foi possível salvar neste navegador (modo privado?). Exporte um backup para não perder o progresso.";
+    texto = "Não foi possível salvar neste aparelho (modo privado?). Baixe uma cópia na aba Cuidado para não perder o progresso.";
     warn = true;
   } else if (ultimoSalvamento) {
     var h = ("0" + ultimoSalvamento.getHours()).slice(-2), min = ("0" + ultimoSalvamento.getMinutes()).slice(-2);
@@ -866,7 +779,7 @@ function apagarDados(){
   $("#suggestion").classList.remove("show");
   $("#checkinBtn").disabled = true;
   mostrar("inicio");
-  toast("Dados apagados deste aparelho. Jornada zerada, módulos oficiais restaurados.");
+  toast("Dados apagados deste aparelho. Jornada zerada.");
 }
 /* outra aba do mesmo aparelho salvou: sincroniza sem recarregar */
 window.addEventListener("storage", function(ev){
@@ -875,7 +788,7 @@ window.addEventListener("storage", function(ev){
 });
 
 /* ================= navegação ================= */
-var VIEWS = ["inicio","jornada","modulos","modulo","player","criar","cuidado"];
+var VIEWS = ["inicio","jornada","modulos","modulo","player","cuidado"];
 function mostrar(view){
   VIEWS.forEach(function(v){
     document.getElementById("view-" + v).classList.toggle("active", v === view);
@@ -904,7 +817,7 @@ function renderProgresso(){
   $("#progressBarWrap").setAttribute("aria-valuenow", pct);
   $("#progressText").textContent = done === 0
     ? "Nenhuma tela concluída ainda. A primeira leva cerca de 3 minutos."
-    : done + " de " + total + " telas concluídas (" + Math.round(done / total * 100) + "% da estrutura atual).";
+    : done + " de " + total + " telas concluídas (" + Math.round(done / total * 100) + "% da jornada atual).";
   $("#badges").innerHTML = BADGES.map(function(b){
     var earned = b.teste();
     return '<span class="badge' + (earned ? " earned" : "") + '">' + (earned ? "✓ " : "") + esc(b.nome) + "</span>";
@@ -972,7 +885,7 @@ function renderJornada(){
   $("#funnel").innerHTML = ETAPAS.map(function(e, i){
     var mods = MODULES.filter(function(m){ return m.etapa === e.nome; });
     var done = mods.length > 0 && mods.every(moduloCompleto);
-    var nomes = mods.map(function(m){ return m.titulo; }).join(" · ") || "Nenhum módulo ainda — crie o primeiro na aba Criar.";
+    var nomes = mods.map(function(m){ return m.titulo; }).join(" · ") || "Em construção — novos módulos chegam em breve.";
     return '<div class="stage' + (done ? " done" : "") + '">' +
       '<div class="stage-dot">' + (done ? "✓" : (i + 1)) + "</div>" +
       "<div><h3>" + esc(e.nome) + "</h3><p>" + esc(e.desc) + "</p>" +
@@ -1006,24 +919,24 @@ function renderModulos(){
     var done = concluidasDoModulo(m);
     return '<button type="button" class="mod-card" data-modulo="' + esc(m.id) + '">' +
       '<span class="chip-row"><span class="chip">' + esc(m.etapa) + '</span><span class="chip amber">' + esc(m.tema) + '</span>' +
-      '<span class="chip review">rascunho para revisão</span></span>' +
+      '<span class="chip review">em construção</span></span>' +
       "<h3>" + esc(m.titulo) + "</h3><p>" + esc(m.descricao) + "</p>" +
       '<span class="mod-meta"><span>' + m.telas.length + " telas · ~" + (m.telas.length * 3) + " min" +
       (done ? " · " + done + " concluída" + (done > 1 ? "s" : "") : "") +
       '</span><span class="open">' + (moduloCompleto(m) ? "Revisitar ✓" : "Abrir →") + "</span></span></button>";
-  }).join("") : '<p class="muted">Nenhum módulo nesta etapa ainda. Crie o primeiro na aba <strong>Criar</strong>.</p>';
+  }).join("") : '<p class="muted">Em construção — ainda não há módulo nesta etapa. Novos temas chegam em breve.</p>';
   document.querySelectorAll("[data-modulo]").forEach(function(b){
     b.addEventListener("click", function(){ abrirModulo(b.getAttribute("data-modulo")); });
   });
 }
 function abrirModulo(id){
   var m = acharModulo(id);
-  if (!m) { toast("Módulo não encontrado nesta estrutura."); return; }
+  if (!m) { toast("Módulo não encontrado."); return; }
   state.moduloAtual = id;
   var done = concluidasDoModulo(m);
   $("#moduleDetail").innerHTML =
     '<div class="chip-row" style="margin-bottom:10px"><span class="chip">' + esc(m.etapa) + '</span>' +
-    '<span class="chip amber">' + esc(m.tema) + '</span><span class="chip review">rascunho para revisão por psicólogo</span></div>' +
+    '<span class="chip amber">' + esc(m.tema) + '</span><span class="chip review">em construção</span></div>' +
     '<h2 class="serif" style="font-size:clamp(1.7rem,5vw,2.4rem)">' + esc(m.titulo) + "</h2>" +
     '<p class="muted" style="margin-top:8px; max-width:40rem">' + esc(m.descricao) + "</p>" +
     '<p class="small muted" style="margin-top:10px">' + m.telas.length + " telas · cerca de " + (m.telas.length * 3) +
@@ -1056,7 +969,7 @@ function acaoDoModulo(m){
     if (!seguinte) for (var k = 0; k < idx; k++) if (!moduloCompleto(MODULES[k])) { seguinte = MODULES[k]; break; }
     return '<p class="muted" style="margin-top:14px">Módulo completo. ✓</p>' + (seguinte
       ? '<p style="margin-top:10px"><button class="btn btn-primary" data-proximo="' + esc(seguinte.id) + '">Próximo módulo: ' + esc(seguinte.titulo) + " →</button></p>"
-      : '<p class="muted" style="margin-top:6px">Você concluiu todos os módulos atuais. Novos temas chegam com a revisão dos psicólogos.</p>');
+      : '<p class="muted" style="margin-top:6px">Você concluiu todos os módulos atuais. Novos temas estão em construção e chegam em breve.</p>');
   }
   return "";
 }
@@ -1157,71 +1070,18 @@ $("#ctaContinue").addEventListener("click", function(){
       if (!state.concluidas[m.id + ":" + j]) { state.moduloAtual = m.id; abrirTela(j); return; }
     }
   }
-  toast("Você concluiu todas as telas. Que tal criar um módulo novo?");
-  mostrar("criar");
+  toast("Você concluiu todas as telas. Novos módulos estão em construção.");
+  mostrar("modulos");
 });
 
-/* ================= criar: módulos e telas abertos ================= */
 function slug(texto){
   return texto.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
     .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "modulo";
 }
-function idUnico(base){
-  var id = base, n = 2;
-  while (acharModulo(id)) { id = base + "-" + n; n++; }
-  return id;
-}
-function renderFormularios(){
-  $("#fmEtapa").innerHTML = ETAPAS.map(function(e){
-    return '<option value="' + esc(e.nome) + '">' + esc(e.nome) + "</option>";
-  }).join("");
-  $("#fsModulo").innerHTML = MODULES.map(function(m){
-    return '<option value="' + esc(m.id) + '">' + esc(m.titulo) + " (" + esc(m.etapa) + ")</option>";
-  }).join("");
-}
 function atualizarTudo(){
-  renderProgresso(); renderJornada(); renderFiltros(); renderModulos(); renderFormularios();
+  renderProgresso(); renderJornada(); renderFiltros(); renderModulos();
 }
-$("#formModule").addEventListener("submit", function(ev){
-  ev.preventDefault();
-  var titulo = $("#fmTitulo").value.trim();
-  var novo = {
-    id: idUnico(slug(titulo)),
-    titulo: titulo,
-    tema: $("#fmTema").value.trim(),
-    etapa: $("#fmEtapa").value,
-    descricao: $("#fmDesc").value.trim(),
-    telas: [{
-      tipo: $("#fmTipo").value,
-      titulo: $("#fmTelaTitulo").value.trim(),
-      texto: $("#fmTelaTexto").value.trim()
-    }]
-  };
-  MODULES.push(novo);
-  salvar();
-  ev.target.reset();
-  atualizarTudo();
-  toast("Módulo “" + titulo + "” adicionado como rascunho para revisão.");
-  abrirModulo(novo.id);
-});
-$("#formScreen").addEventListener("submit", function(ev){
-  ev.preventDefault();
-  var m = acharModulo($("#fsModulo").value);
-  if (!m) { toast("Escolha um módulo válido."); return; }
-  m.telas.push({
-    tipo: $("#fsTipo").value,
-    titulo: $("#fsTitulo").value.trim(),
-    texto: $("#fsTexto").value.trim(),
-    extra: true
-  });
-  salvar();
-  ev.target.reset();
-  atualizarTudo();
-  toast("Tela adicionada ao módulo “" + m.titulo + "”.");
-  abrirModulo(m.id);
-});
-
-/* exportar / importar: backup manual (estrutura + progresso) */
+/* cópia do progresso: baixar / restaurar (aba Cuidado) */
 function estruturaJSON(){
   return JSON.stringify({
     app: "VERDADE", tipo: "backup", esquema: 1, conteudoVersao: CONTEUDO_VERSAO,
@@ -1238,53 +1098,44 @@ function baixarBackup(){
   var blob = new Blob([estruturaJSON()], { type: "application/json" });
   var a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
-  a.download = "verdade-backup.json";
+  a.download = "verdade-meu-progresso.json";
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
-  toast("Backup exportado: estrutura e progresso em JSON. Guarde como um diário.");
+  toast("Cópia baixada. Guarde o arquivo como guardaria um diário.");
 }
-$("#btnExport").addEventListener("click", baixarBackup);
 $("#btnExport2").addEventListener("click", baixarBackup);
-$("#btnCopy").addEventListener("click", function(){
-  var texto = estruturaJSON();
-  function ok(){ toast("JSON copiado. Cole onde quiser guardar ou enviar."); }
-  if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(texto).then(ok, function(){ fallback(); });
-  } else fallback();
-  function fallback(){
-    var box = $("#importBox"); box.value = texto; box.focus(); box.select();
-    toast("JSON colocado na caixa abaixo — copie com Ctrl/Cmd+C.");
-  }
-});
-$("#btnImport").addEventListener("click", function(){
-  var bruto = $("#importBox").value.trim();
-  if (!bruto) { toast("Cole o JSON do backup ou da estrutura antes de importar."); return; }
-  try {
-    var dados = JSON.parse(bruto);
-    var listaModulos = Array.isArray(dados) ? dados : dados.modulos;
-    var limpos = sanitizarModulos(listaModulos);
-    MODULES = limpos;
-    estruturaImportada = true;
-    var pr = (!Array.isArray(dados) && dados.progresso) ? dados.progresso : null;
-    if (pr) {
-      state.concluidas = pr.concluidas || {};
-      state.reflexoes = pr.reflexoes || {};
-      state.checkin = (pr.checkinData === hojeISO() && pr.checkin) ? pr.checkin : {};
-      state.checkinData = state.checkin && Object.keys(state.checkin).length ? pr.checkinData : null;
-      state.ultimaPosicao = pr.ultimaPosicao || null;
-    } else {
-      state.concluidas = {}; state.reflexoes = {}; state.ultimaPosicao = null;
+$("#restoreFile").addEventListener("change", function(ev){
+  var arquivo = ev.target.files && ev.target.files[0];
+  ev.target.value = "";
+  if (!arquivo) return;
+  var leitor = new FileReader();
+  leitor.onload = function(){
+    try {
+      var dados = JSON.parse(String(leitor.result));
+      var listaModulos = Array.isArray(dados) ? dados : dados.modulos;
+      var limpos = sanitizarModulos(listaModulos);
+      MODULES = limpos;
+      estruturaImportada = true;
+      var pr = (!Array.isArray(dados) && dados.progresso) ? dados.progresso : null;
+      if (pr) {
+        state.concluidas = pr.concluidas || {};
+        state.reflexoes = pr.reflexoes || {};
+        state.checkin = (pr.checkinData === hojeISO() && pr.checkin) ? pr.checkin : {};
+        state.checkinData = Object.keys(state.checkin).length ? pr.checkinData : null;
+        state.ultimaPosicao = pr.ultimaPosicao || null;
+      } else {
+        state.concluidas = {}; state.reflexoes = {}; state.ultimaPosicao = null;
+      }
+      podarProgresso();
+      salvar();
+      atualizarTudo();
+      toast("Cópia restaurada: seu progresso está de volta neste aparelho.");
+      mostrar("modulos");
+    } catch (e) {
+      toast("Não consegui restaurar: escolha o arquivo de cópia baixado daqui.");
     }
-    podarProgresso();
-    salvar();
-    atualizarTudo();
-    toast(pr
-      ? "Backup importado: " + limpos.length + " módulo(s) e seu progresso restaurados neste aparelho."
-      : limpos.length + " módulo(s) importado(s). Progresso reiniciado para a nova estrutura.");
-    mostrar("modulos");
-  } catch (e) {
-    toast("Não consegui importar: confira se o JSON é um backup ou estrutura exportada daqui.");
-  }
+  };
+  leitor.readAsText(arquivo);
 });
 
 /* apagar dados salvos (confirmação em duas etapas, na própria página) */
