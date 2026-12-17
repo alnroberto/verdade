@@ -90,9 +90,10 @@ construção.
 
 ### Quem somos
 
-A seção de apresentação profissional reúne, em cartão próprio, a
-identificação, o registro profissional e a formação do profissional
-responsável pelo conteúdo clínico.
+A seção de apresentação reúne cartões próprios de identificação: o do
+profissional responsável pelo conteúdo clínico, com registro
+profissional e formação, e o da co-criação do projeto, responsável
+pela concepção, pela estrutura da jornada e pela publicação.
 
 ### Cuidado
 
@@ -187,3 +188,5 @@ em pontos da jornada, hospedados em serviço externo de vídeo.
 - **17/12/2026:** criação da seção "Quem somos" na navegação da
   aplicação, com cartão de apresentação profissional contendo
   identificação, registro profissional e formação.
+- **17/12/2026:** inclusão, na seção "Quem somos", do cartão de
+  apresentação da co-criação do projeto.

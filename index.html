@@ -120,6 +120,7 @@
 
   .card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:20px; box-shadow:var(--shadow)}
   .profile-card{max-width:44rem}
+  .profile-card + .profile-card{margin-top:16px}
   .profile-head{display:flex; align-items:center; gap:16px; margin-bottom:18px}
   .profile-avatar{flex:0 0 auto; width:64px; height:64px; border-radius:50%; background:var(--teal); color:#fff; display:flex; align-items:center; justify-content:center; font-family:"Lora",serif; font-weight:700; font-size:1.25rem; letter-spacing:.04em}
   @media (prefers-color-scheme: dark){ .profile-avatar{color:#0b1d21} }
@@ -444,7 +445,7 @@
   <section class="view" id="view-quem-somos">
     <div class="view-head">
       <h2>Quem somos</h2>
-      <p>Conheça o profissional responsável pelo conteúdo clínico da Terapia Verdade.</p>
+      <p>Conheça quem faz a Terapia Verdade.</p>
     </div>
     <article class="card profile-card">
       <div class="profile-head">
@@ -473,6 +474,18 @@
       <div class="profile-section">
         <h4>Estudos</h4>
         <p>Estudioso autodidata da filosofia de Søren Kierkegaard, com ampla bagagem bibliográfica consolidada durante período sabático na Abbey Christian School, em Londres, Inglaterra.</p>
+      </div>
+    </article>
+    <article class="card profile-card">
+      <div class="profile-head">
+        <div class="profile-avatar" aria-hidden="true">AA</div>
+        <div>
+          <h3 class="serif">Alan Roberto Souza de Assis</h3>
+          <p class="profile-crp">Co-criador da Terapia Verdade</p>
+        </div>
+      </div>
+      <div class="profile-section">
+        <p>Pastor evangélico e químico formado pela UFRJ, com pós-graduação em negócios e segurança de processo. Atua na gestão de operações industriais e é autodidata em filosofia, teologia e ciência de dados. No projeto, cuida da concepção, da estrutura da jornada e da publicação; o conteúdo clínico é de autoria dos psicólogos.</p>
       </div>
     </article>
   </section>
