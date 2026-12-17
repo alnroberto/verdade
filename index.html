@@ -568,13 +568,13 @@
       </div>
       <div class="notice">
         <strong>Se você está em sofrimento agora</strong>
-        <p style="margin-top:8px">Ligue para o <strong>CVV — 188</strong> (Centro de Valorização da Vida): gratuito, sigiloso, 24 horas, em todo o Brasil. Em emergência, <strong>192</strong> (SAMU) ou o pronto-socorro mais próximo. Pedir ajuda é parte da verdade, não o oposto dela.</p>
+        <p style="margin-top:8px">Ligue para o <strong><a href="tel:188">CVV — 188</a></strong> (Centro de Valorização da Vida): gratuito, sigiloso, 24 horas, em todo o Brasil. Em emergência, <strong>192</strong> (SAMU) ou o pronto-socorro mais próximo. Pedir ajuda é parte da verdade, não o oposto dela.</p>
       </div>
     </div>
   </section>
 
   <footer>
-    <p>Terapia Verdade · autoconhecimento e psicoeducação sobre estresse ocupacional. Conteúdo em construção. Seu progresso fica salvo só neste aparelho, sem conta e sem coleta. Em sofrimento intenso, ligue <strong>188</strong> (CVV).</p>
+    <p>Terapia Verdade · autoconhecimento e psicoeducação sobre estresse ocupacional. Conteúdo em construção. Seu progresso fica salvo só neste aparelho, sem conta e sem coleta. Em sofrimento intenso, ligue <strong><a href="tel:188">188</a></strong> (CVV).</p>
   </footer>
 </main>
 
@@ -798,28 +798,33 @@ function serializarModulo(m){
   return { id:m.id, letra:m.letra, colecao:m.colecao, titulo:m.titulo, tema:m.tema, etapa:m.etapa, descricao:m.descricao,
            telas: m.telas.map(serializarTela) };
 }
+function textoLimitado(valor, maximo){
+  return String(valor == null ? "" : valor).slice(0, maximo);
+}
 function sanitizarModulos(dados){
-  if (!Array.isArray(dados) || !dados.length) throw new Error("formato");
+  /* limites de importação: estrutura legítima é pequena; arquivo desproporcional é recusado */
+  if (!Array.isArray(dados) || !dados.length || dados.length > 100) throw new Error("formato");
   var usados = {};
   return dados.map(function(m){
-    if (!m || !m.titulo || !Array.isArray(m.telas)) throw new Error("formato");
-    var base = slug(String(m.id || m.titulo)), id = base, n = 2;
+    if (!m || !m.titulo || !Array.isArray(m.telas) || m.telas.length > 200) throw new Error("formato");
+    var base = slug(textoLimitado(m.id || m.titulo, 200)), id = base, n = 2;
     while (usados[id]) { id = base + "-" + n; n++; }
     usados[id] = true;
     return {
       id: id,
-      letra: m.letra ? String(m.letra) : undefined,
+      letra: m.letra ? textoLimitado(m.letra, 10) : undefined,
       colecao: m.colecao === "temas" ? "temas" : "modulos",
-      titulo: String(m.titulo),
-      tema: String(m.tema || "Tema livre"),
+      titulo: textoLimitado(m.titulo, 200),
+      tema: textoLimitado(m.tema || "Tema livre", 200),
       etapa: ETAPAS.some(function(e){ return e.nome === m.etapa; }) ? m.etapa : "Reconhecer",
-      descricao: String(m.descricao || ""),
+      descricao: textoLimitado(m.descricao || "", 2000),
       telas: m.telas.map(function(t){
+        if (!t || typeof t !== "object") throw new Error("formato");
         return {
           tipo: ["Conteúdo","Reflexão","Exercício","Check-in"].indexOf(t.tipo) >= 0 ? t.tipo : "Conteúdo",
-          titulo: String(t.titulo || "Tela sem título"),
-          texto: String(t.texto || ""),
-          prompt: t.prompt ? String(t.prompt) : undefined,
+          titulo: textoLimitado(t.titulo || "Tela sem título", 200),
+          texto: textoLimitado(t.texto || "", 20000),
+          prompt: t.prompt ? textoLimitado(t.prompt, 5000) : undefined,
           respiracao: !!t.respiracao,
           extra: !!t.extra
         };
@@ -836,7 +841,14 @@ function podarProgresso(){
   Object.keys(state.reflexoes).forEach(function(k){ if (!validas[k]) delete state.reflexoes[k]; });
   Object.keys(state.autoavaliacoes).forEach(function(id){
     var a = state.autoavaliacoes[id];
-    if (!acharModulo(id) || !a || !(a.valor >= 1 && a.valor <= 5)) delete state.autoavaliacoes[id];
+    var valor = a ? Number(a.valor) : NaN;
+    if (!acharModulo(id) || !a || typeof a !== "object" || !(valor >= 1 && valor <= 5)) {
+      delete state.autoavaliacoes[id];
+      return;
+    }
+    a.valor = Math.round(valor);
+    /* data só é mantida no formato ISO estrito; qualquer outro conteúdo é descartado */
+    if (typeof a.data !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(a.data)) delete a.data;
   });
   /* pontos derivados das telas concluídas: nunca dessincronizam */
   state.pontos = totalConcluidas() * 10;
@@ -1096,7 +1108,7 @@ function cartaoModulo(m, comLetra){
     '<span class="mod-meta"><span>' + (m.telas.length
       ? done + " de " + m.telas.length + " passos · ★ " + pontosDoModulo(m) + " pts neste " + (m.colecao === "temas" ? "tema" : "módulo")
       : "passo a passo em construção") +
-    (state.autoavaliacoes[m.id] ? " · autoavaliação " + state.autoavaliacoes[m.id].valor + "/5" : "") +
+    (state.autoavaliacoes[m.id] ? " · autoavaliação " + esc(state.autoavaliacoes[m.id].valor) + "/5" : "") +
     '</span><span class="open">' + (moduloCompleto(m) ? "Revisitar ✓" : "Abrir →") + "</span></span></button>";
 }
 function ligarCartoes(escopo){
@@ -1187,9 +1199,9 @@ function autoavaliacaoDoModulo(m){
       '" aria-label="Minha percepção neste tema: ' + n + ' de 5">' + n + "</button>";
   }).join("");
   var salvo = "";
-  if (a && a.data) {
+  if (a && typeof a.data === "string" && /^\d{4}-\d{2}-\d{2}$/.test(a.data)) {
     var p = a.data.split("-");
-    salvo = '<p class="saved">Sua percepção registrada em ' + p[2] + "/" + p[1] + "/" + p[0] + ": " + a.valor +
+    salvo = '<p class="saved">Sua percepção registrada em ' + esc(p[2]) + "/" + esc(p[1]) + "/" + esc(p[0]) + ": " + esc(a.valor) +
       " de 5. Você pode atualizar quando revisitar o módulo.</p>";
   }
   return '<div class="selfassess"><h3>Como você se percebe neste tema agora?</h3>' +
@@ -1352,19 +1364,30 @@ $("#restoreFile").addEventListener("change", function(ev){
   var arquivo = ev.target.files && ev.target.files[0];
   ev.target.value = "";
   if (!arquivo) return;
+  if (arquivo.size > 2 * 1024 * 1024) {
+    toast("Esse arquivo é grande demais para ser uma cópia do progresso. Escolha o arquivo baixado daqui.");
+    return;
+  }
   var leitor = new FileReader();
   leitor.onload = function(){
     try {
       var dados = JSON.parse(String(leitor.result));
+      /* formato atual de cópia traz assinatura própria; lista pura é o formato antigo de estrutura */
+      if (!Array.isArray(dados) && (!dados || dados.app !== "VERDADE" || dados.tipo !== "backup"))
+        throw new Error("assinatura");
       var listaModulos = Array.isArray(dados) ? dados : dados.modulos;
       var limpos = sanitizarModulos(listaModulos);
       MODULES = limpos;
       estruturaImportada = true;
       var pr = (!Array.isArray(dados) && dados.progresso) ? dados.progresso : null;
       if (pr) {
-        state.concluidas = pr.concluidas || {};
-        state.reflexoes = pr.reflexoes || {};
-        state.autoavaliacoes = pr.autoavaliacoes || {};
+        var objeto = function(v){ return (v && typeof v === "object" && !Array.isArray(v)) ? v : {}; };
+        state.concluidas = objeto(pr.concluidas);
+        state.reflexoes = objeto(pr.reflexoes);
+        Object.keys(state.reflexoes).forEach(function(k){
+          state.reflexoes[k] = textoLimitado(state.reflexoes[k], 20000);
+        });
+        state.autoavaliacoes = objeto(pr.autoavaliacoes);
         state.checkin = (pr.checkinData === hojeISO() && pr.checkin) ? pr.checkin : {};
         state.checkinData = Object.keys(state.checkin).length ? pr.checkinData : null;
         state.ultimaPosicao = pr.ultimaPosicao || null;

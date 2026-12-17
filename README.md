@@ -237,3 +237,9 @@ deliberação do projeto.
 - **17/12/2026:** ajuste de apresentação dos cartões da aba Quem somos.
 - **17/12/2026:** registro, para avaliação futura, da possibilidade de uma wiki do projeto (fundamentação teórica, manual dos módulos, governança expandida, registro de decisões e perguntas frequentes), a ser considerada quando os textos dos módulos estiverem consolidados.
 - **17/12/2026:** registro do desenho de sustentabilidade do projeto, com camada gratuita de entrada, serviços remunerados sem nova estrutura tecnológica e conteúdo remunerado condicionado à consolidação dos módulos, à formação de audiência e às exigências de proteção de dados; modelo final a ser definido em deliberação do projeto.
+- **17/12/2026:** reforço de segurança da aplicação, com validação
+  reforçada dos dados na restauração da cópia de segurança — verificação
+  de assinatura e de tamanho do arquivo, limites de quantidade e de
+  comprimento dos conteúdos importados e validação de formato dos
+  registros de percepção — e contato de emergência (CVV 188) tornado
+  discável por toque na seção de cuidado e no rodapé.
