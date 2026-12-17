@@ -203,3 +203,4 @@ em pontos da jornada, hospedados em serviço externo de vídeo.
   projeto passou a anteceder as seções de formação, atuação e
   estudos.
 - **17/12/2026:** ajuste de apresentação dos cartões da aba Quem somos.
+- **17/12/2026:** registro, para avaliação futura, da possibilidade de uma wiki do projeto (fundamentação teórica, manual dos módulos, governança expandida, registro de decisões e perguntas frequentes), a ser considerada quando os textos dos módulos estiverem consolidados.
