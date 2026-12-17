@@ -26,7 +26,7 @@ três dimensões:
 - **Humanista:** a pessoa compreendida como portadora de potencial de
   crescimento, transformação e realização, em ambiente de acolhimento,
   autenticidade e respeito.
-- **Desenvolvimento:** a possibilidade de aprimoramento de
+- **Crescimento:** a possibilidade de aprimoramento de
   comportamentos, relações, competências, consciência de si e
   capacidade de liderança saudável.
 
@@ -52,9 +52,11 @@ Registram-se, ainda, como referenciais institucionais:
 
 ### Tela inicial
 
-A tela inicial apresenta o projeto, a síntese conceitual, as três
-dimensões fundamentadoras e o texto integral de apresentação, seguidos
-do registro de progresso e dos acessos às duas frentes de conteúdo:
+A tela inicial apresenta o projeto, a síntese conceitual, um resumo da
+apresentação e as três dimensões fundamentadoras — Existencial,
+Humanista e Crescimento. O texto integral de apresentação permanece
+acessível no elemento expansível "Saiba mais", sem duplicação. Seguem-se
+o registro de progresso e os acessos às duas frentes de conteúdo:
 módulos e temas.
 
 ### Módulos-letra V·E·R·D·A·D·E
@@ -170,3 +172,8 @@ em pontos da jornada, hospedados em serviço externo de vídeo.
 - **17/12/2026:** documentação do projeto neste repositório, com
   README e documento de governança em linguagem impessoal e
   científica.
+- **17/12/2026 (ajuste da tela inicial):** renomeação da terceira
+  dimensão fundamentadora para Crescimento, mantida a respectiva
+  definição; exibição imediata de resumo da apresentação e dos cartões
+  das três dimensões, com o texto integral de apresentação recolhido no
+  elemento expansível "Saiba mais".

@@ -93,6 +93,14 @@
   details.apresentacao summary{cursor:pointer; font-weight:800; color:var(--teal); padding:12px 0; min-height:44px}
   details.apresentacao .texto{padding-bottom:14px; display:grid; gap:12px; color:var(--ink)}
   details.apresentacao .texto p{max-width:44rem}
+  .apresentacao-resumo{color:var(--muted); font-size:1.02rem}
+  .saiba-mais{margin-top:4px}
+  .saiba-mais summary{display:inline-flex; align-items:center; min-height:40px; padding:8px 16px; border:1.5px solid var(--teal); border-radius:999px; color:var(--teal); font-weight:800; cursor:pointer; list-style:none}
+  .saiba-mais summary::-webkit-details-marker{display:none}
+  .saiba-mais summary::after{content:"+"; margin-left:8px; font-size:1.1rem; line-height:1}
+  .saiba-mais[open] summary::after{content:"–"}
+  .saiba-mais summary:focus-visible{outline:3px solid var(--amber); outline-offset:3px}
+  .saiba-mais-texto{display:grid; gap:12px; padding-top:16px}
   .btn{
     border:0; border-radius:999px; padding:12px 22px; font-weight:700; font-size:.98rem;
     display:inline-flex; align-items:center; gap:8px; text-decoration:none;
@@ -310,7 +318,6 @@
         <div>
           <h1>Do autoconhecimento à <em>transformação</em></h1>
           <p class="sintese">tornando-se pessoa, construindo relações e desenvolvendo possibilidades.</p>
-          <p class="lede">Olá! Você está diante de um <strong>NOVO PROJETO</strong> em psicologia. Nossa ideia central, é oferecer um espaço de desenvolvimento humano que articula três dimensões: existencial, humanista e desenvolvimento.</p>
           <div class="hero-cta">
             <button class="btn btn-primary" id="ctaContinue">Começar a Jornada — Módulos</button>
             <button class="btn btn-ghost" data-goto="temas">Temas da hipermodernidade</button>
@@ -324,17 +331,23 @@
       <section class="apresentacao" aria-labelledby="apresentacaoTitulo">
         <h2 id="apresentacaoTitulo">Conheça o projeto Terapia Verdade</h2>
         <div class="texto">
-          <p>Olá! Você está diante de um NOVO PROJETO em psicologia. Nossa ideia central, é oferecer um espaço de desenvolvimento humano que articula três dimensões:</p>
+          <p class="apresentacao-resumo">A Terapia Verdade é um projeto em psicologia de linha Existencial-Humanista, voltado ao autoconhecimento e à transformação: tornar-se pessoa, construir relações e desenvolver possibilidades. Em seus módulos e temas, você é convidado a uma jornada de encontro, caminhada e crescimento. Desejamos sua companhia.</p>
           <div class="dims" aria-label="As três dimensões do projeto">
             <div class="dim"><h3>Existencial</h3><p>a pessoa como ser livre, singular, responsável e capaz de construir sentido para sua existência.</p></div>
             <div class="dim"><h3>Humanista</h3><p>a pessoa como alguém que possui potencial de crescimento, transformação e realização, em um ambiente de acolhimento, autenticidade e respeito.</p></div>
-            <div class="dim"><h3>Desenvolvimento</h3><p>a possibilidade de aprimorar comportamentos, relações, competências, consciência de si e capacidade de exercer uma liderança saudável.</p></div>
+            <div class="dim"><h3>Crescimento</h3><p>a possibilidade de aprimorar comportamentos, relações, competências, consciência de si e capacidade de exercer uma liderança saudável.</p></div>
           </div>
-          <p>Soren Kierkegaard oferece uma base profunda para a compreensão do indivíduo, da liberdade, da angústia, da escolha e do desafio de tornar-se si mesmo. Carl Rogers contribui com uma perspectiva de crescimento, autenticidade, aceitação e transformação por meio de relações facilitadoras. Fundamentados nas contribuições desses dois pensadores, desejamos fazer desse espaço um lugar de encontro, caminhada e transformação.</p>
-          <p>Indivíduos, famílias, organizações poderão encontrar aqui possibilidades, na verdade, infinitas possibilidades que se apresentarão a pessoas finitas, porém, repletas de oportunidades que poderão ser encontradas com confiança, empatia, compromisso e expertise.</p>
-          <p>Acreditamos que o ser humano não é uma realidade acabada, determinada ou reduzida a padrões de comportamento, mas um ser singular, em permanente construção, que se constitui por meio de suas experiências, escolhas, relações e possibilidades.</p>
-          <p>Uma frase que poderia sintetizar toda nossa identidade institucional seria: “Do autoconhecimento à transformação: tornando-se pessoa, construindo relações e desenvolvendo possibilidades.”</p>
-          <p>Desejamos sua companhia. Você poderá explorar o conteúdo fixo da TERAPIA VERDADE em cada um dos seus módulos. Você poderá ter acesso ao desenvolvimento de temas mensais de relevância para o enfrentamento dos grandes desafios da hiper modernidade. Você poderá nos contactar para um trabalho terapêutico individual, casal e familiar. Também estamos disponíveis para palestras, treinamentos e outros eventos. Conte conosco! Faça-nos companhia.</p>
+          <details class="saiba-mais">
+            <summary>Saiba mais</summary>
+            <div class="saiba-mais-texto">
+              <p>Olá! Você está diante de um NOVO PROJETO em psicologia. Nossa ideia central, é oferecer um espaço de desenvolvimento humano que articula três dimensões: existencial, humanista e crescimento.</p>
+              <p>Soren Kierkegaard oferece uma base profunda para a compreensão do indivíduo, da liberdade, da angústia, da escolha e do desafio de tornar-se si mesmo. Carl Rogers contribui com uma perspectiva de crescimento, autenticidade, aceitação e transformação por meio de relações facilitadoras. Fundamentados nas contribuições desses dois pensadores, desejamos fazer desse espaço um lugar de encontro, caminhada e transformação.</p>
+              <p>Indivíduos, famílias, organizações poderão encontrar aqui possibilidades, na verdade, infinitas possibilidades que se apresentarão a pessoas finitas, porém, repletas de oportunidades que poderão ser encontradas com confiança, empatia, compromisso e expertise.</p>
+              <p>Acreditamos que o ser humano não é uma realidade acabada, determinada ou reduzida a padrões de comportamento, mas um ser singular, em permanente construção, que se constitui por meio de suas experiências, escolhas, relações e possibilidades.</p>
+              <p>Uma frase que poderia sintetizar toda nossa identidade institucional seria: “Do autoconhecimento à transformação: tornando-se pessoa, construindo relações e desenvolvendo possibilidades.”</p>
+              <p>Desejamos sua companhia. Você poderá explorar o conteúdo fixo da TERAPIA VERDADE em cada um dos seus módulos. Você poderá ter acesso ao desenvolvimento de temas mensais de relevância para o enfrentamento dos grandes desafios da hiper modernidade. Você poderá nos contactar para um trabalho terapêutico individual, casal e familiar. Também estamos disponíveis para palestras, treinamentos e outros eventos. Conte conosco! Faça-nos companhia.</p>
+            </div>
+          </details>
         </div>
       </section>
     </div>
