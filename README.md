@@ -88,6 +88,12 @@ estrutura de passos sequenciais pontuados e autoavaliação de percepção
 adotada nos módulos. O conteúdo textual dos temas encontra-se em
 construção.
 
+### Quem somos
+
+A seção de apresentação profissional reúne, em cartão próprio, a
+identificação, o registro profissional e a formação do profissional
+responsável pelo conteúdo clínico.
+
 ### Cuidado
 
 A seção de cuidado permanece acessível de forma permanente e reúne
@@ -178,3 +184,6 @@ em pontos da jornada, hospedados em serviço externo de vídeo.
   das três dimensões, com o texto integral de apresentação recolhido no
   elemento expansível "Saiba mais".
 - **17/12/2026:** remoção do bloco de abertura da tela inicial sobre autoconhecimento e psicoeducação; o contato do CVV (188) permanece acessível na seção de cuidado e no rodapé.
+- **17/12/2026:** criação da seção "Quem somos" na navegação da
+  aplicação, com cartão de apresentação profissional contendo
+  identificação, registro profissional e formação.

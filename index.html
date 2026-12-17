@@ -64,9 +64,9 @@
     border-top:1px solid var(--line);
     padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
   }
-  .bottomnav-in{display:grid; grid-template-columns:repeat(5,1fr); max-width:640px; margin:0 auto}
+  .bottomnav-in{display:grid; grid-template-columns:repeat(6,1fr); max-width:640px; margin:0 auto}
   .bottomnav button{
-    border:0; background:transparent; color:var(--muted); font-size:.72rem; font-weight:700;
+    border:0; background:transparent; color:var(--muted); font-size:.68rem; font-weight:700; line-height:1.15;
     display:flex; flex-direction:column; align-items:center; gap:2px; padding:9px 2px 7px; min-height:56px;
   }
   .bottomnav button svg{width:22px; height:22px}
@@ -119,6 +119,15 @@
   .view-head p{color:var(--muted); margin-top:8px; max-width:42rem}
 
   .card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:20px; box-shadow:var(--shadow)}
+  .profile-card{max-width:44rem}
+  .profile-head{display:flex; align-items:center; gap:16px; margin-bottom:18px}
+  .profile-avatar{flex:0 0 auto; width:64px; height:64px; border-radius:50%; background:var(--teal); color:#fff; display:flex; align-items:center; justify-content:center; font-family:"Lora",serif; font-weight:700; font-size:1.25rem; letter-spacing:.04em}
+  @media (prefers-color-scheme: dark){ .profile-avatar{color:#0b1d21} }
+  .profile-head h3{font-size:1.45rem; line-height:1.2}
+  .profile-crp{color:var(--teal); font-weight:700; margin-top:4px}
+  .profile-section{margin-top:18px}
+  .profile-section h4{font-size:.82rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin-bottom:8px}
+  .profile-section p{margin-top:6px}
   .grid{display:grid; gap:16px}
   @media (min-width:760px){ .grid-2{grid-template-columns:1fr 1fr} .grid-3{grid-template-columns:repeat(3,1fr)} }
 
@@ -304,6 +313,7 @@
       <button data-nav="jornada">Jornada</button>
       <button data-nav="modulos">Módulos</button>
       <button data-nav="temas">Temas</button>
+      <button data-nav="quem-somos">Quem somos</button>
       <button data-nav="cuidado">Cuidado</button>
     </nav>
   </div>
@@ -430,6 +440,43 @@
     </div>
   </section>
 
+  <!-- ================= QUEM SOMOS ================= -->
+  <section class="view" id="view-quem-somos">
+    <div class="view-head">
+      <h2>Quem somos</h2>
+      <p>Conheça o profissional responsável pelo conteúdo clínico da Terapia Verdade.</p>
+    </div>
+    <article class="card profile-card">
+      <div class="profile-head">
+        <div class="profile-avatar" aria-hidden="true">EM</div>
+        <div>
+          <h3 class="serif">Esdras da Silva Moraes</h3>
+          <p class="profile-crp">CRP: 33608/05</p>
+        </div>
+      </div>
+      <div class="profile-section">
+        <h4>Formação</h4>
+        <ul class="clean">
+          <li>Formação de Psicólogo</li>
+          <li>Bacharelado em Psicologia</li>
+          <li>Licenciatura em Psicologia</li>
+        </ul>
+        <p>Universidade Estácio de Sá — Campos dos Goytacazes, RJ.</p>
+      </div>
+      <div class="profile-section">
+        <h4>Teologia</h4>
+        <ul class="clean">
+          <li>Bacharelado em Teologia</li>
+        </ul>
+        <p>Seminário Presbiteriano do Sul — Campinas, SP.</p>
+      </div>
+      <div class="profile-section">
+        <h4>Estudos</h4>
+        <p>Estudioso autodidata da filosofia de Søren Kierkegaard, com ampla bagagem bibliográfica consolidada durante período sabático na Abbey Christian School, em Londres, Inglaterra.</p>
+      </div>
+    </article>
+  </section>
+
   <!-- ================= CUIDADO ================= -->
   <section class="view" id="view-cuidado">
     <div class="view-head">
@@ -510,6 +557,8 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="8" height="8" rx="2"/><rect x="13" y="4" width="8" height="8" rx="2"/><rect x="3" y="14" width="8" height="8" rx="2"/><rect x="13" y="14" width="8" height="8" rx="2"/></svg>Módulos</button>
     <button data-nav="temas">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>Temas</button>
+    <button data-nav="quem-somos">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c.8-3.4 3-5 6-5s5.2 1.6 6 5"/><path d="M16 5.2a3.5 3.5 0 0 1 0 5.9M17.8 15.3c1.7.7 2.8 2.2 3.2 4.7"/></svg>Quem somos</button>
     <button data-nav="cuidado">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 20s-7-4.3-9-9c-1.2-3 .8-6 4-6 2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3.2 0 5.2 3 4 6-2 4.7-9 9-9 9z"/></svg>Cuidado</button>
   </div>
@@ -880,7 +929,7 @@ window.addEventListener("storage", function(ev){
 });
 
 /* ================= navegação ================= */
-var VIEWS = ["inicio","jornada","modulos","temas","modulo","player","cuidado"];
+var VIEWS = ["inicio","jornada","modulos","temas","modulo","player","quem-somos","cuidado"];
 function mostrar(view){
   VIEWS.forEach(function(v){
     document.getElementById("view-" + v).classList.toggle("active", v === view);
