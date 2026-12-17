@@ -177,3 +177,4 @@ em pontos da jornada, hospedados em serviço externo de vídeo.
   definição; exibição imediata de resumo da apresentação e dos cartões
   das três dimensões, com o texto integral de apresentação recolhido no
   elemento expansível "Saiba mais".
+- **17/12/2026:** remoção do bloco de abertura da tela inicial sobre autoconhecimento e psicoeducação; o contato do CVV (188) permanece acessível na seção de cuidado e no rodapé.
