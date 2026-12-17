@@ -147,6 +147,38 @@ com formulário restrito a nome, contato e horário, sem coleta de
 informação clínica; e a incorporação de registros audiovisuais breves
 em pontos da jornada, hospedados em serviço externo de vídeo.
 
+## Sustentabilidade do projeto
+
+O desenho de sustentabilidade prevê a articulação de uma camada
+gratuita com serviços e conteúdos remunerados, em sequência
+progressiva.
+
+A camada gratuita constitui a porta de entrada do projeto:
+apresentação institucional, módulos iniciais e temas introdutórios,
+voltados à formação de confiança e ao alcance público.
+
+Os serviços remunerados dispensam nova estrutura tecnológica:
+atendimento terapêutico individual, de casal e familiar, com
+agendamento incorporado à aplicação e pagamento processado
+externamente a ela; e palestras, treinamentos e eventos destinados a
+organizações.
+
+O conteúdo remunerado dentro da própria aplicação — temas mensais ou
+módulos avançados mediante assinatura — exigiria autenticação de
+pessoas usuárias e pagamento recorrente, recursos incompatíveis com a
+hospedagem estática atual e condicionados às exigências de proteção de
+dados já registradas neste documento. Como alternativa intermediária,
+considera-se a oferta de conteúdo remunerado em área de membros de
+plataforma externa, mantida a aplicação gratuita como vitrine do
+projeto.
+
+A sequência prevista é a seguinte: a remuneração inicial decorre dos
+serviços — atendimento terapêutico e palestras ou treinamentos —, ao
+passo que a assinatura de conteúdo somente é considerada após a
+consolidação dos textos dos módulos e a formação de audiência. O
+modelo final de sustentabilidade permanece a ser definido em
+deliberação do projeto.
+
 ## Histórico de versões
 
 - **11/12/2026:** primeira versão funcional da aplicação, com módulos
@@ -204,3 +236,4 @@ em pontos da jornada, hospedados em serviço externo de vídeo.
   estudos.
 - **17/12/2026:** ajuste de apresentação dos cartões da aba Quem somos.
 - **17/12/2026:** registro, para avaliação futura, da possibilidade de uma wiki do projeto (fundamentação teórica, manual dos módulos, governança expandida, registro de decisões e perguntas frequentes), a ser considerada quando os textos dos módulos estiverem consolidados.
+- **17/12/2026:** registro do desenho de sustentabilidade do projeto, com camada gratuita de entrada, serviços remunerados sem nova estrutura tecnológica e conteúdo remunerado condicionado à consolidação dos módulos, à formação de audiência e às exigências de proteção de dados; modelo final a ser definido em deliberação do projeto.
