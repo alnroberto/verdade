@@ -93,7 +93,9 @@ construção.
 A seção de apresentação reúne cartões próprios de identificação: o do
 profissional responsável pelo conteúdo clínico, com registro
 profissional e formação, e o da co-criação do projeto, responsável
-pela concepção, pela estrutura da jornada e pela publicação.
+pela concepção, pela estrutura da jornada e pela publicação. Ambos os
+cartões seguem o mesmo padrão de apresentação, com informações
+segregadas em seções próprias de formação, atuação e estudos.
 
 ### Cuidado
 
@@ -190,3 +192,6 @@ em pontos da jornada, hospedados em serviço externo de vídeo.
   identificação, registro profissional e formação.
 - **17/12/2026:** inclusão, na seção "Quem somos", do cartão de
   apresentação da co-criação do projeto.
+- **17/12/2026:** reorganização do cartão de apresentação da
+  co-criação do projeto em seções segregadas de formação, atuação e
+  estudos, no mesmo padrão do cartão do conteúdo clínico.
