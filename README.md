@@ -202,3 +202,4 @@ em pontos da jornada, hospedados em serviço externo de vídeo.
   co-criação do projeto: a seção referente ao papel exercido no
   projeto passou a anteceder as seções de formação, atuação e
   estudos.
+- **17/12/2026:** ajuste de apresentação dos cartões da aba Quem somos.
