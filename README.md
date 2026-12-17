@@ -95,7 +95,10 @@ profissional responsável pelo conteúdo clínico, com registro
 profissional e formação, e o da co-criação do projeto, responsável
 pela concepção, pela estrutura da jornada e pela publicação. Ambos os
 cartões seguem o mesmo padrão de apresentação, com informações
-segregadas em seções próprias de formação, atuação e estudos.
+segregadas em seções próprias. No cartão da co-criação, o papel
+exercido no projeto antecede as seções de formação, atuação e
+estudos, de modo que a função desempenhada seja identificada antes
+das credenciais.
 
 ### Cuidado
 
@@ -195,3 +198,7 @@ em pontos da jornada, hospedados em serviço externo de vídeo.
 - **17/12/2026:** reorganização do cartão de apresentação da
   co-criação do projeto em seções segregadas de formação, atuação e
   estudos, no mesmo padrão do cartão do conteúdo clínico.
+- **17/12/2026:** inversão da ênfase no cartão de apresentação da
+  co-criação do projeto: a seção referente ao papel exercido no
+  projeto passou a anteceder as seções de formação, atuação e
+  estudos.
