@@ -64,7 +64,7 @@
     border-top:1px solid var(--line);
     padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
   }
-  .bottomnav-in{display:grid; grid-template-columns:repeat(4,1fr); max-width:640px; margin:0 auto}
+  .bottomnav-in{display:grid; grid-template-columns:repeat(5,1fr); max-width:640px; margin:0 auto}
   .bottomnav button{
     border:0; background:transparent; color:var(--muted); font-size:.72rem; font-weight:700;
     display:flex; flex-direction:column; align-items:center; gap:2px; padding:9px 2px 7px; min-height:56px;
@@ -178,6 +178,11 @@
     display:flex; flex-direction:column; gap:8px; min-height:44px;
   }
   .mod-card h3{font-size:1.28rem}
+  .letra-modulo{font-family:"Lora",serif; font-size:2.6rem; font-weight:700; line-height:1; color:var(--teal)}
+  .letra-modulo span{color:var(--amber)}
+  .letras-verdade{display:flex; gap:6px; flex-wrap:wrap; margin-top:14px}
+  .letras-verdade span{font-family:"Lora",serif; font-weight:700; font-size:1.15rem; width:2rem; height:2rem; display:grid; place-items:center; border:1px solid var(--border); border-radius:10px; color:var(--teal); background:var(--surface)}
+  .letras-verdade span.done{background:var(--teal); color:#fff}
   .mod-card p{color:var(--muted); font-size:.95rem; flex:1}
   .chip-row{display:flex; flex-wrap:wrap; gap:6px}
   .chip{
@@ -290,6 +295,7 @@
       <button data-nav="inicio" aria-current="page">Início</button>
       <button data-nav="jornada">Jornada</button>
       <button data-nav="modulos">Módulos</button>
+      <button data-nav="temas">Temas</button>
       <button data-nav="cuidado">Cuidado</button>
     </nav>
   </div>
@@ -306,8 +312,8 @@
           <p class="sintese">tornando-se pessoa, construindo relações e desenvolvendo possibilidades.</p>
           <p class="lede">Olá! Você está diante de um <strong>NOVO PROJETO</strong> em psicologia. Nossa ideia central, é oferecer um espaço de desenvolvimento humano que articula três dimensões: existencial, humanista e desenvolvimento.</p>
           <div class="hero-cta">
-            <button class="btn btn-primary" id="ctaContinue">Começar a jornada</button>
-            <button class="btn btn-ghost" data-goto="modulos">Ver os módulos</button>
+            <button class="btn btn-primary" id="ctaContinue">Começar a Jornada — Módulos</button>
+            <button class="btn btn-ghost" data-goto="temas">Temas da hipermodernidade</button>
           </div>
           <p class="muted small" style="margin-top:14px">Autoconhecimento e psicoeducação sobre estresse ocupacional — sem diagnóstico automático, sem rótulos: entendimento primeiro. Em sofrimento intenso, ligue <strong>188</strong> (CVV).</p>
         </div>
@@ -374,7 +380,8 @@
   <!-- ================= MÓDULOS ================= -->
   <section class="view" id="view-modulos">
     <div class="view-head">
-      <h2>Módulos</h2>
+      <h2>Começar a Jornada — Módulos</h2>
+      <div class="letras-verdade" id="letrasVerdade" aria-label="Módulos-letra: V, E, R, D, A, D, E"></div>
       <p>Cada módulo trata de um tema e é feito de passos curtos: conteúdo, reflexão, exercício e check-in, de poucos minutos cada. A pontuação de cada módulo fica dentro dele, junto da sua autoavaliação ao concluir.</p>
       <div class="notice" style="margin-top:14px; max-width:760px"><strong>Em construção.</strong> Os módulos abaixo são uma primeira versão e novos temas ainda estão sendo preparados. Você já pode percorrer o que está aqui — só saiba que o conteúdo ainda vai crescer e mudar.</div>
     </div>
@@ -382,9 +389,19 @@
     <div class="grid grid-3" id="moduleGrid"></div>
   </section>
 
+  <!-- ================= TEMAS DA HIPERMODERNIDADE ================= -->
+  <section class="view" id="view-temas">
+    <div class="view-head">
+      <h2>Temas da hipermodernidade</h2>
+      <p>Temas do nosso tempo, abordados em passo a passo, com pontuação própria dentro de cada tema e autoavaliação de percepção ao concluir — no mesmo padrão dos módulos da jornada.</p>
+      <div class="notice" style="margin-top:14px; max-width:760px"><strong>Em construção.</strong> Os temas abaixo estão sendo preparados pela equipe. A estrutura de passos já está pronta; o conteúdo de cada tema chega em breve.</div>
+    </div>
+    <div class="grid grid-3" id="temaGrid"></div>
+  </section>
+
   <!-- detalhe do módulo -->
   <section class="view" id="view-modulo">
-    <button class="back" data-goto="modulos">← Todos os módulos</button>
+    <button class="back" id="detailBack" data-goto="modulos">← Voltar</button>
     <div id="moduleDetail"></div>
   </section>
 
@@ -423,7 +440,7 @@
           <li><strong>Não é diagnóstico.</strong> Nenhum check-in aqui conclui que você tem ou não tem um transtorno.</li>
           <li><strong>Não substitui terapia</strong> nem acompanhamento médico ou psicológico.</li>
           <li><strong>Não é atendimento de urgência.</strong> Em crise, procure ajuda imediata (abaixo).</li>
-          <li><strong>Pontos e autoavaliação não são saúde.</strong> Os pontos de cada módulo só incentivam a constância, e a autoavaliação é um registro da sua percepção — nenhum dos dois classifica você.</li>
+          <li><strong>Pontos e autoavaliação não são saúde.</strong> Os pontos de cada módulo e tema só incentivam a constância, e a autoavaliação é um registro da sua percepção — nenhum dos dois classifica você.</li>
         </ul>
       </div>
       <div class="card">
@@ -439,7 +456,7 @@
         <h3 class="serif" style="font-size:1.3rem">Seus dados neste aparelho</h3>
         <p class="save-status" id="saveStatus2">Seu progresso é salvo automaticamente neste aparelho.</p>
         <ul class="clean">
-          <li><strong>O que fica salvo:</strong> passos concluídos, pontos de cada módulo, autoavaliações, reflexões escritas e check-in do dia — tudo guardado apenas neste aparelho.</li>
+          <li><strong>O que fica salvo:</strong> passos concluídos, pontos de cada módulo e tema, autoavaliações, reflexões escritas e check-in do dia — tudo guardado apenas neste aparelho.</li>
           <li><strong>O que não acontece:</strong> sem conta, sem servidor e sem coleta. Ninguém recebe o que você escreve; fechar e reabrir retoma de onde você parou.</li>
           <li><strong>Aparelho compartilhado:</strong> quem usa o mesmo navegador pode ver seu progresso e reflexões. Nesse caso, baixe uma cópia do seu progresso e apague os dados ao terminar.</li>
           <li><strong>Cópia do progresso:</strong> o arquivo que você baixar é a única cópia fora daqui — guarde-o como guardaria um diário. Você pode restaurá-lo aqui mesmo, em outro aparelho.</li>
@@ -479,6 +496,8 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20c6-1 4-6 8-8s6-4 8-8"/><circle cx="4" cy="20" r="1.6" fill="currentColor"/><circle cx="20" cy="4" r="1.6" fill="currentColor"/></svg>Jornada</button>
     <button data-nav="modulos">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="8" height="8" rx="2"/><rect x="13" y="4" width="8" height="8" rx="2"/><rect x="3" y="14" width="8" height="8" rx="2"/><rect x="13" y="14" width="8" height="8" rx="2"/></svg>Módulos</button>
+    <button data-nav="temas">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>Temas</button>
     <button data-nav="cuidado">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 20s-7-4.3-9-9c-1.2-3 .8-6 4-6 2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3.2 0 5.2 3 4 6-2 4.7-9 9-9 9z"/></svg>Cuidado</button>
   </div>
@@ -502,7 +521,7 @@ var ETAPAS = [
 
 var MODULES = [
   {
-    id:"sinais", titulo:"Reconhecer os sinais", tema:"Estresse ocupacional", etapa:"Reconhecer",
+    id:"sinais", letra:"V", colecao:"modulos", titulo:"Reconhecer os sinais", tema:"Estresse ocupacional", etapa:"Reconhecer",
     descricao:"O estresse raramente chega de repente: ele avisa. Aprenda a ler os avisos do corpo e do comportamento.",
     telas:[
       { tipo:"Conteúdo", titulo:"Estresse é resposta, não defeito",
@@ -517,7 +536,7 @@ var MODULES = [
     ]
   },
   {
-    id:"nomear", titulo:"Nomear o que sinto", tema:"Emoções no trabalho", etapa:"Nomear",
+    id:"nomear", letra:"E", colecao:"modulos", titulo:"Nomear o que sinto", tema:"Emoções no trabalho", etapa:"Nomear",
     descricao:"“Estou mal” é um começo, não uma resposta. Um vocabulário emocional mais fino muda o que você faz com o que sente.",
     telas:[
       { tipo:"Conteúdo", titulo:"Emoção é informação",
@@ -532,7 +551,7 @@ var MODULES = [
     ]
   },
   {
-    id:"corpo", titulo:"Corpo, sono e energia", tema:"Sono e recuperação", etapa:"Compreender",
+    id:"corpo", letra:"R", colecao:"modulos", titulo:"Corpo, sono e energia", tema:"Sono e recuperação", etapa:"Compreender",
     descricao:"A mente não trabalha separada do corpo. Sono, movimento e pausas são a base material da saúde mental.",
     telas:[
       { tipo:"Conteúdo", titulo:"Sono não é luxo",
@@ -547,7 +566,7 @@ var MODULES = [
     ]
   },
   {
-    id:"respirar", titulo:"Regular a ativação", tema:"Respiração e pausa", etapa:"Regular",
+    id:"respirar", letra:"D", colecao:"modulos", titulo:"Regular a ativação", tema:"Respiração e pausa", etapa:"Regular",
     descricao:"Quando a tensão sobe, o corpo pode ser a porta de saída mais rápida. Respiração lenta e atenção ao presente, sem misticismo.",
     telas:[
       { tipo:"Conteúdo", titulo:"Por que respirar devagar funciona",
@@ -562,7 +581,7 @@ var MODULES = [
     ]
   },
   {
-    id:"limites", titulo:"Limites e comunicação", tema:"Limites no trabalho", etapa:"Agir",
+    id:"limites", letra:"A", colecao:"modulos", titulo:"Limites e comunicação", tema:"Limites no trabalho", etapa:"Agir",
     descricao:"Dizer “não” com respeito, pedir o que precisa e negociar prazos: habilidades que protegem a saúde sem romper relações.",
     telas:[
       { tipo:"Conteúdo", titulo:"Limite não é muro",
@@ -577,7 +596,7 @@ var MODULES = [
     ]
   },
   {
-    id:"sentido", titulo:"Valores, sentido e próximos passos", tema:"Sentido e direção", etapa:"Sustentar",
+    id:"sentido", letra:"D", colecao:"modulos", titulo:"Valores, sentido e próximos passos", tema:"Sentido e direção", etapa:"Sustentar",
     descricao:"Cuidar da mente também é perguntar para onde a vida está indo — e alinhar o trabalho ao que importa.",
     telas:[
       { tipo:"Conteúdo", titulo:"Valores são bússola, não meta",
@@ -590,7 +609,22 @@ var MODULES = [
       { tipo:"Check-in", titulo:"Um passo de cada vez",
         texto:"Escolha um único passo para os próximos sete dias — pequeno o bastante para caber na vida real.\n\nAnote, conte para alguém de confiança e revise na semana que vem. Constância humilde vence intensidade breve." }
     ]
-  }
+  },
+  {
+    id:"letra-e-final", letra:"E", colecao:"modulos", titulo:"Módulo E", tema:"Em construção", etapa:"Sustentar",
+    descricao:"O sétimo módulo-letra da jornada VERDADE está em construção. O conteúdo chega em breve.",
+    telas:[]
+  },
+  /* Temas da hipermodernidade: mesma estrutura de passos/pontos/autoavaliação
+     dos módulos; conteúdo em construção, sem texto clínico inventado. */
+  { id:"tema-estresse", colecao:"temas", titulo:"Estresse", tema:"Hipermodernidade", etapa:"Reconhecer",
+    descricao:"Tema em construção. O passo a passo chega em breve.", telas:[] },
+  { id:"tema-angustia", colecao:"temas", titulo:"Angústia", tema:"Hipermodernidade", etapa:"Nomear",
+    descricao:"Tema em construção. O passo a passo chega em breve.", telas:[] },
+  { id:"tema-conflitos-geracionais", colecao:"temas", titulo:"Conflitos geracionais", tema:"Hipermodernidade", etapa:"Compreender",
+    descricao:"Tema em construção. O passo a passo chega em breve.", telas:[] },
+  { id:"tema-transtornos", colecao:"temas", titulo:"Transtornos", tema:"Hipermodernidade", etapa:"Compreender",
+    descricao:"Tema em construção. O passo a passo chega em breve.", telas:[] }
 ];
 
 /* ================= estado + persistência local (degrau 1) =================
@@ -599,7 +633,7 @@ var MODULES = [
    O esquema é versionado; ao publicar conteúdo oficial novo, basta subir
    CONTEUDO_VERSAO — módulos oficiais são atualizados e o progresso e os
    rascunhos da pessoa são preservados na migração. */
-var CONTEUDO_VERSAO = 2;
+var CONTEUDO_VERSAO = 3;
 var STORAGE_KEY = "verdade:degrau1:v1";
 var MODULOS_OFICIAIS = JSON.parse(JSON.stringify(MODULES));
 var IDS_OFICIAIS = {};
@@ -623,7 +657,7 @@ var state = {
 var BADGES = [
   { id:"primeiro", nome:"Primeiro passo", teste:function(){ return totalConcluidas() >= 1; } },
   { id:"explorador", nome:"Explorador", teste:function(){ return totalConcluidas() >= 3; } },
-  { id:"modulo", nome:"Módulo completo", teste:function(){ return MODULES.some(moduloCompleto); } },
+  { id:"modulo", nome:"Módulo completo", teste:function(){ return modulosJornada().some(moduloCompleto); } },
   { id:"constancia", nome:"Constância", teste:function(){ return totalConcluidas() >= 8; } }
 ];
 
@@ -633,7 +667,7 @@ function esc(s){
     return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
   });
 }
-function totalTelas(){ return MODULES.reduce(function(a,m){ return a + m.telas.length; }, 0); }
+function totalTelas(){ return modulosJornada().reduce(function(a,m){ return a + m.telas.length; }, 0); }
 function totalConcluidas(){ return Object.keys(state.concluidas).length; }
 function concluidasDoModulo(m){
   return m.telas.filter(function(_,i){ return state.concluidas[m.id + ":" + i]; }).length;
@@ -641,6 +675,14 @@ function concluidasDoModulo(m){
 function moduloCompleto(m){ return m.telas.length > 0 && concluidasDoModulo(m) === m.telas.length; }
 function pontosDoModulo(m){ return concluidasDoModulo(m) * 10; }
 function acharModulo(id){ return MODULES.filter(function(m){ return m.id === id; })[0]; }
+function modulosJornada(){ return MODULES.filter(function(m){ return m.colecao !== "temas"; }); }
+function temasHiper(){ return MODULES.filter(function(m){ return m.colecao === "temas"; }); }
+var LETRAS = ["V","E","R","D","A","D","E"];
+function letraDoModulo(m){
+  if (m.letra) return m.letra;
+  var i = modulosJornada().indexOf(m);
+  return LETRAS[i] || "";
+}
 
 var toastTimer = null;
 function toast(msg){
@@ -661,19 +703,21 @@ function serializarTela(t){
   return o;
 }
 function serializarModulo(m){
-  return { id:m.id, titulo:m.titulo, tema:m.tema, etapa:m.etapa, descricao:m.descricao,
+  return { id:m.id, letra:m.letra, colecao:m.colecao, titulo:m.titulo, tema:m.tema, etapa:m.etapa, descricao:m.descricao,
            telas: m.telas.map(serializarTela) };
 }
 function sanitizarModulos(dados){
   if (!Array.isArray(dados) || !dados.length) throw new Error("formato");
   var usados = {};
   return dados.map(function(m){
-    if (!m || !m.titulo || !Array.isArray(m.telas) || !m.telas.length) throw new Error("formato");
+    if (!m || !m.titulo || !Array.isArray(m.telas)) throw new Error("formato");
     var base = slug(String(m.id || m.titulo)), id = base, n = 2;
     while (usados[id]) { id = base + "-" + n; n++; }
     usados[id] = true;
     return {
       id: id,
+      letra: m.letra ? String(m.letra) : undefined,
+      colecao: m.colecao === "temas" ? "temas" : "modulos",
       titulo: String(m.titulo),
       tema: String(m.tema || "Tema livre"),
       etapa: ETAPAS.some(function(e){ return e.nome === m.etapa; }) ? m.etapa : "Reconhecer",
@@ -824,7 +868,7 @@ window.addEventListener("storage", function(ev){
 });
 
 /* ================= navegação ================= */
-var VIEWS = ["inicio","jornada","modulos","modulo","player","cuidado"];
+var VIEWS = ["inicio","jornada","modulos","temas","modulo","player","cuidado"];
 function mostrar(view){
   VIEWS.forEach(function(v){
     document.getElementById("view-" + v).classList.toggle("active", v === view);
@@ -846,7 +890,7 @@ document.querySelectorAll("[data-goto]").forEach(function(b){
 function renderProgresso(){
   var done = totalConcluidas(), total = totalTelas();
   $("#screensDone").textContent = done;
-  $("#modulesDone").textContent = MODULES.filter(moduloCompleto).length;
+  $("#modulesDone").textContent = modulosJornada().filter(moduloCompleto).length;
   var pct = total ? Math.round(done / total * 100) : 0;
   $("#progressBar").style.width = pct + "%";
   $("#progressBarWrap").setAttribute("aria-valuenow", pct);
@@ -857,7 +901,7 @@ function renderProgresso(){
     var earned = b.teste();
     return '<span class="badge' + (earned ? " earned" : "") + '">' + (earned ? "✓ " : "") + esc(b.nome) + "</span>";
   }).join("");
-  $("#ctaContinue").textContent = done === 0 ? "Começar a jornada" : "Continuar de onde parei";
+  $("#ctaContinue").textContent = done === 0 ? "Começar a Jornada — Módulos" : "Continuar de onde parei";
   var ret = $("#resumeInfo");
   if (ret) {
     if (state.ultimaPosicao && done > 0) {
@@ -918,7 +962,7 @@ $("#checkinBtn").addEventListener("click", function(){
 /* ================= jornada ================= */
 function renderJornada(){
   $("#funnel").innerHTML = ETAPAS.map(function(e, i){
-    var mods = MODULES.filter(function(m){ return m.etapa === e.nome; });
+    var mods = modulosJornada().filter(function(m){ return m.etapa === e.nome; });
     var done = mods.length > 0 && mods.every(moduloCompleto);
     var nomes = mods.map(function(m){ return m.titulo; }).join(" · ") || "Em construção — novos módulos chegam em breve.";
     return '<div class="stage' + (done ? " done" : "") + '">' +
@@ -948,33 +992,63 @@ function renderFiltros(){
     });
   });
 }
-function renderModulos(){
-  var lista = MODULES.filter(function(m){ return state.filtro === "Todas" || m.etapa === state.filtro; });
-  $("#moduleGrid").innerHTML = lista.length ? lista.map(function(m){
-    var done = concluidasDoModulo(m);
-    return '<button type="button" class="mod-card" data-modulo="' + esc(m.id) + '">' +
-      '<span class="chip-row"><span class="chip">' + esc(m.etapa) + '</span><span class="chip amber">' + esc(m.tema) + '</span>' +
-      '<span class="chip review">em construção</span></span>' +
-      "<h3>" + esc(m.titulo) + "</h3><p>" + esc(m.descricao) + "</p>" +
-      '<span class="mod-meta"><span>' + done + " de " + m.telas.length + " passos · ★ " + pontosDoModulo(m) + " pts neste módulo" +
-      (state.autoavaliacoes[m.id] ? " · autoavaliação " + state.autoavaliacoes[m.id].valor + "/5" : "") +
-      '</span><span class="open">' + (moduloCompleto(m) ? "Revisitar ✓" : "Abrir →") + "</span></span></button>";
-  }).join("") : '<p class="muted">Em construção — ainda não há módulo nesta etapa. Novos temas chegam em breve.</p>';
-  document.querySelectorAll("[data-modulo]").forEach(function(b){
+function cartaoModulo(m, comLetra){
+  var done = concluidasDoModulo(m);
+  var letra = comLetra ? letraDoModulo(m) : "";
+  return '<button type="button" class="mod-card" data-modulo="' + esc(m.id) + '">' +
+    (letra ? '<span class="letra-modulo" aria-hidden="true">' + esc(letra) + '</span>' : '') +
+    '<span class="chip-row">' + (letra ? '<span class="chip">Módulo ' + esc(letra) + '</span>' : '') +
+    '<span class="chip">' + esc(m.etapa) + '</span><span class="chip amber">' + esc(m.tema) + '</span>' +
+    '<span class="chip review">em construção</span></span>' +
+    "<h3>" + esc(m.titulo) + "</h3><p>" + esc(m.descricao) + "</p>" +
+    '<span class="mod-meta"><span>' + (m.telas.length
+      ? done + " de " + m.telas.length + " passos · ★ " + pontosDoModulo(m) + " pts neste " + (m.colecao === "temas" ? "tema" : "módulo")
+      : "passo a passo em construção") +
+    (state.autoavaliacoes[m.id] ? " · autoavaliação " + state.autoavaliacoes[m.id].valor + "/5" : "") +
+    '</span><span class="open">' + (moduloCompleto(m) ? "Revisitar ✓" : "Abrir →") + "</span></span></button>";
+}
+function ligarCartoes(escopo){
+  (escopo || document).querySelectorAll("[data-modulo]").forEach(function(b){
     b.addEventListener("click", function(){ abrirModulo(b.getAttribute("data-modulo")); });
   });
+}
+function renderLetras(){
+  var el = $("#letrasVerdade"); if (!el) return;
+  el.innerHTML = modulosJornada().slice(0,7).map(function(m){
+    return '<span class="' + (moduloCompleto(m) ? "done" : "") + '" title="' + esc(m.titulo) + '">' + esc(letraDoModulo(m)) + "</span>";
+  }).join("");
+}
+function renderTemas(){
+  var el = $("#temaGrid"); if (!el) return;
+  el.innerHTML = temasHiper().map(function(m){ return cartaoModulo(m, false); }).join("") ||
+    '<p class="muted">Em construção — os temas chegam em breve.</p>';
+  ligarCartoes(el);
+}
+function renderModulos(){
+  renderLetras();
+  var lista = modulosJornada().filter(function(m){ return state.filtro === "Todas" || m.etapa === state.filtro; });
+  $("#moduleGrid").innerHTML = lista.length ? lista.map(function(m){ return cartaoModulo(m, true); }).join("") : '<p class="muted">Em construção — ainda não há módulo nesta etapa. Novos temas chegam em breve.</p>';
+  ligarCartoes($("#moduleGrid"));
 }
 function abrirModulo(id){
   var m = acharModulo(id);
   if (!m) { toast("Módulo não encontrado."); return; }
   state.moduloAtual = id;
   var done = concluidasDoModulo(m);
+  var ehTema = m.colecao === "temas";
+  var letra = ehTema ? "" : letraDoModulo(m);
+  var back = $("#detailBack");
+  if (back) { back.setAttribute("data-goto", ehTema ? "temas" : "modulos");
+    back.textContent = ehTema ? "← Temas da hipermodernidade" : "← Módulos V·E·R·D·A·D·E"; }
   $("#moduleDetail").innerHTML =
-    '<div class="chip-row" style="margin-bottom:10px"><span class="chip">' + esc(m.etapa) + '</span>' +
+    (letra ? '<div class="letra-modulo" aria-hidden="true">' + esc(letra) + '</div>' : '') +
+    '<div class="chip-row" style="margin:10px 0"><span class="chip">' + (letra ? "Módulo " + esc(letra) + " · " : "") + esc(m.etapa) + '</span>' +
     '<span class="chip amber">' + esc(m.tema) + '</span><span class="chip review">em construção</span></div>' +
     '<h2 class="serif" style="font-size:clamp(1.7rem,5vw,2.4rem)">' + esc(m.titulo) + "</h2>" +
     '<p class="muted" style="margin-top:8px; max-width:40rem">' + esc(m.descricao) + "</p>" +
-    '<p class="small muted" style="margin-top:10px">' + m.telas.length + " passos · cerca de " + (m.telas.length * 3) + " minutos</p>" +
+    (m.telas.length
+      ? '<p class="small muted" style="margin-top:10px">' + m.telas.length + " passos · cerca de " + (m.telas.length * 3) + " minutos</p>"
+      : '<div class="notice" style="margin-top:14px; max-width:760px"><strong>Em construção.</strong> O passo a passo ' + (ehTema ? "deste tema" : "deste módulo") + ' ainda está sendo preparado pela equipe e chega em breve. A estrutura de passos, pontos e autoavaliação já está pronta para recebê-lo.</div>') +
     progressoDoModulo(m) +
     acaoDoModulo(m) +
     autoavaliacaoDoModulo(m) +
@@ -1004,12 +1078,13 @@ function abrirModulo(id){
 }
 
 function progressoDoModulo(m){
+  if (!m.telas.length) return "";
   var done = concluidasDoModulo(m), total = m.telas.length;
   var pct = total ? Math.round(done / total * 100) : 0;
-  return '<div class="mod-progress" aria-label="Progresso deste módulo">' +
-    '<div class="row"><strong>Passos deste módulo: ' + done + " de " + total + "</strong>" +
-    '<span class="pts">★ ' + pontosDoModulo(m) + " pts neste módulo</span></div>" +
-    '<div class="bar" role="progressbar" aria-label="Passos concluídos neste módulo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '"><div style="width:' + pct + '%"></div></div>' +
+  return '<div class="mod-progress" aria-label="Progresso">' +
+    '<div class="row"><strong>Passos deste ' + (m.colecao === "temas" ? "tema" : "módulo") + ': ' + done + " de " + total + "</strong>" +
+    '<span class="pts">★ ' + pontosDoModulo(m) + " pts neste " + (m.colecao === "temas" ? "tema" : "módulo") + "</span></div>" +
+    '<div class="bar" role="progressbar" aria-label="Passos concluídos" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '"><div style="width:' + pct + '%"></div></div>' +
     '<p class="muted small">Cada passo concluído vale 10 pontos aqui dentro. Pontos incentivam a constância — não medem saúde.</p></div>';
 }
 function autoavaliacaoDoModulo(m){
@@ -1031,17 +1106,19 @@ function autoavaliacaoDoModulo(m){
     '<div class="scale-ends"><span>ainda confuso para mim</span><span>mais claro para mim</span></div>' + salvo + "</div>";
 }
 function acaoDoModulo(m){
+  if (!m.telas.length) return "";
   var proxima = -1;
   for (var i = 0; i < m.telas.length; i++) if (!state.concluidas[m.id + ":" + i]) { proxima = i; break; }
   if (proxima > 0)
     return '<p style="margin-top:14px"><button class="btn btn-primary" data-continuar="' + proxima + '">Continuar do passo ' + (proxima + 1) + "</button></p>";
   if (proxima === -1) {
-    var idx = MODULES.indexOf(m), seguinte = null;
-    for (var j = idx + 1; j < MODULES.length; j++) if (!moduloCompleto(MODULES[j])) { seguinte = MODULES[j]; break; }
-    if (!seguinte) for (var k = 0; k < idx; k++) if (!moduloCompleto(MODULES[k])) { seguinte = MODULES[k]; break; }
-    return '<p class="muted" style="margin-top:14px">Módulo completo. ✓</p>' + (seguinte
-      ? '<p style="margin-top:10px"><button class="btn btn-primary" data-proximo="' + esc(seguinte.id) + '">Próximo módulo: ' + esc(seguinte.titulo) + " →</button></p>"
-      : '<p class="muted" style="margin-top:6px">Você concluiu todos os módulos atuais. Novos temas estão em construção e chegam em breve.</p>');
+    var colecao = m.colecao === "temas" ? temasHiper() : modulosJornada();
+    var idx = colecao.indexOf(m), seguinte = null;
+    for (var j = idx + 1; j < colecao.length; j++) if (colecao[j].telas.length && !moduloCompleto(colecao[j])) { seguinte = colecao[j]; break; }
+    if (!seguinte) for (var k = 0; k < idx; k++) if (colecao[k].telas.length && !moduloCompleto(colecao[k])) { seguinte = colecao[k]; break; }
+    return '<p class="muted" style="margin-top:14px">' + (m.colecao === "temas" ? "Tema" : "Módulo") + ' completo. ✓</p>' + (seguinte
+      ? '<p style="margin-top:10px"><button class="btn btn-primary" data-proximo="' + esc(seguinte.id) + '">Próximo " + (m.colecao === "temas" ? "tema" : "módulo") + ": ' + esc(seguinte.titulo) + " →</button></p>"
+      : '<p class="muted" style="margin-top:6px">Você concluiu tudo o que já está disponível aqui. O restante está em construção e chega em breve.</p>');
   }
   return "";
 }
@@ -1065,7 +1142,7 @@ function abrirTela(i){
   }).join("");
   var html = '<span class="chip">' + esc(t.tipo) + "</span>" +
     '<span class="muted small" style="margin-left:10px">' + esc(m.titulo) + " · passo " + (i + 1) + " de " + m.telas.length +
-    " · ★ " + pontosDoModulo(m) + " pts neste módulo</span>" +
+    " · ★ " + pontosDoModulo(m) + " pts neste " + (m.colecao === "temas" ? "tema" : "módulo") + "</span>" +
     "<h3>" + esc(t.titulo) + "</h3>" +
     '<p class="body">' + esc(t.texto) + "</p>";
   if (t.tipo === "Reflexão") {
@@ -1083,7 +1160,7 @@ function abrirTela(i){
   var bb = document.getElementById("breathBtn");
   if (bb) bb.addEventListener("click", alternarRespiracao);
   $("#playerPrev").disabled = i === 0;
-  $("#playerNext").textContent = i === m.telas.length - 1 ? "Concluir módulo" : "Concluir e avançar";
+  $("#playerNext").textContent = i === m.telas.length - 1 ? (m.colecao === "temas" ? "Concluir tema" : "Concluir módulo") : "Concluir e avançar";
   mostrar("player");
 }
 function alternarRespiracao(){
@@ -1125,11 +1202,11 @@ $("#playerNext").addEventListener("click", function(){
     state.pontos = totalConcluidas() * 10;
     salvar();
     renderProgresso();
-    toast(moduloCompleto(m) ? "Módulo completo: ★ " + pontosDoModulo(m) + " pts. Agora você pode se autoavaliar." : "Passo concluído: ★ " + pontosDoModulo(m) + " pts neste módulo.");
+    toast(moduloCompleto(m) ? (m.colecao === "temas" ? "Tema" : "Módulo") + " completo: ★ " + pontosDoModulo(m) + " pts. Agora você pode se autoavaliar." : "Passo concluído: ★ " + pontosDoModulo(m) + " pts neste " + (m.colecao === "temas" ? "tema" : "módulo") + ".");
   }
   pararRespiracao();
   if (state.telaAtual < m.telas.length - 1) abrirTela(state.telaAtual + 1);
-  else { renderModulos(); renderJornada(); abrirModulo(m.id); }
+  else { renderModulos(); renderTemas(); renderJornada(); abrirModulo(m.id); }
 });
 $("#ctaContinue").addEventListener("click", function(){
   if (state.ultimaPosicao && !state.concluidas[state.ultimaPosicao.modulo + ":" + state.ultimaPosicao.tela]) {
@@ -1137,13 +1214,14 @@ $("#ctaContinue").addEventListener("click", function(){
     abrirTela(state.ultimaPosicao.tela);
     return;
   }
-  for (var i = 0; i < MODULES.length; i++) {
-    var m = MODULES[i];
+  var jornada = modulosJornada();
+  for (var i = 0; i < jornada.length; i++) {
+    var m = jornada[i];
     for (var j = 0; j < m.telas.length; j++) {
       if (!state.concluidas[m.id + ":" + j]) { state.moduloAtual = m.id; abrirTela(j); return; }
     }
   }
-  toast("Você concluiu todos os passos. Novos módulos estão em construção.");
+  toast("Você concluiu todos os passos disponíveis. O restante está em construção.");
   mostrar("modulos");
 });
 
@@ -1152,7 +1230,7 @@ function slug(texto){
     .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "modulo";
 }
 function atualizarTudo(){
-  renderProgresso(); renderJornada(); renderFiltros(); renderModulos();
+  renderProgresso(); renderJornada(); renderFiltros(); renderModulos(); renderTemas();
 }
 /* cópia do progresso: baixar / restaurar (aba Cuidado) */
 function estruturaJSON(){
