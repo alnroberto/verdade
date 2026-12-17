@@ -137,14 +137,36 @@ em pontos da jornada, hospedados em serviço externo de vídeo.
 
 - **11/12/2026:** primeira versão funcional da aplicação, com módulos
   de percurso guiado.
-- **16/12/2026:** publicação em endereço público permanente, com acesso
-  direto e sem cadastro; implementação do armazenamento local do
-  progresso no aparelho; marcação "em construção" nos conteúdos não
-  consolidados;
-  elaboração do documento de governança e fluxo.
-- **17/12/2026:** definição do nome do projeto como Terapia Verdade;
-  transferência da pontuação do cabeçalho para o interior de cada
-  módulo, com autoavaliação de percepção; incorporação da apresentação
-  Existencial-Humanista à tela inicial; organização dos módulos nas
-  letras V·E·R·D·A·D·E e criação da área de Temas da hipermodernidade;
-  documentação do projeto neste repositório.
+- **16/12/2026 (tarde):** publicação da aplicação em endereço público
+  permanente, com acesso direto e sem cadastro.
+- **16/12/2026:** início da elaboração dos textos dos módulos pela
+  autoria clínica; definição do fluxo de atualização e de republicação
+  no mesmo endereço.
+- **16/12/2026 (fim de tarde):** implementação do armazenamento local
+  do progresso no aparelho, sem conta, sem servidor e sem coleta, com
+  retomada do percurso ("continuar de onde parou"), exclusão dos
+  dados salvos e cópia de segurança manual; remoção de conteúdo
+  interno de desenvolvimento da interface pública; marcação "em
+  construção" nos conteúdos não consolidados; elaboração do documento
+  de governança e fluxo; mapeamento, sem implementação, do
+  agendamento de consulta — com formulário sem informação clínica — e
+  de registros audiovisuais de empatia.
+- **16/12/2026 (noite):** registro da proposta de fundamentação
+  Existencial-Humanista — missão, visão, valores, filosofia e síntese
+  conceitual — para avaliação e consenso.
+- **17/12/2026:** definição do nome do projeto como Terapia Verdade.
+- **17/12/2026 (item 1):** transferência da pontuação do cabeçalho
+  para o interior de cada módulo, com passos pontuados e autoavaliação
+  de percepção ao concluir.
+- **17/12/2026 (item 2):** incorporação da apresentação
+  Existencial-Humanista à tela inicial, com as três dimensões e as
+  referências a Kierkegaard e Rogers; posteriormente, exibição do
+  texto completo diretamente na tela inicial, sem seção expansível.
+- **17/12/2026 (item 3):** definição dos botões "Começar a Jornada —
+  Módulos" e "Temas da hipermodernidade"; organização dos módulos nas
+  letras V·E·R·D·A·D·E, com o sétimo módulo em construção; criação da
+  área de Temas da hipermodernidade — estresse, angústia, conflitos
+  geracionais e transtornos — com passo a passo pontuado.
+- **17/12/2026:** documentação do projeto neste repositório, com
+  README e documento de governança em linguagem impessoal e
+  científica.
