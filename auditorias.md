@@ -209,6 +209,178 @@ e abandono. A avaliação heurística identifica problemas prováveis de
 interface; não substitui observação de uso real nem constitui
 validação clínica do conteúdo.
 
+## Tecnologia calma — princípios de Calm Technology, 17/12/2026
+
+Varredura da aplicação segundo os oito princípios de Calm
+Technology formulados por Amber Case. O recorte foi o mesmo das
+demais avaliações de experiência: primeira visita em telefone
+celular, por pessoa em sofrimento ocupacional, observando quanto de
+atenção a interface exige, como informa e onde a tecnologia pesa
+mais do que o problema pede. A varredura não altera conteúdo
+clínico; sugestões que tocam conteúdo ou linguagem terapêutica
+ficam registradas para deliberação com a autoria clínica.
+
+Resultado geral: a aplicação já é calma por desenho em pontos
+estruturais — não envia notificações, não exige conta, não coleta
+dados, não ranqueia nem compara pessoas, guarda progresso e
+reflexões somente no aparelho, retoma de onde a pessoa parou e
+respeita modo escuro e movimento reduzido do sistema. As tensões
+concentram-se em três frentes: métricas de desempenho (pontos e
+selos) em uma proposta de acolhimento; ajuda imediata e contato
+humano pouco presentes na periferia da interface; e peso
+tecnológico maior que o necessário, na imagem principal embutida e
+nas fontes externas, com funcionamento sem rede ainda não
+garantido.
+
+### 1. Exigir o mínimo de atenção possível — parcial
+
+A favor: nenhum mecanismo chama a pessoa de volta — sem
+notificações, sem conta, sem fluxo contínuo de conteúdo, sem
+publicidade e sem pedidos de permissão. O uso é iniciado pela
+pessoa, em passos curtos, com retomada direta do ponto em que
+parou e registro do dia desenhado para cerca de trinta segundos.
+
+Em tensão: a tela inicial apresenta título, imagem, apresentação
+institucional, três dimensões e texto expansível antes do registro
+do dia e do progresso; a navegação reúne seis destinos; e pontos,
+selos, percentual e mensagens temporárias disputam atenção em
+vários lugares. Sugestão registrada: encurtar o caminho entre
+chegar, começar e encontrar ajuda, e reduzir a presença das
+métricas, em conexão com o ponto de redução da gamificação já
+registrado para deliberação.
+
+### 2. Informar e criar calma — parcial
+
+A favor: linguagem acolhedora, paleta contida, modo escuro,
+respeito a movimento reduzido, avisos explícitos de que a
+aplicação não diagnostica nem classifica, transparência sobre
+limites e privacidade, exercício de respiração guiada e
+encaminhamento a ajuda profissional e a canais de emergência
+discáveis.
+
+Em tensão: contraste insuficiente nos pontos já medidos, termos
+técnicos na chegada, mensagens temporárias centradas em pontos e
+canal de ajuda imediata fora da primeira tela. A apresentação
+menciona contato para atendimento e eventos sem canal
+correspondente, o que informa uma possibilidade que a interface
+não entrega. Sugestão registrada: hierarquia mais serena na
+chegada, ajuda imediata discreta e permanente e mensagens de
+reconhecimento em lugar de celebração numérica, esta última a
+deliberar com a autoria clínica.
+
+### 3. Usar a periferia — parcial
+
+A favor: boa parte do estado é percebida sem leitura atenta —
+destino atual destacado na navegação, barra de progresso, letras
+V·E·R·D·A·D·E que se preenchem, pontos de passo no leitor,
+círculos de etapa que recebem marca de conclusão e indicador de
+salvamento com ponto colorido e horário. Nada interrompe a pessoa
+fora da aplicação.
+
+Em tensão: o número de passos concluídos tem grande destaque
+tipográfico, os pontos repetem-se em cartões, detalhe e leitor, e
+as mensagens temporárias ocupam o centro inferior da tela por
+poucos segundos — inclusive mensagens de erro, que desaparecem
+sem permanecer consultáveis. Sugestão registrada: deixar letras,
+pontos de passo e barra como sinais periféricos principais, com
+números em segundo plano, e tornar mensagens de erro persistentes
+até serem dispensadas.
+
+### 4. Ampliar o melhor da tecnologia e o melhor do humano — atende, com ressalvas
+
+A favor: a tecnologia faz o que faz bem sem ocupar o lugar da
+pessoa — lembra onde ela parou, salva reflexões no aparelho,
+sincroniza abas, sugere um ponto de partida a partir do registro
+do dia, marca o tempo da respiração e disca para canais de
+emergência. O humano permanece no centro: reflexão escrita,
+autoavaliação de percepção sem classificação, autoria clínica
+identificada, limites declarados e encaminhamento a
+acompanhamento profissional.
+
+Ressalvas: a sugestão automática a partir de três escalas pode
+soar como triagem se lida sem o aviso de que não é diagnóstico, e
+não oferece alternativa explícita de começar pelo início; a
+quantificação por pontos traduz constância em desempenho; e o
+contato humano prometido na apresentação não tem canal na
+interface. Sugestão registrada: apresentar a sugestão como uma
+possibilidade entre outras e definir o canal de contato ou ajustar
+a promessa.
+
+### 5. Comunicar sem precisar falar — parcial
+
+A favor: forma e cor comunicam estado sem texto — círculo da
+respiração que cresce e diminui nos tempos do exercício, letras
+que se preenchem, pontos de passo, barra, ícones de navegação,
+ponto de salvamento e modo escuro acompanhando o sistema. Não há
+som nem vibração impostos, o que protege o uso em ambientes
+compartilhados e de trabalho.
+
+Em tensão: parte dos sinais depende só de cor, com contraste
+insuficiente nos pontos medidos; o significado das letras aparece
+apenas ao passar o cursor, gesto inexistente em celular; e os
+critérios dos selos não são explicados. Sugestão registrada:
+reforçar cada sinal de cor com forma ou texto curto, corrigir os
+contrastes medidos e, se um dia houver som ou vibração no
+exercício de respiração, que seja apenas por escolha explícita da
+pessoa, nunca como padrão.
+
+### 6. Funcionar mesmo quando falha — parcial
+
+A favor: dado local corrompido não trava a aplicação, que começa
+limpa; falha de salvamento, como em navegação privada, é avisada
+com orientação de baixar cópia; cópia de segurança inválida ou
+grande demais é recusada sem alterar o estado; módulo inexistente
+gera mensagem em linguagem simples; abas do mesmo aparelho se
+sincronizam; e, carregada a página, o uso não depende de servidor
+da aplicação, pois não há conta nem coleta.
+
+Em tensão: não há garantia de funcionamento sem rede em visitas
+seguintes, pois não há instalação nem cache próprio da aplicação;
+a primeira carga depende da hospedagem e das fontes externas; a
+restauração de cópia substitui o estado atual sem confirmação nem
+desfazer; o botão voltar do navegador pode retirar a pessoa da
+aplicação; e mensagens de erro desaparecem em poucos segundos.
+Sugestão registrada: confirmação com resumo antes de restaurar,
+integração das telas ao histórico do navegador, mensagens de erro
+persistentes e avaliação futura de funcionamento sem rede, sem
+acrescentar conta ou coleta.
+
+### 7. Usar a quantidade mínima de tecnologia necessária — parcial
+
+A favor: a arquitetura é enxuta — página única, sem arcabouços,
+sem bibliotecas, sem conta, sem servidor de aplicação, sem
+analítica, sem rastreamento e sem pedidos de permissão de
+aparelho. A única requisição externa é a tipografia.
+
+Em tensão: o arquivo é pesado para o que entrega, com peso de
+rede medido em 653 KiB concentrado na imagem principal embutida, e
+as fontes externas acrescentam contato com servidor de terceiro e
+atraso de renderização, em atrito com a proposta de ausência de
+coleta. Permanecem ainda trechos de código sem uso decorrentes de
+correções anteriores. Sugestão registrada: reduzir a imagem
+principal, decidir entre fontes do sistema e tipografia própria
+hospedada junto à aplicação, e remover código morto em lote
+próprio testado — mantendo a ausência de conta, servidor e coleta.
+
+### 8. Respeitar as normas sociais — parcial
+
+A favor: não há exposição pública, comparação, ranking ou
+compartilhamento do percurso; reflexões ficam no aparelho, com
+aviso para aparelhos compartilhados, cópia de segurança sob
+controle da pessoa e exclusão completa dos dados; a linguagem
+evita rótulos e promessas de cura; autoria e limites são
+declarados; e pedir ajuda é apresentado como parte do caminho,
+não como fracasso.
+
+Em tensão: em aparelho compartilhado, progresso e reflexões
+permanecem visíveis a quem usa o mesmo navegador até serem
+apagados; pontos e selos importam uma cultura de desempenho para
+um espaço de cuidado; e a promessa institucional de contato sem
+canal correspondente quebra uma expectativa social básica de
+resposta. Sugestão registrada: manter o aviso de aparelho
+compartilhado em destaque, deliberar a redução da gamificação com
+a autoria clínica e resolver o canal de contato.
+
 ## Rotina diária de revisão
 
 A verificação é contínua, em rotina diária à meia-noite:
@@ -264,6 +436,15 @@ Sem decisão, aguardando deliberação do projeto:
   passos") e selos por frases de reconhecimento ("Você voltou.
   Isso importa."). A decisão é da autoria clínica, em deliberação
   do projeto.
+- Tensões da varredura de tecnologia calma: ajuda imediata discreta
+  e permanente e canal de contato correspondente à promessa da
+  apresentação; mensagens de erro persistentes e confirmação com
+  resumo antes de restaurar cópia de segurança; integração das
+  telas ao histórico do navegador; redução do peso da imagem
+  principal e decisão sobre fontes externas; avaliação de
+  funcionamento sem rede sem acrescentar conta ou coleta. As
+  sugestões que tocam linguagem e conteúdo aguardam deliberação
+  com a autoria clínica.
 
 ## Histórico deste documento
 
@@ -272,3 +453,8 @@ Sem decisão, aguardando deliberação do projeto:
   em três lotes, as medições do PageSpeed Insights, do validador W3C
   e do WAVE, a avaliação heurística de usabilidade e a rotina
   diária de revisão, com pendências consolidadas.
+- **17/12/2026:** varredura segundo os oito princípios de Calm
+  Technology, com veredito por princípio, evidências e sugestões
+  registradas sem implementação; tensões principais em métricas de
+  desempenho, ajuda e contato pouco periféricos e peso tecnológico
+  acima do necessário.

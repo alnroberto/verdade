@@ -308,6 +308,39 @@ hesitação, erro e abandono. Cinco participantes tendem a revelar a
 maioria dos problemas frequentes de uma interface, sem que isso
 constitua validação clínica do conteúdo.
 
+### Tecnologia calma
+
+Em 17/12/2026, foi realizada varredura da aplicação segundo os
+oito princípios de Calm Technology formulados por Amber Case:
+exigir o mínimo de atenção possível; informar e criar calma; usar
+a periferia; ampliar o melhor da tecnologia e o melhor do humano;
+comunicar sem precisar falar; funcionar mesmo quando falha; usar a
+quantidade mínima de tecnologia necessária; e respeitar as normas
+sociais. O registro completo, com veredito, evidências e sugestões
+por princípio, consta de `auditorias.md`.
+
+O resultado geral é que a aplicação já é calma por desenho em
+pontos estruturais: não envia notificações, não exige conta, não
+coleta dados, não ranqueia nem compara pessoas, guarda progresso e
+reflexões somente no aparelho, retoma de onde a pessoa parou,
+respeita modo escuro e movimento reduzido e comunica estado por
+forma e cor — letras que se preenchem, pontos de passo, barra de
+progresso e círculo de respiração. O princípio de ampliar o melhor
+da tecnologia e o melhor do humano foi avaliado como atendido, com
+ressalvas; os demais, como atendimento parcial.
+
+As três tensões principais registradas são: métricas de desempenho
+— pontos, selos e percentual em destaque — em uma proposta de
+acolhimento, em conexão com o ponto de redução da gamificação
+aguardando deliberação com a autoria clínica; ajuda imediata e
+contato humano pouco presentes na periferia da interface, com a
+promessa de contato da apresentação ainda sem canal
+correspondente; e peso tecnológico acima do necessário, no peso de
+rede medido em 653 KiB concentrado na imagem principal embutida e
+nas fontes externas, sem garantia atual de funcionamento sem rede
+em visitas seguintes. Nenhuma alteração da aplicação decorreu do
+registro.
+
 Permanecem registradas, sem decisão, as seguintes pendências de
 qualidade: o uso de fontes externas, em tensão entre tipografia,
 privacidade e velocidade; o peso da imagem principal; o contraste
@@ -445,3 +478,9 @@ substituí-los por marcas de caminho e frases de reconhecimento.
   com substituição sugerida de pontos e selos por marcas de caminho
   e frases de reconhecimento, em coerência com a linha
   Existencial-Humanista.
+- **17/12/2026:** varredura da aplicação segundo os oito princípios
+  de Calm Technology, registrada na seção "Verificação de qualidade"
+  e, em detalhe, em `auditorias.md`, com veredito por princípio e
+  tensões principais em métricas de desempenho, ajuda e contato
+  pouco periféricos e peso tecnológico acima do necessário; nenhuma
+  alteração da aplicação decorreu do registro.
