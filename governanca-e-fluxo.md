@@ -18,6 +18,15 @@ acesso direto, sem instalação e sem cadastro. Cada publicação
 corresponde a um registro versionado no repositório, o que assegura
 histórico completo e reversível das versões disponibilizadas.
 
+A fonte única do aplicativo é o arquivo `index.html` deste
+repositório, mantido no diretório de trabalho `verdade-publicacao/`
+(`verdade-publicacao/index.html`). Qualquer painel de acompanhamento
+eventualmente mantido fora deste repositório é apenas instrumento de
+visualização do estado do projeto: não é fonte do aplicativo, não
+contém a versão vigente do código nem do conteúdo e não substitui
+este repositório em caso de divergência. Divergindo painel e
+repositório, prevalece o repositório.
+
 ## 2. Papéis e aprovação de conteúdo
 
 A governança fundamenta-se na separação de três papéis:
@@ -52,8 +61,13 @@ projeto, a autoria, a aprovação e a data de publicação.
 
 - A seção de cuidado é permanente e acessível a partir de qualquer
   ponto da aplicação, sem condicionamento a progresso ou pontuação.
-- O canal do Centro de Valorização da Vida (CVV 188) permanece visível,
-  acompanhado de orientação para a busca de ajuda profissional.
+- O canal do Centro de Valorização da Vida (CVV 188) permanece visível
+  e discável por toque, acompanhado de orientação para a busca de
+  ajuda profissional; em emergência, consta também o SAMU 192,
+  discável por toque na seção de cuidado.
+- A seção de cuidado registra o compromisso de espaço calmo: mínimo
+  de atenção exigida, sem notificações, sem cobrança de retorno e sem
+  comparação com outras pessoas.
 - Sinais de alerta e textos de encaminhamento constituem conteúdo
   clínico e são definidos no âmbito da autoria clínica.
 - Em situações de crise, a aplicação limita-se ao acolhimento breve e
@@ -92,6 +106,10 @@ projeto, a autoria, a aprovação e a data de publicação.
   com pontuação interna a cada módulo ou tema e autoavaliação de
   percepção ao término. A pontuação registra o percurso realizado; não
   constitui classificação, ranking ou instrumento de cobrança.
+- **Registro do dia:** o check-in de energia, tensão e sono, na tela
+  inicial, é somente registro da percepção do dia, válido para o dia
+  em que é feito e salvo apenas no aparelho. Não gera sugestão de
+  módulo, classificação ou recomendação.
 - **Retomada:** o progresso armazenado no aparelho permite retomar o
   percurso do ponto interrompido, sem repetição de passos concluídos.
 - **Acessibilidade:** a interface deve manter fonte legível, contraste
@@ -103,26 +121,107 @@ projeto, a autoria, a aprovação e a data de publicação.
   (instalável na tela inicial, sem loja de aplicativos) é compatível
   com a arquitetura atual e não exige conta nem servidor.
 
-## 7. Estado atual e decisões pendentes
+## 7. Sustentabilidade e agendamento
+
+O desenho de sustentabilidade prevê a articulação de uma camada
+gratuita com serviços e conteúdos remunerados, em sequência
+progressiva, sem que a remuneração altere os limites das seções 3
+a 5: a aplicação gratuita não diagnostica, não classifica e não
+coleta dados centrais, qualquer que seja o modelo adotado.
+
+- **Camada gratuita:** apresentação institucional, módulos iniciais e
+  temas introdutórios, voltados à formação de confiança e ao alcance
+  público. É a porta de entrada do projeto e permanece sem cadastro.
+- **Serviços remunerados:** atendimento terapêutico individual, de
+  casal e familiar, e palestras, treinamentos e eventos destinados a
+  organizações. Dispensam nova estrutura tecnológica na aplicação;
+  pagamento, quando houver, é processado externamente a ela.
+- **Conteúdo remunerado na aplicação:** temas mensais ou módulos
+  avançados mediante assinatura exigiriam autenticação de pessoas
+  usuárias e pagamento recorrente, incompatíveis com a hospedagem
+  estática atual e condicionados às exigências de proteção de dados
+  da seção 5. Como alternativa intermediária, considera-se área de
+  membros em plataforma externa, mantida a aplicação gratuita como
+  vitrine do projeto.
+- **Sequência prevista:** a remuneração inicial decorre dos serviços;
+  a assinatura de conteúdo somente é considerada após a consolidação
+  dos textos dos módulos e a formação de audiência. O modelo final
+  permanece a ser definido em deliberação do projeto.
+
+O agendamento de atendimento profissional não está implementado e
+nenhum canal de agenda ou formulário de contato consta da aplicação.
+Sua eventual adoção exige, como etapa prévia e obrigatória — anterior
+a qualquer agenda, formulário ou canal de contato —, o desenho de
+proteção de dados pessoais nos termos da Lei Geral de Proteção de
+Dados Pessoais (Lei nº 13.709/2018):
+
+- finalidade declarada e base legal identificada para cada dado
+  tratado, com consentimento específico e destacado quando essa for a
+  base adotada;
+- política de privacidade publicada antes do início da coleta,
+  indicando responsável pelo tratamento, prazos de retenção e
+  canais de exercício de direitos;
+- minimização estrita: nome, contato e horário pretendido, sem coleta
+  de informação clínica pelo formulário de agendamento;
+- reconhecimento de que o próprio pedido de atendimento pode revelar
+  dado relacionado à saúde, categoria sensível, com desenho de
+  segurança, sigilo e acesso restrito compatível;
+- definição prévia de compartilhamentos com serviços externos de
+  agenda, comunicação ou pagamento, quando houver.
+
+Na ausência dessa etapa prévia, a decisão vigente é a de não coletar
+dados para agendamento nem oferecer canal correspondente na
+aplicação.
+
+## 8. Referências
+
+As fontes bibliográficas de embasamento técnico da linha
+Existencial-Humanista estão registradas em `referencias/README.md`,
+neste repositório, em formato ABNT, com identificador persistente
+oficial (DOI) e indicação de acesso aberto legal quando a própria
+publicação o disponibiliza. Textos completos protegidos não são
+redistribuídos no repositório.
+
+O registro reúne, até o momento, fontes secundárias e de articulação
+entre as tradições existencial e humanista. As fontes primárias —
+obras dos próprios Søren Kierkegaard e Carl Rogers, nas edições e
+traduções adotadas — permanecem pendentes de definição e inclusão,
+conforme registrado no próprio documento de referências. Referência
+bibliográfica fundamenta o projeto; não substitui a autoria clínica
+nem a aprovação de publicação previstas na seção 2.
+
+## 9. Estado atual e decisões pendentes
 
 Encontram-se implementados: apresentação institucional
-Existencial-Humanista; módulos-letra V·E·R·D·A·D·E com passos
-pontuados e autoavaliação de percepção; área de Temas da
-hipermodernidade na mesma estrutura; armazenamento local com retomada,
-exclusão de dados e cópia de segurança manual; seção de cuidado com
-CVV 188.
+Existencial-Humanista; sete etapas da jornada espelhadas nas letras
+do VERDADE; módulos-letra V·E·R·D·A·D·E com passos pontuados e
+autoavaliação de percepção; área de Temas da hipermodernidade na
+mesma estrutura; registro do dia (check-in de energia, tensão e
+sono) restrito a registro, sem sugestão automática de módulo;
+armazenamento local com retomada, exclusão de dados e cópia de
+segurança manual; seção de cuidado com CVV 188 e SAMU 192 discáveis
+por toque e compromisso de espaço calmo; testes internos versionados
+em `testes/`.
 
-Permanecem pendentes de definição: a consolidação textual dos módulos
-e dos temas mediante revisão clínica; os critérios de alerta e os
-textos de encaminhamento; a validação do percurso com pessoas
-usuárias; a identidade visual definitiva; a eventual conversão em
-aplicação web progressiva; e, somente sob o desenho prévio descrito na
-seção 5, qualquer forma de registro central de dados.
+As pendências do projeto — qualidade, conteúdo, governança e produto
+— têm fonte única no documento `auditorias.md`, neste repositório,
+que consolida achados, notas de superação e itens aguardando
+deliberação. Este documento de governança estabelece os critérios;
+não duplica a lista de pendências.
 
-## 8. Histórico do documento
+## 10. Histórico do documento
 
 - **16/12/2026:** elaboração inicial, por ocasião da implementação do
   armazenamento local e da revisão de governança e fluxo.
 - **17/12/2026:** atualização para refletir a estrutura de módulos-letra,
   a área de temas, a pontuação interna aos módulos e a autoavaliação
   de percepção; redação em registro impessoal.
+- **18/12/2026:** declaração de `verdade-publicacao/index.html` como
+  fonte única do aplicativo, com painéis externos restritos a
+  visualização; incorporação das seções de sustentabilidade e
+  agendamento — este condicionado a etapa prévia de proteção de dados
+  pessoais, anterior a qualquer agenda ou formulário — e de
+  referências, com fontes primárias de Kierkegaard e de Rogers
+  registradas como pendentes; estado atual atualizado para as sete
+  etapas espelhadas e para o registro do dia sem sugestão automática;
+  pendências remetidas à fonte única em `auditorias.md`.

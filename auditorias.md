@@ -5,6 +5,11 @@ com método, achados, correções aplicadas e pendências registradas.
 A documentação é impessoal: registra-se o que foi verificado, o que
 foi corrigido e o que permanece em aberto, sem atribuição a pessoas.
 
+Este documento é a fonte única das pendências do projeto — qualidade,
+conteúdo, governança e produto. Os demais documentos remetem a ele e
+não duplicam a lista. Achados resolvidos após o registro original
+recebem nota de superação datada, sem reescrita do histórico.
+
 Endereço público: https://alnroberto.github.io/verdade/
 Repositório: https://github.com/alnroberto/verdade
 
@@ -199,8 +204,32 @@ Principais achados de severidade 3 (maior):
 - A navegação interna não se integra ao botão voltar do navegador
   nem preserva endereço próprio por tela.
 
-Achados de severidade 2 (menor, mas relevante) constam registrados
-no README do repositório, na seção de verificação de qualidade.
+Achados de severidade 2 (menor, mas relevante):
+
+- Sobrecarga da tela inicial antes do registro do dia e do progresso.
+- Distinção pouco evidente entre Jornada e Módulos. (Superado em
+  parte em 18/12/2026: as sete etapas passaram a espelhar as letras
+  e os módulos; ver notas de superação.)
+- Seis itens de navegação inferior com rótulos pequenos em celular.
+- Botão do registro do dia desabilitado sem explicação de que as três
+  escalas precisam ser respondidas. (Superado em 18/12/2026, com a
+  suspensão da sugestão automática; ver notas de superação.)
+- Escalas numéricas com sentidos opostos entre energia, tensão e
+  sono.
+- Sugestão automática sem alternativa explícita de começar pelo
+  início. (Superado em 18/12/2026: a sugestão automática foi
+  suspensa e o registro do dia é somente registro; ver notas de
+  superação.)
+- Conclusão de passo sem desfazer e mesmo sem preenchimento da
+  reflexão ou realização do exercício.
+- Ausência de confirmação de salvamento junto ao campo de reflexão.
+- Cartões clicáveis de temas e do sétimo módulo ainda sem passos,
+  conduzindo a telas sem ação seguinte.
+- Passos do tipo check-in que solicitam números sem campo de
+  registro.
+- Critérios dos selos de constância não explicados.
+- Mensagens temporárias de erro ou confirmação que desaparecem sem
+  permanecer consultáveis.
 
 Como etapa humana planejada, registra-se teste de usabilidade com
 cinco pessoas do público-alvo, sem ajuda durante a execução, com
@@ -291,20 +320,22 @@ até serem dispensadas.
 A favor: a tecnologia faz o que faz bem sem ocupar o lugar da
 pessoa — lembra onde ela parou, salva reflexões no aparelho,
 sincroniza abas, sugere um ponto de partida a partir do registro
-do dia, marca o tempo da respiração e disca para canais de
-emergência. O humano permanece no centro: reflexão escrita,
+do dia (superado em 18/12/2026: sugestão suspensa, registro do dia
+restrito a registro; ver notas de superação), marca o tempo da
+respiração e disca para canais de emergência. O humano permanece no centro: reflexão escrita,
 autoavaliação de percepção sem classificação, autoria clínica
 identificada, limites declarados e encaminhamento a
 acompanhamento profissional.
 
 Ressalvas: a sugestão automática a partir de três escalas pode
 soar como triagem se lida sem o aviso de que não é diagnóstico, e
-não oferece alternativa explícita de começar pelo início; a
-quantificação por pontos traduz constância em desempenho; e o
-contato humano prometido na apresentação não tem canal na
-interface. Sugestão registrada: apresentar a sugestão como uma
-possibilidade entre outras e definir o canal de contato ou ajustar
-a promessa.
+não oferece alternativa explícita de começar pelo início (superado
+em 18/12/2026, com a suspensão da sugestão; ver notas de
+superação); a quantificação por pontos traduz constância em
+desempenho; e o contato humano prometido na apresentação não tem
+canal na interface. Sugestão registrada: apresentar a sugestão como
+uma possibilidade entre outras (superada pela suspensão) e definir
+o canal de contato ou ajustar a promessa.
 
 ### 5. Comunicar sem precisar falar — parcial
 
@@ -397,7 +428,9 @@ A verificação é contínua, em rotina diária à meia-noite:
    validação de importação com restauração restrita ao progresso,
    dados somente no aparelho, contatos de emergência discáveis,
    avisos de não-diagnóstico e ausência de segredos ou nomes
-   indevidos na documentação pública.
+   indevidos na documentação pública. Os testes internos versionados
+   em `testes/` (`node testes/executar.mjs`, sem dependências
+   externas) são executados a cada lote de correção.
 4. Testes externos: validador W3C, PageSpeed Insights e WAVE sobre o
    endereço público, comparados à linha de base de 17/12/2026
    registrada neste documento. Registram-se apenas mudanças
@@ -408,9 +441,49 @@ Actions com Playwright) foi avaliada e registrada como etapa futura,
 a ser considerada quando o conteúdo dos módulos estiver consolidado
 e a frequência de alterações a justificar.
 
+## Notas de superação — 18/12/2026
+
+Achados registrados nas auditorias de 17/12/2026 que deixaram de
+descrever a aplicação após as definições de 18/12/2026. O registro
+original é preservado; estas notas apenas o datam como superado.
+
+- **Módulos redefinidos:** os assuntos dos sete módulos-letra foram
+  definidos em 18/12/2026 e aplicados a títulos e descrições —
+  desejo de mudança, enfrentamento dos medos, humildes começos,
+  dúvida dos pensamentos solidificados, abandono do passado,
+  desenvolvimento de habilidades e entusiasmo com as transformações
+  —, com estrutura, identificadores e progresso salvo preservados.
+  Achados que pressupunham módulos sem assunto definido, ou títulos
+  herdados da formulação inicial de estresse ocupacional, estão
+  superados; o conteúdo de todos os módulos segue em construção,
+  aguardando consolidação clínica.
+- **Etapas espelhadas:** as seis etapas anteriores da jornada
+  (Reconhecer, Nomear, Compreender, Regular, Agir e Sustentar) foram
+  substituídas em 18/12/2026 por sete etapas espelhadas nas letras
+  do VERDADE — Desejar, Enfrentar, Começar, Duvidar, Soltar,
+  Desenvolver e Celebrar —, cada uma correspondendo ao seu
+  módulo-letra, com filtros da tela de módulos atualizados e temas
+  sem etapa forçada. O achado de distinção pouco evidente entre
+  Jornada e Módulos fica superado na medida dessa correspondência;
+  permanece em aberto apenas o lugar do ciclo da verdade, registrado
+  nas pendências.
+- **Registro do dia sem sugestão:** a sugestão automática de módulo a
+  partir do check-in de energia, tensão e sono foi suspensa em
+  18/12/2026, após a redefinição dos módulos, por desencontro entre
+  o roteamento anterior e os novos títulos. As escalas permanecem
+  como registro do dia, salvo apenas no aparelho e válido para o
+  dia. Estão superados, com isso, os achados de sugestão automática
+  sem alternativa de começar pelo início, de botão do registro do
+  dia desabilitado sem explicação e as ressalvas de tecnologia calma
+  sobre a sugestão soar como triagem. O destino final do instrumento
+  permanece pendente de deliberação.
+
 ## Pendências consolidadas
 
-Sem decisão, aguardando deliberação do projeto:
+Fonte única das pendências do projeto. Sem decisão, aguardando
+deliberação, salvo indicação diversa:
+
+### Qualidade, interface e segurança
 
 - Fontes externas, em tensão entre tipografia, privacidade e
   velocidade.
@@ -422,11 +495,48 @@ Sem decisão, aguardando deliberação do projeto:
   correspondentes.
 - Metadescrição do documento.
 - Erros de rotulagem de acessibilidade apontados pelo validador W3C.
-- Achados da avaliação heurística de usabilidade, a confrontar com
-  o teste com cinco pessoas do público-alvo.
+- Achados da avaliação heurística de usabilidade registrados neste
+  documento, a priorizar e a confrontar com o teste com cinco
+  pessoas do público-alvo, ainda não realizado.
 - Resíduos da auditoria de segurança: política de segurança de
   conteúdo, dados locais em texto puro e autenticação forte da conta
   de publicação.
+- Tensões da varredura de tecnologia calma ainda não resolvidas:
+  ajuda imediata discreta e permanente e canal de contato
+  correspondente à promessa da apresentação; mensagens de erro
+  persistentes e confirmação com resumo antes de restaurar cópia de
+  segurança; integração das telas ao histórico do navegador;
+  avaliação de funcionamento sem rede sem acrescentar conta ou
+  coleta. As sugestões que tocam linguagem e conteúdo aguardam
+  deliberação com a autoria clínica.
+- Automação de testes de navegador em integração contínua, a
+  considerar quando o conteúdo dos módulos estiver consolidado e a
+  frequência de alterações a justificar; até lá, valem os testes
+  internos versionados em `testes/` e as medições externas diárias.
+
+### Conteúdo e governança
+
+- Consolidação textual dos módulos-letra e dos temas da
+  hipermodernidade, mediante revisão e aprovação clínicas; até lá,
+  conteúdo marcado como "em construção".
+- Critérios de alerta e textos de encaminhamento, como conteúdo
+  clínico a definir no âmbito da autoria clínica.
+- Lugar do ciclo da verdade (Aceitação, Compreensão, Reflexão,
+  Enfrente, Contemple, Celebre): com as etapas da jornada
+  espelhadas nas letras desde 18/12/2026, resta deliberar com a
+  autoria clínica se o ciclo é o mapa da jornada inteira — e
+  pertence à aba Jornada — ou conteúdo do módulo final E, onde
+  hoje consta na descrição. As ordens do ciclo e das etapas não
+  coincidem (aceitação primeiro no ciclo; enfrentamento como
+  segunda etapa), e a decisão é de autoria clínica.
+- Destino final do registro do dia (check-in de energia, tensão e
+  sono): a sugestão automática de módulo foi suspensa em
+  18/12/2026, após a redefinição dos assuntos dos módulos-letra,
+  por desencontro entre o roteamento anterior e os novos títulos.
+  As escalas seguem como registro do dia; manter como registro,
+  reorientar as escalas para a jornada ou aposentar o instrumento
+  é decisão a deliberar com a autoria clínica, junto da
+  consolidação do conteúdo.
 - Redução da gamificação, ponto de conteúdo aguardando conversa
   com a autoria clínica: pontos, selos de constância e indicadores
   numéricos de pontuação podem conversar pouco com a linha
@@ -436,33 +546,31 @@ Sem decisão, aguardando deliberação do projeto:
   passos") e selos por frases de reconhecimento ("Você voltou.
   Isso importa."). A decisão é da autoria clínica, em deliberação
   do projeto.
-- Tensões da varredura de tecnologia calma: ajuda imediata discreta
-  e permanente e canal de contato correspondente à promessa da
-  apresentação; mensagens de erro persistentes e confirmação com
-  resumo antes de restaurar cópia de segurança; integração das
-  telas ao histórico do navegador; redução do peso da imagem
-  principal e decisão sobre fontes externas; avaliação de
-  funcionamento sem rede sem acrescentar conta ou coleta. As
-  sugestões que tocam linguagem e conteúdo aguardam deliberação
-  com a autoria clínica.
+- Fontes primárias de Kierkegaard e de Rogers pendentes de definição
+  de edição e tradução e de inclusão em `referencias/README.md`; o
+  registro atual reúne fontes secundárias e de articulação.
+- Validação do percurso com pessoas usuárias.
 
-- Lugar do ciclo da verdade (Aceitação, Compreensão, Reflexão,
-  Enfrente, Contemple, Celebre): com as etapas da jornada
-  espelhadas nas letras desde 18/12/2026, resta deliberar com a
-  autoria clínica se o ciclo é o mapa da jornada inteira — e
-  pertence à aba Jornada — ou conteúdo do módulo final E, onde
-  hoje consta na descrição. As ordens do ciclo e das etapas não
-  coincidem (aceitação primeiro no ciclo; enfrentamento como
-  segunda etapa), e a decisão é de autoria clínica.
+### Produto e sustentabilidade
 
-- Destino final do registro do dia (check-in de energia, tensão e
-  sono): a sugestão automática de módulo foi suspensa em
-  18/12/2026, após a redefinição dos assuntos dos módulos-letra,
-  por desencontro entre o roteamento anterior e os novos títulos.
-  As escalas seguem como registro do dia; manter como registro,
-  reorientar as escalas para a jornada ou aposentar o instrumento
-  é decisão a deliberar com a autoria clínica, junto da
-  consolidação do conteúdo.
+- Modelo final de sustentabilidade a definir em deliberação do
+  projeto, nos termos de `governanca-e-fluxo.md`: camada gratuita,
+  serviços remunerados e conteúdo remunerado condicionado à
+  consolidação dos módulos, à formação de audiência e às exigências
+  de proteção de dados.
+- Agendamento de atendimento profissional somente após etapa prévia
+  de proteção de dados pessoais — consentimento ou base legal
+  identificados, política de privacidade publicada e minimização
+  estrita —, anterior a qualquer agenda, formulário ou canal de
+  contato; até lá, nenhum canal consta da aplicação.
+- Identidade visual definitiva.
+- Eventual conversão em aplicação web progressiva, sem conta e sem
+  coleta.
+- Incorporação de registros audiovisuais breves em pontos da
+  jornada, hospedados em serviço externo de vídeo, a avaliar quanto
+  a peso, privacidade e atenção exigida.
+- Wiki do projeto, a considerar quando os textos dos módulos
+  estiverem consolidados.
 
 ## Histórico deste documento
 
@@ -487,3 +595,15 @@ Sem decisão, aguardando deliberação do projeto:
   estágios anteriores herdados da formulação de estresse
   ocupacional, e da pendência correspondente: o lugar do ciclo da
   verdade segue para deliberação com a autoria clínica.
+- **18/12/2026:** higiene documental: este documento declarado fonte
+  única das pendências do projeto, com achados de severidade 2 da
+  avaliação heurística incorporados ao registro e notas de superação
+  datadas para os achados resolvidos pelas definições da mesma data
+  — módulos redefinidos, etapas espelhadas nas letras e registro do
+  dia sem sugestão automática —; pendências reorganizadas por
+  qualidade e segurança, conteúdo e governança e produto e
+  sustentabilidade, incluídas as fontes primárias pendentes e o
+  agendamento condicionado a etapa prévia de proteção de dados.
+- **18/12/2026:** criação dos testes internos versionados em
+  `testes/`, sem dependências externas, incorporados à rotina de
+  revisão a cada lote de correção.

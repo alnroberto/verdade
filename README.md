@@ -17,6 +17,17 @@ Duvidar, Soltar, Desenvolver e Celebrar.
 - **Forma de acesso:** abertura direta do endereço em telefone celular
   ou computador, sem instalação e sem criação de conta.
 
+A fonte única do aplicativo é o arquivo `index.html` deste
+repositório, mantido no diretório de trabalho `verdade-publicacao/`
+(`verdade-publicacao/index.html`): é nele que residem código, textos
+e estrutura vigentes. Qualquer painel de acompanhamento eventualmente
+mantido fora deste repositório é apenas instrumento de visualização
+do estado do projeto — não é fonte do aplicativo e não substitui
+este repositório em caso de divergência. A documentação do projeto
+compreende este README, `governanca-e-fluxo.md`, `auditorias.md`,
+`fluxo-geral.md`, `referencias/README.md` e a suíte de testes
+internos em `testes/`.
+
 ## Fundamentação
 
 O projeto adota a linha terapêutica Existencial-Humanista e articula
@@ -62,9 +73,18 @@ Registram-se, ainda, como referenciais institucionais:
 A tela inicial apresenta o projeto, a síntese conceitual, um resumo da
 apresentação e as três dimensões fundamentadoras — Existencial,
 Humanista e Crescimento. O texto integral de apresentação permanece
-acessível no elemento expansível "Saiba mais", sem duplicação. Seguem-se
-o registro de progresso e os acessos às duas frentes de conteúdo:
+acessível no elemento expansível "Saiba mais", sem duplicação. Seguem-se,
+ainda na tela inicial, o registro do dia (check-in), o registro de
+progresso — passos concluídos, barra da jornada, selos de constância
+e retomada do percurso — e os acessos às duas frentes de conteúdo:
 módulos e temas.
+
+O registro do dia reúne três escalas de percepção — energia, tensão
+e sono — e constitui somente registro de como a pessoa chega naquele
+dia: válido para o dia em que é feito, salvo apenas no aparelho, sem
+sugestão automática de módulo, sem classificação e sem recomendação.
+O destino final do instrumento permanece em deliberação, registrado
+em `auditorias.md`.
 
 ### Módulos-letra V·E·R·D·A·D·E
 
@@ -129,7 +149,11 @@ das credenciais.
 
 A seção de cuidado permanece acessível de forma permanente e reúne
 orientações de acolhimento, informações sobre os dados armazenados no
-aparelho e o canal do Centro de Valorização da Vida (CVV 188).
+aparelho, o canal do Centro de Valorização da Vida (CVV 188),
+discável por toque, e, em emergência, o SAMU 192, igualmente
+discável por toque. A seção registra, ainda, o compromisso de espaço
+calmo: mínimo de atenção exigida, sem notificações, sem cobrança de
+retorno e sem comparação com outras pessoas.
 
 ## Dados e privacidade
 
@@ -164,20 +188,28 @@ tratamento individualizado.
 
 ## Estado atual e trabalhos futuros
 
-Encontram-se implementados: a apresentação institucional, os
-módulos-letra com passos pontuados e autoavaliação de percepção, a
-área de temas, o armazenamento local com retomada de percurso, a
-exclusão de dados e a cópia de segurança manual. Conteúdos ainda não
-consolidados são identificados no aplicativo pela marcação "em
-construção".
+Encontram-se implementados: a apresentação institucional, as sete
+etapas da jornada espelhadas nas letras, os módulos-letra com passos
+pontuados e autoavaliação de percepção, a área de temas, o registro
+do dia restrito a registro, o armazenamento local com retomada de
+percurso, a exclusão de dados, a cópia de segurança manual e os
+testes internos versionados. Conteúdos ainda não consolidados são
+identificados no aplicativo pela marcação "em construção".
 
 Constituem trabalhos futuros mapeados: a consolidação textual dos
 módulos e dos temas mediante revisão clínica; a definição de critérios
 de alerta e de encaminhamento; a validação do percurso com pessoas
 usuárias; a possibilidade de agendamento de atendimento profissional,
-com formulário restrito a nome, contato e horário, sem coleta de
-informação clínica; e a incorporação de registros audiovisuais breves
-em pontos da jornada, hospedados em serviço externo de vídeo.
+condicionada a etapa prévia de proteção de dados pessoais —
+consentimento ou base legal identificados e política de privacidade
+publicada antes de qualquer agenda ou formulário —, com formulário
+restrito a nome, contato e horário, sem coleta de informação clínica;
+e a incorporação de registros audiovisuais breves em pontos da
+jornada, hospedados em serviço externo de vídeo.
+
+As pendências do projeto têm fonte única em `auditorias.md`, que
+consolida achados, notas de superação e itens aguardando deliberação;
+este README não duplica essa lista.
 
 ## Sustentabilidade do projeto
 
@@ -218,7 +250,23 @@ código, testes automatizados internos e ferramentas públicas de
 medição, em rotina diária de revisão. O registro consolidado de
 todas as auditorias — método, achados, correções aplicadas e
 pendências — consta do documento `auditorias.md`, neste
-repositório.
+repositório, fonte única das pendências do projeto.
+
+Os testes internos são versionados na pasta `testes/` e executáveis
+sem dependências externas, apenas com Node.js. A partir da raiz do
+repositório:
+
+```sh
+node testes/executar.mjs
+```
+
+A suíte extrai o bloco de script de `index.html` e o executa em
+contexto isolado, cobrindo escape de texto da pessoa usuária,
+importação da cópia de segurança restrita ao progresso — cópia
+adulterada não substitui o conteúdo oficial, com assinatura do
+formato e teto de tamanho —, poda de dados inválidos e a estrutura
+de sete etapas e módulos espelhados com identificadores preservados.
+Detalhes constam de `testes/README.md`.
 
 O método adotado para correções decorrentes de auditoria externa é o
 seguinte: cada apontamento é conferido item a item contra o código
@@ -289,40 +337,11 @@ ordem, a pausa do exercício de respiração e a seção de cuidado, que
 explicita limites, privacidade e canais de emergência.
 
 Os achados foram classificados por severidade, em escala de 1
-(cosmético) a 4 (catastrófico). Não foram identificados achados de
-severidade 4. Os principais achados de severidade 3 (maior) são:
-
-- o canal de ajuda imediata não aparece na primeira tela nem como
-  acesso permanente discreto; consta no rodapé e na seção de
-  cuidado, o que pode exigir rolagem e interpretação da navegação
-  em momento de sofrimento intenso;
-- a restauração de uma cópia de segurança substitui imediatamente
-  progresso e reflexões existentes, sem pré-visualização, resumo do
-  arquivo, confirmação ou desfazer;
-- a confirmação de exclusão de dados desloca o foco inicial para a
-  ação destrutiva, e não para o cancelamento;
-- a apresentação institucional menciona possibilidade de contato
-  para atendimento e eventos sem oferecer canal correspondente na
-  aplicação, gerando expectativa sem saída operacional;
-- a navegação interna não se integra ao botão voltar do navegador
-  nem preserva endereço próprio por tela, de modo que voltar pode
-  retirar a pessoa da aplicação e recarregar retorna à tela inicial.
-
-Entre os achados de severidade 2 (menor, mas relevante) registram-se:
-sobrecarga da tela inicial antes do registro do dia e do progresso;
-distinção pouco evidente entre Jornada e Módulos; seis itens de
-navegação inferior com rótulos pequenos em celular; botão do
-registro do dia desabilitado sem explicação de que as três escalas
-precisam ser respondidas; escalas numéricas com sentidos opostos
-entre energia, tensão e sono; sugestão automática sem alternativa
-explícita de começar pelo início; conclusão de passo sem desfazer e
-mesmo sem preenchimento da reflexão ou realização do exercício;
-ausência de confirmação de salvamento junto ao campo de reflexão;
-cartões clicáveis de temas e do sétimo módulo ainda sem passos,
-conduzindo a telas sem ação seguinte; passos do tipo check-in que
-solicitam números sem campo de registro; critérios dos selos de
-constância não explicados; e mensagens temporárias de erro ou
-confirmação que desaparecem sem permanecer consultáveis.
+(cosmético) a 4 (catastrófico), sem achados de severidade 4. A lista
+completa dos achados — severidades 3 e 2 —, as notas de superação
+dos itens já resolvidos e as pendências decorrentes constam
+exclusivamente de `auditorias.md`, fonte única das pendências do
+projeto; este README não duplica a lista.
 
 Como etapa humana planejada, registra-se teste de usabilidade com
 cinco pessoas do público-alvo, sem ajuda durante a execução, com
@@ -366,21 +385,11 @@ nas fontes externas, sem garantia atual de funcionamento sem rede
 em visitas seguintes. Nenhuma alteração da aplicação decorreu do
 registro.
 
-Permanecem registradas, sem decisão, as seguintes pendências de
-qualidade: o uso de fontes externas, em tensão entre tipografia,
-privacidade e velocidade; o peso da imagem principal; o contraste
-nos três pontos apontados; o contraste dos botões numéricos das
-escalas do registro do dia e a associação dos respectivos rótulos de
-formulário aos campos correspondentes; a inclusão de metadescrição;
-a correção dos erros de rotulagem de acessibilidade; e os achados da
-avaliação heurística acima, a serem priorizados em deliberação do
-projeto e confrontados com o teste com cinco pessoas usuárias.
-Registra-se, ainda, ponto de conteúdo aguardando conversa com a
-autoria clínica: a redução da gamificação — pontos, selos e
-indicadores numéricos de pontuação podem soar como cobrança a quem
-já se encontra esgotado e conversar pouco com a linha
-Existencial-Humanista; a sugestão a deliberar, sem implementação, é
-substituí-los por marcas de caminho e frases de reconhecimento.
+As pendências decorrentes das medições, da avaliação heurística e
+da varredura de tecnologia calma — incluído o ponto de conteúdo
+sobre redução da gamificação, aguardando deliberação com a autoria
+clínica — constam exclusivamente de `auditorias.md`, fonte única
+das pendências do projeto.
 
 ## Histórico de versões
 
@@ -557,3 +566,20 @@ substituí-los por marcas de caminho e frases de reconhecimento.
   lugar do ciclo da verdade — mapa da jornada inteira ou conteúdo
   do módulo final — permanece registrado como ponto de deliberação
   com a autoria clínica.
+- **18/12/2026:** higiene documental: declaração de
+  `verdade-publicacao/index.html` como fonte única do aplicativo,
+  com painéis externos restritos a visualização; consolidação das
+  pendências do projeto em fonte única em `auditorias.md`, com notas
+  de superação dos achados já resolvidos e sem duplicação da lista
+  neste README; correção do mapa atômico (`fluxo-geral.md`), com
+  registro do dia e progresso na tela inicial e reflexão escrita nos
+  seis primeiros módulos; documento de governança acrescido de
+  sustentabilidade, agendamento condicionado a etapa prévia de
+  proteção de dados pessoais e referências, com fontes primárias de
+  Kierkegaard e de Rogers registradas como pendentes.
+- **18/12/2026:** criação dos testes internos versionados em
+  `testes/`, executáveis com Node.js e sem dependências externas
+  (`node testes/executar.mjs`), cobrindo escape de texto da pessoa
+  usuária, importação restrita ao progresso, poda de dados inválidos
+  e a estrutura de sete etapas e módulos espelhados com
+  identificadores preservados.

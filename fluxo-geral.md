@@ -3,18 +3,21 @@
 Foto atômica da versão atual da aplicação, em árvore Markdown (Markmap).
 Legenda: ✓ funcional · (em construção) conteúdo em elaboração.
 Nos módulos, a estrutura é funcional e o conteúdo está em construção.
-Editar: colar a árvore alterada ou pedir ajustes no canal do projeto.
+Fonte única do aplicativo: `index.html`, neste repositório.
 Atualizado em 18/12/2026.
 
-## Apresentação
+## Início
 
 - ✓ Síntese: "Do autoconhecimento à transformação"
 - ✓ Resumo Existencial-Humanista
 - ✓ Dimensões: Existencial · Humanista · Crescimento
 - ✓ "Saiba mais" com texto integral
 - ✓ Ilustração principal
-- ✓ Botão "Começar a Jornada — Módulos"
+- ✓ Botão "Começar a Jornada — Módulos" / "Continuar de onde parei"
 - ✓ Botão "Temas da hipermodernidade"
+- ✓ Check-in de hoje, como registro do dia, sem sugestão de módulo: energia · tensão · sono
+- ✓ Progresso da jornada, com barra e passos concluídos
+- ✓ Selos de constância
 - ✓ Navegação: Início · Jornada · Módulos · Temas · Quem somos · Cuidado
 - ✓ Barra inferior de navegação no celular
 - ✓ Tema claro e escuro, conforme o aparelho
@@ -23,9 +26,8 @@ Atualizado em 18/12/2026.
 ## Jornada
 
 - ✓ Sete etapas espelhadas nas letras: V Desejar · E Enfrentar · R Começar · D Duvidar · A Soltar · D Desenvolver · E Celebrar
-- ✓ Check-in de hoje, como registro do dia: energia · tensão · sono
-- ✓ Progresso e "Continuar de onde parei"
-- ✓ Selos de constância
+- ✓ Cada etapa corresponde ao seu módulo-letra, com acesso aos módulos da etapa
+- ✓ Etapa final Celebrar em construção, sem bloquear o percurso
 
 ## Módulos V·E·R·D·A·D·E
 
@@ -33,7 +35,7 @@ Atualizado em 18/12/2026.
 - ✓ Aviso de primeira versão na tela de módulos
 - ✓ Filtros pelas sete etapas
 - ✓ Passos curtos: Conteúdo · Reflexão · Exercício · Check-in
-- ✓ Reflexão escrita em cada módulo
+- ✓ Reflexão escrita nos seis primeiros módulos; E final ainda sem passos, sem reflexão
 - ✓ Respiração guiada 4–4–6 no módulo D — Duvide dos pensamentos solidificados
 - ✓ Pontuação dentro de cada módulo, sem placar global
 - ✓ Autoavaliação de percepção ao concluir (1 a 5)
@@ -72,6 +74,7 @@ Atualizado em 18/12/2026.
 ## Verificação
 
 - ✓ Revisão diária: completude · estado · segurança e governança
+- ✓ Testes internos versionados em `testes/`, sem dependências externas
 - ✓ Testes externos diários: W3C · PageSpeed · WAVE
 - ✓ Auditoria de segurança do código e da importação
 - ✓ Heurísticas de usabilidade de Nielsen
@@ -83,4 +86,4 @@ Atualizado em 18/12/2026.
 - ✓ Indicação de salvamento com horário
 - ✓ Reflexões, autoavaliações e check-in salvos localmente
 - ✓ Apagar dados salvos, com confirmação em duas etapas
-- ✓ Exportar e importar cópia do progresso, com validação
+- ✓ Exportar e importar cópia do progresso, com validação, pré-visualização e confirmação
