@@ -11,6 +11,19 @@ redistribuídos neste repositório. O acesso a cada obra se dá pela
 editora, por biblioteca ou, quando indicado, pela versão aberta
 legal disponibilizada pela própria publicação.
 
+Registro atualizado em 18/12/2026.
+
+## Estado do registro
+
+As referências abaixo são fontes secundárias e de articulação entre
+as tradições existencial e humanista. Permanecem pendentes de
+inclusão as fontes primárias — obras dos próprios Søren Kierkegaard
+e Carl Rogers, nas edições e traduções adotadas pelo projeto —, a
+serem registradas neste documento, em formato ABNT, quando definidas
+pela autoria clínica. Enquanto pendentes, a fundamentação do projeto
+não deve ser citada como se já repousasse sobre registro primário
+completo.
+
 ## Referências
 
 DAVAL, René. Les fondements philosophiques de la pensée de Carl
@@ -83,3 +96,12 @@ projeto.
   localizada versão aberta legal dessas quatro obras; os resumos
   públicos constam das páginas oficiais dos periódicos, acessíveis
   pelos endereços DOI acima.
+
+## Histórico do registro
+
+- **18/12/2026:** criação do registro bibliográfico, em formato ABNT,
+  com identificador persistente oficial e indicação de acesso aberto
+  legal quando disponibilizado pela própria publicação.
+- **18/12/2026:** registro do estado das fontes: fontes secundárias e
+  de articulação incluídas; fontes primárias de Kierkegaard e de
+  Rogers pendentes de definição e inclusão.
