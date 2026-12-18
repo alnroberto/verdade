@@ -255,6 +255,15 @@ Sem decisão, aguardando deliberação do projeto:
 - Resíduos da auditoria de segurança: política de segurança de
   conteúdo, dados locais em texto puro e autenticação forte da conta
   de publicação.
+- Redução da gamificação, ponto de conteúdo aguardando conversa
+  com a autoria clínica: pontos, selos de constância e indicadores
+  numéricos de pontuação podem conversar pouco com a linha
+  Existencial-Humanista e soar como cobrança para quem já se
+  encontra esgotado. Sugestão a deliberar, sem implementação:
+  substituir pontos por marcas de caminho ("Você já percorreu 6
+  passos") e selos por frases de reconhecimento ("Você voltou.
+  Isso importa."). A decisão é da autoria clínica, em deliberação
+  do projeto.
 
 ## Histórico deste documento
 

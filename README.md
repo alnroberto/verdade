@@ -317,6 +317,12 @@ formulário aos campos correspondentes; a inclusão de metadescrição;
 a correção dos erros de rotulagem de acessibilidade; e os achados da
 avaliação heurística acima, a serem priorizados em deliberação do
 projeto e confrontados com o teste com cinco pessoas usuárias.
+Registra-se, ainda, ponto de conteúdo aguardando conversa com a
+autoria clínica: a redução da gamificação — pontos, selos e
+indicadores numéricos de pontuação podem soar como cobrança a quem
+já se encontra esgotado e conversar pouco com a linha
+Existencial-Humanista; a sugestão a deliberar, sem implementação, é
+substituí-los por marcas de caminho e frases de reconhecimento.
 
 ## Histórico de versões
 
@@ -434,3 +440,8 @@ projeto e confrontados com o teste com cinco pessoas usuárias.
   externa de código, medições externas, avaliação heurística e
   rotina diária de revisão; mapa atômico (`fluxo-geral.md`) acrescido
   da seção de verificação, com o que roda na rotina.
+- **17/12/2026:** registro, sem implementação, de ponto de conteúdo
+  para deliberação com a autoria clínica: redução da gamificação,
+  com substituição sugerida de pontos e selos por marcas de caminho
+  e frases de reconhecimento, em coerência com a linha
+  Existencial-Humanista.
