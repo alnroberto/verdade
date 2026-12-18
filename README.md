@@ -121,10 +121,10 @@ coleta central constitui a principal medida de proteção adotada.
 
 ## Fluxo geral
 
-O documento `fluxo-geral.md`, neste repositório, registra em árvore
-Markdown tudo o que a aplicação contém, com o estado de cada item —
-funcional, em construção ou planejado —, e é atualizado a cada
-implementação.
+O documento `fluxo-geral.md`, neste repositório, é a foto atômica da
+versão atual da aplicação: árvore Markdown enxuta, só com o essencial
+do que existe — funcional ou em construção —, sem o andamento do
+projeto. É atualizado a cada implementação.
 
 ## Governança de conteúdo
 
@@ -254,3 +254,7 @@ deliberação do projeto.
   (`fluxo-geral.md`), em árvore Markdown, com o estado de cada item —
   funcional, em construção ou planejado —, a ser atualizado a cada
   implementação.
+- **17/12/2026:** o documento de fluxo geral (`fluxo-geral.md`) foi
+  reescrito como foto atômica da versão atual da aplicação — árvore
+  enxuta, só com o essencial do que existe, sem itens planejados nem
+  frente de trabalho.
