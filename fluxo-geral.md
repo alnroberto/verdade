@@ -4,7 +4,7 @@ Foto atômica da versão atual da aplicação, em árvore Markdown (Markmap).
 Legenda: ✓ funcional · (em construção) conteúdo em elaboração.
 Nos módulos, a estrutura é funcional e o conteúdo está em construção.
 Editar: colar a árvore alterada ou pedir ajustes no canal do projeto.
-Atualizado em 17/12/2026.
+Atualizado em 18/12/2026.
 
 ## Apresentação
 
@@ -35,17 +35,17 @@ Atualizado em 17/12/2026.
 - ✓ Filtros por etapa
 - ✓ Passos curtos: Conteúdo · Reflexão · Exercício · Check-in
 - ✓ Reflexão escrita em cada módulo
-- ✓ Respiração guiada 4–4–6 no módulo D — Regular
+- ✓ Respiração guiada 4–4–6 no módulo D — Duvide dos pensamentos solidificados
 - ✓ Pontuação dentro de cada módulo, sem placar global
 - ✓ Autoavaliação de percepção ao concluir (1 a 5)
 - ✓ Faixa de letras preenchida conforme conclusão
-- (em construção) V — Reconhecer os sinais
-- (em construção) E — Nomear o que sinto
-- (em construção) R — Corpo, sono e energia
-- (em construção) D — Regular a ativação
-- (em construção) A — Limites e comunicação
-- (em construção) D — Valores, sentido e próximos passos
-- (em construção) E — sétimo módulo, sem título definido
+- (em construção) V — Você deseja mudar?
+- (em construção) E — Enfrente seus medos
+- (em construção) R — Revoluções se iniciam com humildes começos
+- (em construção) D — Duvide dos pensamentos solidificados
+- (em construção) A — Avalie abandonar o passado
+- (em construção) D — Desenvolva suas habilidades
+- (em construção) E — Entusiasme-se com suas transformações (ciclo da verdade)
 
 ## Temas da hipermodernidade
 

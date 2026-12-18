@@ -62,16 +62,25 @@ módulos e temas.
 ### Módulos-letra V·E·R·D·A·D·E
 
 O conteúdo formativo principal é organizado em sete módulos
-identificados pelas letras que compõem a palavra VERDADE. Seis módulos
-possuem estrutura de percurso definida:
+identificados pelas letras que compõem a palavra VERDADE, com assuntos
+definidos em 18/12/2026. A estrutura de percurso está funcional e o
+conteúdo de todos os módulos permanece em construção:
 
-1. **V** — Reconhecer os sinais
-2. **E** — Nomear o que sinto
-3. **R** — Corpo, sono e energia
-4. **D** — Regular a ativação
-5. **A** — Limites e comunicação
-6. **D** — Valores, sentido e próximos passos
-7. **E** — em construção
+1. **V** — Você deseja mudar? Teste do desejo de mudança, pequeno
+   teste de avaliação IFP.
+2. **E** — Enfrente seus medos. Inventário dos medos: novo, crescer
+   e traumático.
+3. **R** — Revoluções se iniciam com humildes começos. Biografias
+   inspiradoras.
+4. **D** — Duvide dos pensamentos solidificados. O que a
+   neurociência diz sobre isso.
+5. **A** — Avalie abandonar o passado. Uma filosofia
+   kierkegaardiana.
+6. **D** — Desenvolva suas habilidades. Teste de personalidade sem
+   vocação para teste; encontro consigo mesmo: Movimento, Diferencial
+   Decisório e Diferencial Analítico.
+7. **E** — Entusiasme-se com suas transformações. O ciclo da verdade:
+   Aceitação, Compreensão, Reflexão, Enfrente, Contemple e Celebre.
 
 Cada módulo é composto por passos sequenciais. A pontuação é interna a
 cada módulo (10 pontos por passo concluído), sem placar global. Ao
@@ -489,3 +498,14 @@ substituí-los por marcas de caminho e frases de reconhecimento.
   notificações, sem cobrança de retorno e sem comparação com
   outras pessoas, em coerência com a varredura de Calm Technology
   registrada na mesma data.
+- **18/12/2026:** definição dos assuntos dos sete módulos-letra,
+  aplicada a títulos e descrições da aplicação, ao mapa atômico e a
+  esta documentação: V, desejo de mudança (avaliação IFP); E,
+  enfrentamento dos medos; R, humildes começos e biografias
+  inspiradoras; D, dúvida dos pensamentos solidificados e
+  neurociência; A, abandono do passado em chave kierkegaardiana; D,
+  desenvolvimento de habilidades; E, entusiasmo com as
+  transformações e ciclo da verdade (Aceitação, Compreensão,
+  Reflexão, Enfrente, Contemple, Celebre). Estrutura, identificadores
+  e progresso salvo preservados; conteúdo de todos os módulos segue
+  em construção, aguardando consolidação clínica.
