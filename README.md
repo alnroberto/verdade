@@ -8,8 +8,9 @@ O recurso é disponibilizado como página única, acessível por endereço
 público, sem instalação e sem cadastro. Não se trata de diagnóstico
 psicológico automatizado nem de substituto de acompanhamento
 profissional: a proposta consiste em uma jornada guiada de
-reconhecimento, nomeação, compreensão e regulação de experiências
-relacionadas, entre outros temas, ao estresse ocupacional.
+autoconhecimento e transformação, organizada em sete etapas que
+espelham as letras da palavra VERDADE — Desejar, Enfrentar, Começar,
+Duvidar, Soltar, Desenvolver e Celebrar.
 
 - **Endereço público:** https://alnroberto.github.io/verdade/
 - **Repositório:** https://github.com/alnroberto/verdade
@@ -94,6 +95,15 @@ concluir os passos de um módulo, é oferecida uma autoavaliação de
 percepção, em escala de 1 a 5, referente ao modo como a pessoa se
 percebe naquele tema. A autoavaliação constitui registro de percepção
 subjetiva; não constitui medida clínica, classificação ou diagnóstico.
+
+A aba Jornada apresenta o percurso nas sete etapas espelhadas nas
+letras — V Desejar, E Enfrentar, R Começar, D Duvidar, A Soltar,
+D Desenvolver e E Celebrar —, cada etapa correspondendo ao seu
+módulo-letra, com descrições derivadas dos títulos e subtítulos já
+definidos. Os filtros da tela de módulos acompanham as sete etapas.
+Os temas da hipermodernidade não são forçados a uma etapa da jornada.
+A etapa final, Celebrar, cujo módulo ainda não possui passos, não
+exige conclusão nem bloqueia o percurso: permanece em construção.
 
 ### Temas da hipermodernidade
 
@@ -531,3 +541,19 @@ substituí-los por marcas de caminho e frases de reconhecimento.
   com identificador persistente oficial e indicação de acesso
   aberto legal quando a própria publicação o disponibiliza; textos
   completos protegidos não são redistribuídos no repositório.
+- **18/12/2026:** substituição das seis etapas anteriores da
+  jornada (Reconhecer, Nomear, Compreender, Regular, Agir e
+  Sustentar), herdadas da formulação inicial voltada ao estresse
+  ocupacional, por sete etapas espelhadas nas letras do VERDADE —
+  Desejar, Enfrentar, Começar, Duvidar, Soltar, Desenvolver e
+  Celebrar —, cada uma correspondendo ao seu módulo-letra, com
+  descrições derivadas dos títulos e subtítulos definidos na mesma
+  data, sem criação de conteúdo clínico. Filtros da tela de módulos
+  atualizados para as sete etapas; temas da hipermodernidade sem
+  etapa forçada; introdução da jornada, seção de cuidado e rodapé
+  alinhados à promessa de autoconhecimento e transformação,
+  mantidos o caráter não diagnóstico e o acesso ao CVV 188.
+  Identificadores dos módulos e progresso salvo preservados. O
+  lugar do ciclo da verdade — mapa da jornada inteira ou conteúdo
+  do módulo final — permanece registrado como ponto de deliberação
+  com a autoria clínica.

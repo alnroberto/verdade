@@ -22,7 +22,7 @@ Atualizado em 18/12/2026.
 
 ## Jornada
 
-- ✓ Seis etapas: Reconhecer · Nomear · Compreender · Regular · Agir · Sustentar
+- ✓ Sete etapas espelhadas nas letras: V Desejar · E Enfrentar · R Começar · D Duvidar · A Soltar · D Desenvolver · E Celebrar
 - ✓ Check-in de hoje, como registro do dia: energia · tensão · sono
 - ✓ Progresso e "Continuar de onde parei"
 - ✓ Selos de constância
@@ -31,7 +31,7 @@ Atualizado em 18/12/2026.
 
 - ✓ Estrutura funcional; conteúdo em construção
 - ✓ Aviso de primeira versão na tela de módulos
-- ✓ Filtros por etapa
+- ✓ Filtros pelas sete etapas
 - ✓ Passos curtos: Conteúdo · Reflexão · Exercício · Check-in
 - ✓ Reflexão escrita em cada módulo
 - ✓ Respiração guiada 4–4–6 no módulo D — Duvide dos pensamentos solidificados

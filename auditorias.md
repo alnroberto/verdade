@@ -446,6 +446,15 @@ Sem decisão, aguardando deliberação do projeto:
   sugestões que tocam linguagem e conteúdo aguardam deliberação
   com a autoria clínica.
 
+- Lugar do ciclo da verdade (Aceitação, Compreensão, Reflexão,
+  Enfrente, Contemple, Celebre): com as etapas da jornada
+  espelhadas nas letras desde 18/12/2026, resta deliberar com a
+  autoria clínica se o ciclo é o mapa da jornada inteira — e
+  pertence à aba Jornada — ou conteúdo do módulo final E, onde
+  hoje consta na descrição. As ordens do ciclo e das etapas não
+  coincidem (aceitação primeiro no ciclo; enfrentamento como
+  segunda etapa), e a decisão é de autoria clínica.
+
 - Destino final do registro do dia (check-in de energia, tensão e
   sono): a sugestão automática de módulo foi suspensa em
   18/12/2026, após a redefinição dos assuntos dos módulos-letra,
@@ -472,3 +481,9 @@ Sem decisão, aguardando deliberação do projeto:
   módulos-letra; escalas mantidas como registro e destino final do
   instrumento registrado como pendência de deliberação com a
   autoria clínica.
+- **18/12/2026:** registro da decisão de espelhar as etapas da
+  jornada nas letras do VERDADE (Desejar, Enfrentar, Começar,
+  Duvidar, Soltar, Desenvolver, Celebrar), substituindo os seis
+  estágios anteriores herdados da formulação de estresse
+  ocupacional, e da pendência correspondente: o lugar do ciclo da
+  verdade segue para deliberação com a autoria clínica.

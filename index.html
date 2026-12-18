@@ -383,13 +383,13 @@
   <!-- ================= JORNADA ================= -->
   <section class="view" id="view-jornada">
     <div class="view-head">
-      <h2>A jornada, em camadas</h2>
-      <p>O caminho é feito em camadas: começa pelo reconhecimento dos sinais e vai aprofundando, passo a passo — até, quando necessário, apontar para o acompanhamento profissional. Cada camada é uma etapa; cada etapa reúne módulos.</p>
+      <h2>A jornada do VERDADE</h2>
+      <p>Sete etapas, uma para cada letra: Desejar, Enfrentar, Começar, Duvidar, Soltar, Desenvolver e Celebrar. Cada etapa corresponde a um módulo-letra do caminho de autoconhecimento e transformação.</p>
     </div>
     <div class="funnel" id="funnel"></div>
     <div class="notice" style="max-width:760px">
-      <strong>Por que em camadas?</strong>
-      <p style="margin-top:6px">Porque nem todo sofrimento pede a mesma resposta. Muita gente se beneficia de entender o estresse e ajustar hábitos; algumas pessoas precisam de escuta profissional. A jornada ajuda a perceber em que ponto você está — sem transformar o app em diagnóstico.</p>
+      <strong>Por que sete etapas?</strong>
+      <p style="margin-top:6px">Porque o caminho se lê na própria palavra VERDADE: do desejo de mudar ao entusiasmo com as transformações. A jornada ajuda a perceber em que ponto você está — sem transformar o app em diagnóstico. Quando o sofrimento pede escuta profissional, esse passo faz parte do caminho.</p>
     </div>
   </section>
 
@@ -511,9 +511,9 @@
       <div class="card">
         <h3 class="serif" style="font-size:1.3rem">O que a Terapia Verdade é</h3>
         <ul class="clean">
-          <li><strong>Psicoeducação:</strong> informação clara sobre estresse, emoções e hábitos, em linguagem simples.</li>
+          <li><strong>Psicoeducação:</strong> informação clara sobre autoconhecimento, emoções e transformação, em linguagem simples.</li>
           <li><strong>Autoconhecimento guiado:</strong> reflexões e exercícios curtos para perceber padrões.</li>
-          <li><strong>Um caminho em camadas:</strong> da informação geral ao encaminhamento, quando o caso pede.</li>
+          <li><strong>Uma jornada em sete etapas:</strong> uma para cada letra do VERDADE, do desejo de mudar à celebração das transformações — e ao encaminhamento, quando o caso pede.</li>
           <li><strong>Em construção:</strong> o conteúdo ainda está em desenvolvimento e vai sendo ampliado aos poucos.</li>
         </ul>
       </div>
@@ -571,7 +571,7 @@
   </section>
 
   <footer>
-    <p>Terapia Verdade · autoconhecimento e psicoeducação sobre estresse ocupacional. Conteúdo em construção. Seu progresso fica salvo só neste aparelho, sem conta e sem coleta. Em sofrimento intenso, ligue <strong><a href="tel:188">188</a></strong> (CVV).</p>
+    <p>Terapia Verdade · autoconhecimento e psicoeducação para a transformação. Conteúdo em construção. Seu progresso fica salvo só neste aparelho, sem conta e sem coleta. Em sofrimento intenso, ligue <strong><a href="tel:188">188</a></strong> (CVV).</p>
   </footer>
 </main>
 
@@ -600,17 +600,18 @@
    Módulo -> etapa da jornada -> telas (Conteúdo | Reflexão | Exercício | Check-in)
    Novos temas e telas entram neste mesmo formato, publicados pela equipe. */
 var ETAPAS = [
-  { nome:"Reconhecer", desc:"Perceber os sinais do estresse no corpo, no humor e no comportamento — antes que eles gritem." },
-  { nome:"Nomear",     desc:"Dar nome ao que se sente. Emoção nomeada vira informação; emoção sem nome vira ruído." },
-  { nome:"Compreender",desc:"Entender como estresse, sono, pensamentos e contexto de trabalho se influenciam." },
-  { nome:"Regular",    desc:"Ferramentas práticas para baixar a ativação e recuperar energia no dia a dia." },
-  { nome:"Agir",       desc:"Limites, comunicação e decisões concretas que mudam a relação com o trabalho." },
-  { nome:"Sustentar",  desc:"Valores, sentido e hábitos que mantêm o cuidado ao longo do tempo — e quando buscar ajuda." }
+  { letra:"V", nome:"Desejar",     desc:"Você deseja mudar? Teste seu desejo de mudança, com pequeno teste de avaliação IFP." },
+  { letra:"E", nome:"Enfrentar",   desc:"Enfrente seus medos: inventário dos medos — novo, crescer e traumático." },
+  { letra:"R", nome:"Começar",     desc:"Revoluções se iniciam com humildes começos, com biografias inspiradoras." },
+  { letra:"D", nome:"Duvidar",     desc:"Duvide dos pensamentos solidificados — o que a neurociência diz sobre isso?" },
+  { letra:"A", nome:"Soltar",      desc:"Avalie abandonar o passado, em uma filosofia kierkegaardiana." },
+  { letra:"D", nome:"Desenvolver", desc:"Desenvolva suas habilidades: encontro consigo mesmo — Movimento, Diferencial Decisório e Diferencial Analítico." },
+  { letra:"E", nome:"Celebrar",    desc:"Entusiasme-se com suas transformações e o ciclo da verdade." }
 ];
 
 var MODULES = [
   {
-    id:"sinais", letra:"V", colecao:"modulos", titulo:"Você deseja mudar?", tema:"Desejo de mudança", etapa:"Reconhecer",
+    id:"sinais", letra:"V", colecao:"modulos", titulo:"Você deseja mudar?", tema:"Desejo de mudança", etapa:"Desejar",
     descricao:"Teste seu desejo de mudança: pequeno teste de avaliação IFP. Conteúdo em construção.",
     telas:[
       { tipo:"Conteúdo", titulo:"Estresse é resposta, não defeito",
@@ -625,7 +626,7 @@ var MODULES = [
     ]
   },
   {
-    id:"nomear", letra:"E", colecao:"modulos", titulo:"Enfrente seus medos", tema:"Medos", etapa:"Nomear",
+    id:"nomear", letra:"E", colecao:"modulos", titulo:"Enfrente seus medos", tema:"Medos", etapa:"Enfrentar",
     descricao:"Inventário dos medos: novo, crescer e traumático. Conteúdo em construção.",
     telas:[
       { tipo:"Conteúdo", titulo:"Emoção é informação",
@@ -640,7 +641,7 @@ var MODULES = [
     ]
   },
   {
-    id:"corpo", letra:"R", colecao:"modulos", titulo:"Revoluções se iniciam com humildes começos", tema:"Humildes começos", etapa:"Compreender",
+    id:"corpo", letra:"R", colecao:"modulos", titulo:"Revoluções se iniciam com humildes começos", tema:"Humildes começos", etapa:"Começar",
     descricao:"Biografias inspiradoras. Conteúdo em construção.",
     telas:[
       { tipo:"Conteúdo", titulo:"Sono não é luxo",
@@ -655,7 +656,7 @@ var MODULES = [
     ]
   },
   {
-    id:"respirar", letra:"D", colecao:"modulos", titulo:"Duvide dos pensamentos solidificados", tema:"Pensamentos solidificados", etapa:"Regular",
+    id:"respirar", letra:"D", colecao:"modulos", titulo:"Duvide dos pensamentos solidificados", tema:"Pensamentos solidificados", etapa:"Duvidar",
     descricao:"O que a neurociência diz sobre isso? Conteúdo em construção.",
     telas:[
       { tipo:"Conteúdo", titulo:"Por que respirar devagar funciona",
@@ -670,7 +671,7 @@ var MODULES = [
     ]
   },
   {
-    id:"limites", letra:"A", colecao:"modulos", titulo:"Avalie abandonar o passado", tema:"Passado", etapa:"Agir",
+    id:"limites", letra:"A", colecao:"modulos", titulo:"Avalie abandonar o passado", tema:"Passado", etapa:"Soltar",
     descricao:"Uma filosofia kierkegaardiana. Conteúdo em construção.",
     telas:[
       { tipo:"Conteúdo", titulo:"Limite não é muro",
@@ -685,7 +686,7 @@ var MODULES = [
     ]
   },
   {
-    id:"sentido", letra:"D", colecao:"modulos", titulo:"Desenvolva suas habilidades", tema:"Habilidades", etapa:"Sustentar",
+    id:"sentido", letra:"D", colecao:"modulos", titulo:"Desenvolva suas habilidades", tema:"Habilidades", etapa:"Desenvolver",
     descricao:"Teste de personalidade sem vocação para teste. Encontro consigo mesmo: Movimento, Diferencial Decisório e Diferencial Analítico. Conteúdo em construção.",
     telas:[
       { tipo:"Conteúdo", titulo:"Valores são bússola, não meta",
@@ -700,19 +701,19 @@ var MODULES = [
     ]
   },
   {
-    id:"letra-e-final", letra:"E", colecao:"modulos", titulo:"Entusiasme-se com suas transformações", tema:"Ciclo da verdade", etapa:"Sustentar",
+    id:"letra-e-final", letra:"E", colecao:"modulos", titulo:"Entusiasme-se com suas transformações", tema:"Ciclo da verdade", etapa:"Celebrar",
     descricao:"O ciclo da verdade: Aceitação — metamorfose é necessária; Compreensão — tememos metamorfoses; Reflexão — existem inspirações; Enfrente — não existem atalhos; Contemple — o futuro chegou; Celebre — você não é mais o mesmo. Conteúdo em construção.",
     telas:[]
   },
   /* Temas da hipermodernidade: mesma estrutura de passos/pontos/autoavaliação
      dos módulos; conteúdo em construção, sem texto clínico inventado. */
-  { id:"tema-estresse", colecao:"temas", titulo:"Estresse", tema:"Hipermodernidade", etapa:"Reconhecer",
+  { id:"tema-estresse", colecao:"temas", titulo:"Estresse", tema:"Hipermodernidade", etapa:"",
     descricao:"Tema em construção. O passo a passo chega em breve.", telas:[] },
-  { id:"tema-angustia", colecao:"temas", titulo:"Angústia", tema:"Hipermodernidade", etapa:"Nomear",
+  { id:"tema-angustia", colecao:"temas", titulo:"Angústia", tema:"Hipermodernidade", etapa:"",
     descricao:"Tema em construção. O passo a passo chega em breve.", telas:[] },
-  { id:"tema-conflitos-geracionais", colecao:"temas", titulo:"Conflitos geracionais", tema:"Hipermodernidade", etapa:"Compreender",
+  { id:"tema-conflitos-geracionais", colecao:"temas", titulo:"Conflitos geracionais", tema:"Hipermodernidade", etapa:"",
     descricao:"Tema em construção. O passo a passo chega em breve.", telas:[] },
-  { id:"tema-transtornos", colecao:"temas", titulo:"Transtornos", tema:"Hipermodernidade", etapa:"Compreender",
+  { id:"tema-transtornos", colecao:"temas", titulo:"Transtornos", tema:"Hipermodernidade", etapa:"",
     descricao:"Tema em construção. O passo a passo chega em breve.", telas:[] }
 ];
 
@@ -816,7 +817,7 @@ function sanitizarModulos(dados){
       colecao: m.colecao === "temas" ? "temas" : "modulos",
       titulo: textoLimitado(m.titulo, 200),
       tema: textoLimitado(m.tema || "Tema livre", 200),
-      etapa: ETAPAS.some(function(e){ return e.nome === m.etapa; }) ? m.etapa : "Reconhecer",
+      etapa: ETAPAS.some(function(e){ return e.nome === m.etapa; }) ? m.etapa : (m.colecao === "temas" ? "" : "Desejar"),
       descricao: textoLimitado(m.descricao || "", 2000),
       telas: m.telas.map(function(t){
         if (!t || typeof t !== "object") throw new Error("formato");
@@ -1031,11 +1032,13 @@ function renderJornada(){
   $("#funnel").innerHTML = ETAPAS.map(function(e, i){
     var mods = modulosJornada().filter(function(m){ return m.etapa === e.nome; });
     var comPassos = mods.filter(function(m){ return m.telas.length > 0; });
+    /* etapa cujo módulo ainda não tem passos (Celebrar) não exige conclusão:
+       fica em construção, sem bloquear nem constar concluída */
     var done = comPassos.length > 0 && comPassos.every(moduloCompleto);
     var nomes = mods.map(function(m){ return m.titulo; }).join(" · ") || "Em construção — novos módulos chegam em breve.";
     return '<div class="stage' + (done ? " done" : "") + '">' +
-      '<div class="stage-dot">' + (done ? "✓" : (i + 1)) + "</div>" +
-      "<div><h3>" + esc(e.nome) + "</h3><p>" + esc(e.desc) + "</p>" +
+      '<div class="stage-dot">' + (done ? "✓" : esc(e.letra || (i + 1))) + "</div>" +
+      "<div><h3>" + esc(e.letra ? e.letra + " · " + e.nome : e.nome) + "</h3><p>" + esc(e.desc) + "</p>" +
       '<p class="small" style="color:var(--teal); font-weight:700">' + esc(nomes) + "</p>" +
       '<button class="go" data-etapa="' + esc(e.nome) + '">Ver módulos desta etapa →</button></div></div>';
   }).join("");
@@ -1066,7 +1069,7 @@ function cartaoModulo(m, comLetra){
   return '<button type="button" class="mod-card" data-modulo="' + esc(m.id) + '">' +
     (letra ? '<span class="letra-modulo" aria-hidden="true">' + esc(letra) + '</span>' : '') +
     '<span class="chip-row">' + (letra ? '<span class="chip">Módulo ' + esc(letra) + '</span>' : '') +
-    '<span class="chip">' + esc(m.etapa) + '</span><span class="chip amber">' + esc(m.tema) + '</span>' +
+    (m.etapa ? '<span class="chip">' + esc(m.etapa) + '</span>' : '') + '<span class="chip amber">' + esc(m.tema) + '</span>' +
     '<span class="chip review">em construção</span></span>' +
     "<h3>" + esc(m.titulo) + "</h3><p>" + esc(m.descricao) + "</p>" +
     '<span class="mod-meta"><span>' + (m.telas.length
@@ -1110,7 +1113,7 @@ function abrirModulo(id){
     back.textContent = ehTema ? "← Temas da hipermodernidade" : "← Módulos V·E·R·D·A·D·E"; }
   $("#moduleDetail").innerHTML =
     (letra ? '<div class="letra-modulo" aria-hidden="true">' + esc(letra) + '</div>' : '') +
-    '<div class="chip-row" style="margin:10px 0"><span class="chip">' + (letra ? "Módulo " + esc(letra) + " · " : "") + esc(m.etapa) + '</span>' +
+    '<div class="chip-row" style="margin:10px 0"><span class="chip">' + (letra ? "Módulo " + esc(letra) + (m.etapa ? " · " + esc(m.etapa) : "") : (m.etapa || "Tema")) + '</span>' +
     '<span class="chip amber">' + esc(m.tema) + '</span><span class="chip review">em construção</span></div>' +
     '<h2 class="serif" style="font-size:clamp(1.7rem,5vw,2.4rem)">' + esc(m.titulo) + "</h2>" +
     '<p class="muted" style="margin-top:8px; max-width:40rem">' + esc(m.descricao) + "</p>" +
