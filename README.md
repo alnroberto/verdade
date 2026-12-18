@@ -229,11 +229,79 @@ registrada como etapa futura, a ser considerada quando o conteúdo
 dos módulos estiver consolidado e a frequência de alterações a
 justificar.
 
+### Avaliação heurística de usabilidade
+
+Em 17/12/2026, foi realizada avaliação heurística da experiência de
+uso com base nas dez heurísticas de usabilidade de Nielsen,
+percorrendo tela inicial, jornada, módulos, temas, apresentação da
+equipe, seção de cuidado, leitor de passos, registro do dia
+(check-in), progresso, exclusão de dados e cópia de segurança. O
+recorte de leitura foi o de uma primeira visita em telefone celular
+por pessoa em sofrimento ocupacional, com atenção a clareza,
+controle, prevenção de erros e acesso a ajuda. A avaliação
+heurística identifica problemas prováveis de interface; não substitui
+observação de uso real.
+
+O resultado geral foi de atendimento parcial na maioria das
+heurísticas, com atendimento satisfatório em flexibilidade e
+eficiência de uso. Constituem pontos fortes a navegação principal
+permanente, o indicador de salvamento local, o progresso visível, a
+retomada do percurso, a liberdade de abrir módulos e passos fora de
+ordem, a pausa do exercício de respiração e a seção de cuidado, que
+explicita limites, privacidade e canais de emergência.
+
+Os achados foram classificados por severidade, em escala de 1
+(cosmético) a 4 (catastrófico). Não foram identificados achados de
+severidade 4. Os principais achados de severidade 3 (maior) são:
+
+- o canal de ajuda imediata não aparece na primeira tela nem como
+  acesso permanente discreto; consta no rodapé e na seção de
+  cuidado, o que pode exigir rolagem e interpretação da navegação
+  em momento de sofrimento intenso;
+- a restauração de uma cópia de segurança substitui imediatamente
+  progresso e reflexões existentes, sem pré-visualização, resumo do
+  arquivo, confirmação ou desfazer;
+- a confirmação de exclusão de dados desloca o foco inicial para a
+  ação destrutiva, e não para o cancelamento;
+- a apresentação institucional menciona possibilidade de contato
+  para atendimento e eventos sem oferecer canal correspondente na
+  aplicação, gerando expectativa sem saída operacional;
+- a navegação interna não se integra ao botão voltar do navegador
+  nem preserva endereço próprio por tela, de modo que voltar pode
+  retirar a pessoa da aplicação e recarregar retorna à tela inicial.
+
+Entre os achados de severidade 2 (menor, mas relevante) registram-se:
+sobrecarga da tela inicial antes do registro do dia e do progresso;
+distinção pouco evidente entre Jornada e Módulos; seis itens de
+navegação inferior com rótulos pequenos em celular; botão do
+registro do dia desabilitado sem explicação de que as três escalas
+precisam ser respondidas; escalas numéricas com sentidos opostos
+entre energia, tensão e sono; sugestão automática sem alternativa
+explícita de começar pelo início; conclusão de passo sem desfazer e
+mesmo sem preenchimento da reflexão ou realização do exercício;
+ausência de confirmação de salvamento junto ao campo de reflexão;
+cartões clicáveis de temas e do sétimo módulo ainda sem passos,
+conduzindo a telas sem ação seguinte; passos do tipo check-in que
+solicitam números sem campo de registro; critérios dos selos de
+constância não explicados; e mensagens temporárias de erro ou
+confirmação que desaparecem sem permanecer consultáveis.
+
+Como etapa humana planejada, registra-se teste de usabilidade com
+cinco pessoas do público-alvo, sem ajuda durante a execução, com
+tarefas representativas — iniciar ou retomar um módulo, concluir um
+passo, localizar ajuda imediata, compreender onde os dados ficam e
+encontrar a cópia de segurança — e observação dos pontos de
+hesitação, erro e abandono. Cinco participantes tendem a revelar a
+maioria dos problemas frequentes de uma interface, sem que isso
+constitua validação clínica do conteúdo.
+
 Permanecem registradas, sem decisão, as seguintes pendências de
 qualidade: o uso de fontes externas, em tensão entre tipografia,
 privacidade e velocidade; o peso da imagem principal; o contraste
-nos três pontos apontados; a inclusão de metadescrição; e a correção
-dos erros de rotulagem de acessibilidade.
+nos três pontos apontados; a inclusão de metadescrição; a correção
+dos erros de rotulagem de acessibilidade; e os achados da avaliação
+heurística acima, a serem priorizados em deliberação do projeto e
+confrontados com o teste com cinco pessoas usuárias.
 
 ## Histórico de versões
 
@@ -334,3 +402,8 @@ dos erros de rotulagem de acessibilidade.
   rotina diária de revisão e registro das pendências de fontes
   externas, peso da imagem principal, contraste, metadescrição e
   rotulagem de acessibilidade, sem decisão.
+- **17/12/2026:** avaliação heurística de usabilidade segundo as dez
+  heurísticas de Nielsen, registrada na seção "Verificação de
+  qualidade", com achados classificados por severidade e teste com
+  cinco pessoas do público-alvo registrado como etapa humana
+  planejada; nenhuma alteração da aplicação decorreu do registro.
