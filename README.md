@@ -119,6 +119,13 @@ saúde, categoria de dado pessoal sensível nos termos da Lei Geral de
 Proteção de Dados Pessoais (Lei nº 13.709/2018), a arquitetura sem
 coleta central constitui a principal medida de proteção adotada.
 
+## Fluxo geral
+
+O documento `fluxo-geral.md`, neste repositório, registra em árvore
+Markdown tudo o que a aplicação contém, com o estado de cada item —
+funcional, em construção ou planejado —, e é atualizado a cada
+implementação.
+
 ## Governança de conteúdo
 
 A governança do conteúdo obedece à separação de papéis descrita em
@@ -243,3 +250,7 @@ deliberação do projeto.
   comprimento dos conteúdos importados e validação de formato dos
   registros de percepção — e contato de emergência (CVV 188) tornado
   discável por toque na seção de cuidado e no rodapé.
+- **17/12/2026:** criação do documento de fluxo geral da aplicação
+  (`fluxo-geral.md`), em árvore Markdown, com o estado de cada item —
+  funcional, em construção ou planejado —, a ser atualizado a cada
+  implementação.
