@@ -484,3 +484,8 @@ substituí-los por marcas de caminho e frases de reconhecimento.
   tensões principais em métricas de desempenho, ajuda e contato
   pouco periféricos e peso tecnológico acima do necessário; nenhuma
   alteração da aplicação decorreu do registro.
+- **17/12/2026:** inclusão, na seção de cuidado e limites, do
+  compromisso de espaço calmo: mínimo de atenção exigida, sem
+  notificações, sem cobrança de retorno e sem comparação com
+  outras pessoas, em coerência com a varredura de Calm Technology
+  registrada na mesma data.

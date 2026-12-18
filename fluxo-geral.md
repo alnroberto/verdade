@@ -64,6 +64,7 @@ Atualizado em 17/12/2026.
 
 - ✓ O que é: psicoeducação e autoconhecimento guiado
 - ✓ O que não é: não diagnostica, não substitui terapia
+- ✓ Compromisso de espaço calmo: mínimo de atenção, sem cobrança
 - ✓ Sinais para buscar ajuda profissional
 - ✓ CVV 188 discável por toque
 - ✓ SAMU 192 discável por toque
