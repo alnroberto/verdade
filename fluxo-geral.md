@@ -18,22 +18,20 @@ Atualizado em 18/12/2026.
 - ✓ Check-in de hoje, como registro do dia, sem sugestão de módulo: energia · tensão · sono
 - ✓ Progresso da jornada, com barra e passos concluídos
 - ✓ Selos de constância
-- ✓ Navegação: Início · Jornada · Módulos · Temas · Quem somos · Cuidado
+- ✓ Navegação: Início · Módulos · Temas · Quem somos · Cuidado
 - ✓ Barra inferior de navegação no celular
 - ✓ Tema claro e escuro, conforme o aparelho
 - ✓ Sem instalação, sem cadastro
 
-## Jornada
-
-- ✓ Sete etapas espelhadas nas letras: V Desejar · E Enfrentar · R Começar · D Duvidar · A Soltar · D Desenvolver · E Celebrar
-- ✓ Cada etapa corresponde ao seu módulo-letra, com acesso aos módulos da etapa
-- ✓ Etapa final Celebrar em construção, sem bloquear o percurso
-
 ## Módulos V·E·R·D·A·D·E
+
+- ✓ Introdução da jornada como cabeçalho da tela de módulos
+- ✓ Sete etapas espelhadas nas letras: V Desejar · E Enfrentar · R Começar · D Duvidar · A Soltar · D Desenvolver · E Celebrar
+- ✓ Lista única ordenada pelas letras; cartão com letra · etapa — título
+- ✓ Etapa final Celebrar em construção, sem bloquear o percurso
 
 - ✓ Estrutura funcional; conteúdo em construção
 - ✓ Aviso de primeira versão na tela de módulos
-- ✓ Filtros pelas sete etapas
 - ✓ Passos curtos: Conteúdo · Reflexão · Exercício · Check-in
 - ✓ Reflexão escrita nos seis primeiros módulos; E final ainda sem passos, sem reflexão
 - ✓ Respiração guiada 4–4–6 no módulo D — Duvide dos pensamentos solidificados

@@ -170,33 +170,8 @@
   }
   .badge.earned{border-style:solid; border-color:var(--amber); background:var(--amber-soft); color:var(--amber)}
 
-  /* journey funnel */
-  .funnel{display:grid; gap:0; max-width:760px}
-  .stage{display:grid; grid-template-columns:52px 1fr; gap:16px; position:relative; padding-bottom:26px}
-  .stage::before{
-    content:""; position:absolute; left:25px; top:56px; bottom:0; width:2px;
-    background:repeating-linear-gradient(var(--sage) 0 6px, transparent 6px 12px);
-  }
-  .stage:last-child::before{display:none}
-  .stage-dot{
-    width:52px; height:52px; border-radius:50%; display:grid; place-items:center; z-index:1;
-    background:var(--surface); border:2px solid var(--teal2); color:var(--teal);
-    font-family:"Lora",serif; font-weight:700; font-size:1.15rem;
-  }
-  .stage.done .stage-dot{background:var(--teal); color:#fff; border-color:var(--teal)}
-  @media (prefers-color-scheme: dark){ .stage.done .stage-dot{color:#0b1d21} }
-  .stage h3{font-size:1.22rem}
-  .stage p{color:var(--muted); margin:5px 0 10px; max-width:36rem}
-  .stage .go{border:0; background:none; color:var(--amber); font-weight:800; padding:6px 0; min-height:36px}
 
   /* modules */
-  .filters{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:18px}
-  .filters button{
-    border:1.5px solid var(--line); background:var(--surface); color:var(--muted);
-    border-radius:999px; padding:8px 16px; font-weight:700;
-  }
-  .filters button[aria-pressed="true"]{background:var(--teal); border-color:var(--teal); color:#fff}
-  @media (prefers-color-scheme: dark){ .filters button[aria-pressed="true"]{color:#0b1d21} }
   .mod-card{
     text-align:left; width:100%; background:var(--surface); border:1px solid var(--line);
     border-radius:var(--radius); padding:20px; box-shadow:var(--shadow); color:var(--ink);
@@ -320,7 +295,6 @@
     <div class="wordmark">TERAPIA VER<span>DADE</span></div>
     <nav class="topnav" aria-label="Navegação principal">
       <button data-nav="inicio" aria-current="page">Início</button>
-      <button data-nav="jornada">Jornada</button>
       <button data-nav="modulos">Módulos</button>
       <button data-nav="temas">Temas</button>
       <button data-nav="quem-somos">Quem somos</button>
@@ -395,28 +369,15 @@
     </div>
   </section>
 
-  <!-- ================= JORNADA ================= -->
-  <section class="view" id="view-jornada">
-    <div class="view-head">
-      <h2>A jornada do VERDADE</h2>
-      <p>Sete etapas, uma para cada letra: Desejar, Enfrentar, Começar, Duvidar, Soltar, Desenvolver e Celebrar. Cada etapa corresponde a um módulo-letra do caminho de autoconhecimento e transformação.</p>
-    </div>
-    <div class="funnel" id="funnel"></div>
-    <div class="notice" style="max-width:760px">
-      <strong>Por que sete etapas?</strong>
-      <p style="margin-top:6px">Porque o caminho se lê na própria palavra VERDADE: do desejo de mudar ao entusiasmo com as transformações. A jornada ajuda a perceber em que ponto você está — sem transformar o app em diagnóstico. Quando o sofrimento pede escuta profissional, esse passo faz parte do caminho.</p>
-    </div>
-  </section>
-
   <!-- ================= MÓDULOS ================= -->
   <section class="view" id="view-modulos">
     <div class="view-head">
-      <h2>Começar a Jornada — Módulos</h2>
+      <h2>A jornada do VERDADE — Módulos</h2>
       <div class="letras-verdade" id="letrasVerdade" role="group" aria-label="Módulos-letra: V, E, R, D, A, D, E"></div>
-      <p>Cada módulo trata de um tema e é feito de passos curtos: conteúdo, reflexão, exercício e check-in, de poucos minutos cada. A pontuação de cada módulo fica dentro dele, junto da sua autoavaliação ao concluir.</p>
+      <p>Sete etapas, uma para cada letra: Desejar, Enfrentar, Começar, Duvidar, Soltar, Desenvolver e Celebrar. Cada etapa é o seu módulo-letra, feito de passos curtos: conteúdo, reflexão, exercício e check-in, de poucos minutos cada. A pontuação de cada módulo fica dentro dele, junto da sua autoavaliação ao concluir.</p>
+      <p style="margin-top:6px">O caminho se lê na própria palavra VERDADE: do desejo de mudar ao entusiasmo com as transformações — sem transformar o app em diagnóstico. Quando o sofrimento pede escuta profissional, esse passo faz parte do caminho.</p>
       <div class="notice" style="margin-top:14px; max-width:760px"><strong>Em construção.</strong> Os módulos abaixo são uma primeira versão e novos temas ainda estão sendo preparados. Você já pode percorrer o que está aqui — só saiba que o conteúdo ainda vai crescer e mudar.</div>
     </div>
-    <div class="filters" id="filters" role="group" aria-label="Filtrar por etapa"></div>
     <div class="grid grid-3" id="moduleGrid"></div>
   </section>
 
@@ -602,8 +563,6 @@
   <div class="bottomnav-in">
     <button data-nav="inicio" aria-current="page">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>Início</button>
-    <button data-nav="jornada">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20c6-1 4-6 8-8s6-4 8-8"/><circle cx="4" cy="20" r="1.6" fill="currentColor"/><circle cx="20" cy="4" r="1.6" fill="currentColor"/></svg>Jornada</button>
     <button data-nav="modulos">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="8" height="8" rx="2"/><rect x="13" y="4" width="8" height="8" rx="2"/><rect x="3" y="14" width="8" height="8" rx="2"/><rect x="13" y="14" width="8" height="8" rx="2"/></svg>Módulos</button>
     <button data-nav="temas">
@@ -763,7 +722,6 @@ var state = {
   checkin: {},
   checkinData: null,     /* check-in só vale para o dia em que foi feito */
   ultimaPosicao: null,   /* { modulo, tela } para retomar de onde parou */
-  filtro: "Todas",
   moduloAtual: null,
   telaAtual: 0
 };
@@ -1005,7 +963,7 @@ window.addEventListener("storage", function(ev){
 });
 
 /* ================= navegação ================= */
-var VIEWS = ["inicio","jornada","modulos","temas","modulo","player","quem-somos","cuidado"];
+var VIEWS = ["inicio","modulos","temas","modulo","player","quem-somos","cuidado"];
 function mostrar(view, manterFoco){
   if (view !== "player") pararRespiracao();
   VIEWS.forEach(function(v){
@@ -1085,51 +1043,15 @@ function renderCheckin(){
   });
 }
 
-/* ================= jornada ================= */
-function renderJornada(){
-  $("#funnel").innerHTML = ETAPAS.map(function(e, i){
-    var mods = modulosJornada().filter(function(m){ return m.etapa === e.nome; });
-    var comPassos = mods.filter(function(m){ return m.telas.length > 0; });
-    /* etapa cujo módulo ainda não tem passos (Celebrar) não exige conclusão:
-       fica em construção, sem bloquear nem constar concluída */
-    var done = comPassos.length > 0 && comPassos.every(moduloCompleto);
-    var nomes = mods.map(function(m){ return m.titulo; }).join(" · ") || "Em construção — novos módulos chegam em breve.";
-    return '<div class="stage' + (done ? " done" : "") + '">' +
-      '<div class="stage-dot">' + (done ? "✓" : esc(e.letra || (i + 1))) + "</div>" +
-      "<div><h3>" + esc(e.letra ? e.letra + " · " + e.nome : e.nome) + "</h3><p>" + esc(e.desc) + "</p>" +
-      '<p class="small" style="color:var(--teal); font-weight:700">' + esc(nomes) + "</p>" +
-      '<button class="go" data-etapa="' + esc(e.nome) + '">Ver módulos desta etapa →</button></div></div>';
-  }).join("");
-  document.querySelectorAll("[data-etapa]").forEach(function(b){
-    b.addEventListener("click", function(){
-      state.filtro = b.getAttribute("data-etapa");
-      renderFiltros(); renderModulos(); mostrar("modulos");
-    });
-  });
-}
-
 /* ================= módulos ================= */
-function renderFiltros(){
-  var opcoes = ["Todas"].concat(ETAPAS.map(function(e){ return e.nome; }));
-  $("#filters").innerHTML = opcoes.map(function(o){
-    return '<button type="button" data-filtro="' + esc(o) + '" aria-pressed="' + (state.filtro === o) + '">' + esc(o) + "</button>";
-  }).join("");
-  document.querySelectorAll("[data-filtro]").forEach(function(b){
-    b.addEventListener("click", function(){
-      state.filtro = b.getAttribute("data-filtro");
-      renderFiltros(); renderModulos();
-    });
-  });
-}
 function cartaoModulo(m, comLetra){
   var done = concluidasDoModulo(m);
   var letra = comLetra ? letraDoModulo(m) : "";
   return '<button type="button" class="mod-card" data-modulo="' + esc(m.id) + '">' +
     (letra ? '<span class="letra-modulo" aria-hidden="true">' + esc(letra) + '</span>' : '') +
-    '<span class="chip-row">' + (letra ? '<span class="chip">Módulo ' + esc(letra) + '</span>' : '') +
-    (m.etapa ? '<span class="chip">' + esc(m.etapa) + '</span>' : '') + '<span class="chip amber">' + esc(m.tema) + '</span>' +
+    '<span class="chip-row"><span class="chip amber">' + esc(m.tema) + '</span>' +
     '<span class="chip review">em construção</span></span>' +
-    "<h3>" + esc(m.titulo) + "</h3><p>" + esc(m.descricao) + "</p>" +
+    "<h3>" + (letra ? esc(letra) + " · " + esc(m.etapa) + " — " : "") + esc(m.titulo) + "</h3><p>" + esc(m.descricao) + "</p>" +
     '<span class="mod-meta"><span>' + (m.telas.length
       ? done + " de " + m.telas.length + " passos · ★ " + pontosDoModulo(m) + " pts neste " + (m.colecao === "temas" ? "tema" : "módulo")
       : "passo a passo em construção") +
@@ -1155,8 +1077,8 @@ function renderTemas(){
 }
 function renderModulos(){
   renderLetras();
-  var lista = modulosJornada().filter(function(m){ return state.filtro === "Todas" || m.etapa === state.filtro; });
-  $("#moduleGrid").innerHTML = lista.length ? lista.map(function(m){ return cartaoModulo(m, true); }).join("") : '<p class="muted">Em construção — ainda não há módulo nesta etapa. Novos temas chegam em breve.</p>';
+  var lista = modulosJornada();
+  $("#moduleGrid").innerHTML = lista.map(function(m){ return cartaoModulo(m, true); }).join("");
   ligarCartoes($("#moduleGrid"));
 }
 function abrirModulo(id, manterFoco){
@@ -1334,7 +1256,7 @@ $("#playerNext").addEventListener("click", function(){
   }
   pararRespiracao();
   if (state.telaAtual < m.telas.length - 1) abrirTela(state.telaAtual + 1);
-  else { renderModulos(); renderTemas(); renderJornada(); abrirModulo(m.id); }
+  else { renderModulos(); renderTemas(); abrirModulo(m.id); }
 });
 $("#ctaContinue").addEventListener("click", function(){
   if (state.ultimaPosicao && !state.concluidas[state.ultimaPosicao.modulo + ":" + state.ultimaPosicao.tela]) {
@@ -1358,7 +1280,7 @@ function slug(texto){
     .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "modulo";
 }
 function atualizarTudo(){
-  renderProgresso(); renderJornada(); renderFiltros(); renderModulos(); renderTemas();
+  renderProgresso(); renderModulos(); renderTemas();
 }
 /* cópia do progresso: baixar / restaurar (aba Cuidado) */
 function estruturaJSON(){

@@ -525,7 +525,7 @@ deliberação, salvo indicação diversa:
   Enfrente, Contemple, Celebre): com as etapas da jornada
   espelhadas nas letras desde 18/12/2026, resta deliberar com a
   autoria clínica se o ciclo é o mapa da jornada inteira — e
-  pertence à aba Jornada — ou conteúdo do módulo final E, onde
+  pertence ao cabeçalho da tela de módulos — ou conteúdo do módulo final E, onde
   hoje consta na descrição. As ordens do ciclo e das etapas não
   coincidem (aceitação primeiro no ciclo; enfrentamento como
   segunda etapa), e a decisão é de autoria clínica.
@@ -607,3 +607,11 @@ deliberação, salvo indicação diversa:
 - **18/12/2026:** criação dos testes internos versionados em
   `testes/`, sem dependências externas, incorporados à rotina de
   revisão a cada lote de correção.
+- **18/12/2026:** decisão de unificar jornada e módulos em uma única
+  aba de módulos, registrada após o espelhamento das etapas nas
+  letras tornar as duas telas duplicadas: introdução do percurso
+  como cabeçalho, lista única ordenada pelas letras, cartões com
+  letra, etapa e título, e remoção dos filtros por etapa. O achado
+  de distinção pouco evidente entre Jornada e Módulos fica
+  definitivamente superado; permanece em aberto apenas o lugar do
+  ciclo da verdade, nas pendências.

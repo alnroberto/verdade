@@ -116,12 +116,13 @@ percepção, em escala de 1 a 5, referente ao modo como a pessoa se
 percebe naquele tema. A autoavaliação constitui registro de percepção
 subjetiva; não constitui medida clínica, classificação ou diagnóstico.
 
-A aba Jornada apresenta o percurso nas sete etapas espelhadas nas
-letras — V Desejar, E Enfrentar, R Começar, D Duvidar, A Soltar,
-D Desenvolver e E Celebrar —, cada etapa correspondendo ao seu
-módulo-letra, com descrições derivadas dos títulos e subtítulos já
-definidos. Os filtros da tela de módulos acompanham as sete etapas.
-Os temas da hipermodernidade não são forçados a uma etapa da jornada.
+A tela de módulos apresenta o percurso nas sete etapas espelhadas
+nas letras — V Desejar, E Enfrentar, R Começar, D Duvidar, A Soltar,
+D Desenvolver e E Celebrar — em lista única ordenada pelas letras,
+cada cartão identificado por letra, etapa e título. Não há aba
+separada de jornada: com as etapas espelhadas, ela duplicaria a
+lista de módulos. Os temas da hipermodernidade não são forçados a
+uma etapa.
 A etapa final, Celebrar, cujo módulo ainda não possui passos, não
 exige conclusão nem bloqueia o percurso: permanece em construção.
 
@@ -583,3 +584,9 @@ das pendências do projeto.
   usuária, importação restrita ao progresso, poda de dados inválidos
   e a estrutura de sete etapas e módulos espelhados com
   identificadores preservados.
+- **18/12/2026:** unificação das telas de jornada e de módulos em
+  uma única aba de módulos, com a introdução do percurso como
+  cabeçalho e cartões identificados por letra, etapa e título;
+  remoção da aba separada e dos filtros por etapa, redundantes com
+  a lista única ordenada pelas letras. Identificadores dos módulos,
+  progresso salvo e retomada do percurso preservados.
