@@ -265,3 +265,10 @@ deliberação do projeto.
   V·E·R·D·A·D·E (inclusive no modo escuro), estilos da seção de
   apresentação, consistência do texto inicial de progresso e dois
   ajustes ortográficos na apresentação.
+- **17/12/2026:** segundo lote de correções da auditoria externa de
+  código, de comportamento: sincronização do apagamento de dados
+  entre abas abertas no mesmo aparelho, conclusão da etapa final da
+  jornada mesmo com módulo ainda sem passos, interrupção do exercício
+  de respiração ao sair da tela do passo, percentual de progresso
+  restrito aos passos da jornada e atualização do indicador de
+  salvamento também diante de dado local inválido.

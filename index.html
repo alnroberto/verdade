@@ -761,6 +761,9 @@ function esc(s){
 }
 function totalTelas(){ return modulosJornada().reduce(function(a,m){ return a + m.telas.length; }, 0); }
 function totalConcluidas(){ return Object.keys(state.concluidas).length; }
+function concluidasJornada(){
+  return modulosJornada().reduce(function(a,m){ return a + concluidasDoModulo(m); }, 0);
+}
 function concluidasDoModulo(m){
   return m.telas.filter(function(_,i){ return state.concluidas[m.id + ":" + i]; }).length;
 }
@@ -913,13 +916,17 @@ function salvarLogo(){ /* reflexões: salva com leve atraso enquanto digita */
 function carregar(){
   MODULES = JSON.parse(JSON.stringify(MODULOS_OFICIAIS));
   estruturaImportada = false;
+  state.concluidas = {}; state.reflexoes = {}; state.autoavaliacoes = {};
+  state.checkin = {}; state.checkinData = null; state.ultimaPosicao = null;
+  state.pontos = 0; ultimoSalvamento = null;
+  state.moduloAtual = null; state.telaAtual = 0;
   var bruto = null;
   try { bruto = localStorage.getItem(STORAGE_KEY); }
   catch (e) { armazenamentoOk = false; }
   if (!bruto) { atualizarStatusSalvamento(); return; }
   try {
     var dados = JSON.parse(bruto);
-    if (!dados || dados.app !== "VERDADE") return;
+    if (!dados || dados.app !== "VERDADE") { atualizarStatusSalvamento(); return; }
     var est = dados.estrutura || {};
     if (est.importada && Array.isArray(est.modulos)) {
       MODULES = sanitizarModulos(est.modulos);
@@ -974,6 +981,7 @@ window.addEventListener("storage", function(ev){
 /* ================= navegação ================= */
 var VIEWS = ["inicio","jornada","modulos","temas","modulo","player","quem-somos","cuidado"];
 function mostrar(view){
+  if (view !== "player") pararRespiracao();
   VIEWS.forEach(function(v){
     document.getElementById("view-" + v).classList.toggle("active", v === view);
   });
@@ -992,7 +1000,7 @@ document.querySelectorAll("[data-goto]").forEach(function(b){
 
 /* ================= progresso ================= */
 function renderProgresso(){
-  var done = totalConcluidas(), total = totalTelas();
+  var done = concluidasJornada(), total = totalTelas();
   $("#screensDone").textContent = done;
   $("#modulesDone").textContent = modulosJornada().filter(moduloCompleto).length;
   var pct = total ? Math.round(done / total * 100) : 0;
@@ -1067,7 +1075,8 @@ $("#checkinBtn").addEventListener("click", function(){
 function renderJornada(){
   $("#funnel").innerHTML = ETAPAS.map(function(e, i){
     var mods = modulosJornada().filter(function(m){ return m.etapa === e.nome; });
-    var done = mods.length > 0 && mods.every(moduloCompleto);
+    var comPassos = mods.filter(function(m){ return m.telas.length > 0; });
+    var done = comPassos.length > 0 && comPassos.every(moduloCompleto);
     var nomes = mods.map(function(m){ return m.titulo; }).join(" · ") || "Em construção — novos módulos chegam em breve.";
     return '<div class="stage' + (done ? " done" : "") + '">' +
       '<div class="stage-dot">' + (done ? "✓" : (i + 1)) + "</div>" +
