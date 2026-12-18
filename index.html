@@ -89,10 +89,9 @@
   .dim{background:var(--surface); border:1px solid var(--line); border-top:4px solid var(--amber); border-radius:14px; padding:16px 18px}
   .dim h3{font-size:1.08rem; color:var(--teal); margin-bottom:6px}
   .dim p{color:var(--muted); font-size:.95rem}
-  details.apresentacao{margin-top:18px; background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:6px 18px}
-  details.apresentacao summary{cursor:pointer; font-weight:800; color:var(--teal); padding:12px 0; min-height:44px}
-  details.apresentacao .texto{padding-bottom:14px; display:grid; gap:12px; color:var(--ink)}
-  details.apresentacao .texto p{max-width:44rem}
+  section.apresentacao{margin-top:18px; background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:6px 18px}
+  section.apresentacao .texto{padding-bottom:14px; display:grid; gap:12px; color:var(--ink)}
+  section.apresentacao .texto p{max-width:44rem}
   .apresentacao-resumo{color:var(--muted); font-size:1.02rem}
   .saiba-mais{margin-top:4px}
   .saiba-mais summary{display:inline-flex; align-items:center; min-height:40px; padding:8px 16px; border:1.5px solid var(--teal); border-radius:999px; color:var(--teal); font-weight:800; cursor:pointer; list-style:none}
@@ -199,8 +198,9 @@
   .letra-modulo{font-family:"Lora",serif; font-size:2.6rem; font-weight:700; line-height:1; color:var(--teal)}
   .letra-modulo span{color:var(--amber)}
   .letras-verdade{display:flex; gap:6px; flex-wrap:wrap; margin-top:14px}
-  .letras-verdade span{font-family:"Lora",serif; font-weight:700; font-size:1.15rem; width:2rem; height:2rem; display:grid; place-items:center; border:1px solid var(--border); border-radius:10px; color:var(--teal); background:var(--surface)}
+  .letras-verdade span{font-family:"Lora",serif; font-weight:700; font-size:1.15rem; width:2rem; height:2rem; display:grid; place-items:center; border:1px solid var(--line); border-radius:10px; color:var(--teal); background:var(--surface)}
   .letras-verdade span.done{background:var(--teal); color:#fff}
+  @media (prefers-color-scheme: dark){ .letras-verdade span.done{color:#0b1d21} }
   .mod-card p{color:var(--muted); font-size:.95rem; flex:1}
   .chip-row{display:flex; flex-wrap:wrap; gap:6px}
   .chip{
@@ -350,12 +350,12 @@
           <details class="saiba-mais">
             <summary>Saiba mais</summary>
             <div class="saiba-mais-texto">
-              <p>Olá! Você está diante de um NOVO PROJETO em psicologia. Nossa ideia central, é oferecer um espaço de desenvolvimento humano que articula três dimensões: existencial, humanista e crescimento.</p>
+              <p>Olá! Você está diante de um NOVO PROJETO em psicologia. Nossa ideia central é oferecer um espaço de desenvolvimento humano que articula três dimensões: existencial, humanista e crescimento.</p>
               <p>Soren Kierkegaard oferece uma base profunda para a compreensão do indivíduo, da liberdade, da angústia, da escolha e do desafio de tornar-se si mesmo. Carl Rogers contribui com uma perspectiva de crescimento, autenticidade, aceitação e transformação por meio de relações facilitadoras. Fundamentados nas contribuições desses dois pensadores, desejamos fazer desse espaço um lugar de encontro, caminhada e transformação.</p>
               <p>Indivíduos, famílias, organizações poderão encontrar aqui possibilidades, na verdade, infinitas possibilidades que se apresentarão a pessoas finitas, porém, repletas de oportunidades que poderão ser encontradas com confiança, empatia, compromisso e expertise.</p>
               <p>Acreditamos que o ser humano não é uma realidade acabada, determinada ou reduzida a padrões de comportamento, mas um ser singular, em permanente construção, que se constitui por meio de suas experiências, escolhas, relações e possibilidades.</p>
               <p>Uma frase que poderia sintetizar toda nossa identidade institucional seria: “Do autoconhecimento à transformação: tornando-se pessoa, construindo relações e desenvolvendo possibilidades.”</p>
-              <p>Desejamos sua companhia. Você poderá explorar o conteúdo fixo da TERAPIA VERDADE em cada um dos seus módulos. Você poderá ter acesso ao desenvolvimento de temas mensais de relevância para o enfrentamento dos grandes desafios da hiper modernidade. Você poderá nos contactar para um trabalho terapêutico individual, casal e familiar. Também estamos disponíveis para palestras, treinamentos e outros eventos. Conte conosco! Faça-nos companhia.</p>
+              <p>Desejamos sua companhia. Você poderá explorar o conteúdo fixo da TERAPIA VERDADE em cada um dos seus módulos. Você poderá ter acesso ao desenvolvimento de temas mensais de relevância para o enfrentamento dos grandes desafios da hipermodernidade. Você poderá nos contactar para um trabalho terapêutico individual, casal e familiar. Também estamos disponíveis para palestras, treinamentos e outros eventos. Conte conosco! Faça-nos companhia.</p>
             </div>
           </details>
         </div>
@@ -378,7 +378,7 @@
           <span class="muted">passos concluídos · <span id="modulesDone">0</span> módulo(s) completo(s)</span>
         </div>
         <div class="bar" role="progressbar" aria-label="Progresso da jornada" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBarWrap"><div id="progressBar"></div></div>
-        <p class="muted small" id="progressText">Nenhuma tela concluída ainda. A primeira leva cerca de 3 minutos.</p>
+        <p class="muted small" id="progressText">Nenhum passo concluído ainda. O primeiro leva cerca de 3 minutos.</p>
         <div class="badges" id="badges"></div>
         <p class="save-status" id="saveStatus">Seu progresso é salvo automaticamente neste aparelho.</p>
         <p class="resume-line" id="resumeInfo"></p>
@@ -1221,7 +1221,7 @@ function acaoDoModulo(m){
     for (var j = idx + 1; j < colecao.length; j++) if (colecao[j].telas.length && !moduloCompleto(colecao[j])) { seguinte = colecao[j]; break; }
     if (!seguinte) for (var k = 0; k < idx; k++) if (colecao[k].telas.length && !moduloCompleto(colecao[k])) { seguinte = colecao[k]; break; }
     return '<p class="muted" style="margin-top:14px">' + (m.colecao === "temas" ? "Tema" : "Módulo") + ' completo. ✓</p>' + (seguinte
-      ? '<p style="margin-top:10px"><button class="btn btn-primary" data-proximo="' + esc(seguinte.id) + '">Próximo " + (m.colecao === "temas" ? "tema" : "módulo") + ": ' + esc(seguinte.titulo) + " →</button></p>"
+      ? '<p style="margin-top:10px"><button class="btn btn-primary" data-proximo="' + esc(seguinte.id) + '">Próximo ' + (m.colecao === "temas" ? "tema" : "módulo") + ': ' + esc(seguinte.titulo) + ' →</button></p>'
       : '<p class="muted" style="margin-top:6px">Você concluiu tudo o que já está disponível aqui. O restante está em construção e chega em breve.</p>');
   }
   return "";

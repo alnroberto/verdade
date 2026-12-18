@@ -259,3 +259,9 @@ deliberação do projeto.
   enxuta, só com o essencial do que existe, sem itens planejados nem
   frente de trabalho.
 - **17/12/2026:** revisão da foto atômica (`fluxo-geral.md`): recolocados itens essenciais da versão atual omitidos no enxugamento e registrada a distinção entre estrutura funcional e conteúdo dos módulos V·E·R·D·A·D·E em construção, aguardando consolidação e revisão clínica.
+- **17/12/2026:** primeiro lote de correções de uma auditoria externa
+  de código, verificado item a item antes da aplicação: botão de
+  avanço ao módulo ou tema seguinte, borda e contraste das letras
+  V·E·R·D·A·D·E (inclusive no modo escuro), estilos da seção de
+  apresentação, consistência do texto inicial de progresso e dois
+  ajustes ortográficos na apresentação.
