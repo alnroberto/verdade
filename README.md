@@ -220,10 +220,20 @@ endereço público, são as seguintes:
   mensagens informativas. Os erros referem-se a rótulos de
   acessibilidade (`aria-label`) em elementos sem papel (`role`)
   correspondente; os avisos, a seções sem título (`heading`).
+- **WAVE (WebAIM):** 0 erros, 16 erros de contraste, 4 alertas e
+  pontuação AIM de 6,6 em 10. Os erros de contraste concentram-se na
+  palavra "transformação", do título da tela inicial, e nos 15 botões
+  numéricos das três escalas do registro do dia (check-in). Os
+  alertas referem-se a 3 rótulos de formulário órfãos nas escalas do
+  registro do dia e a 1 texto alternativo longo.
 
 Os testes externos — medição de desempenho e acessibilidade e
 validação de marcação — foram incorporados à rotina diária de
-revisão da aplicação. A automação de testes de navegador em
+revisão da aplicação. As medições de 17/12/2026 do PageSpeed
+Insights, do validador W3C e do WAVE constituem a linha de base
+para comparação nas revisões seguintes: registram-se apenas
+mudanças relevantes, como queda de nota, erro novo ou erro
+anteriormente apontado e corrigido. A automação de testes de navegador em
 integração contínua (GitHub Actions com Playwright) foi avaliada e
 registrada como etapa futura, a ser considerada quando o conteúdo
 dos módulos estiver consolidado e a frequência de alterações a
@@ -298,10 +308,12 @@ constitua validação clínica do conteúdo.
 Permanecem registradas, sem decisão, as seguintes pendências de
 qualidade: o uso de fontes externas, em tensão entre tipografia,
 privacidade e velocidade; o peso da imagem principal; o contraste
-nos três pontos apontados; a inclusão de metadescrição; a correção
-dos erros de rotulagem de acessibilidade; e os achados da avaliação
-heurística acima, a serem priorizados em deliberação do projeto e
-confrontados com o teste com cinco pessoas usuárias.
+nos três pontos apontados; o contraste dos botões numéricos das
+escalas do registro do dia e a associação dos respectivos rótulos de
+formulário aos campos correspondentes; a inclusão de metadescrição;
+a correção dos erros de rotulagem de acessibilidade; e os achados da
+avaliação heurística acima, a serem priorizados em deliberação do
+projeto e confrontados com o teste com cinco pessoas usuárias.
 
 ## Histórico de versões
 
@@ -407,3 +419,10 @@ confrontados com o teste com cinco pessoas usuárias.
   qualidade", com achados classificados por severidade e teste com
   cinco pessoas do público-alvo registrado como etapa humana
   planejada; nenhuma alteração da aplicação decorreu do registro.
+- **17/12/2026:** medição de acessibilidade pelo WAVE (WebAIM) sobre
+  o endereço público, registrada na seção "Verificação de
+  qualidade" como linha de base da rotina diária, junto às medições
+  do PageSpeed Insights e do validador W3C: 0 erros, 16 erros de
+  contraste, 4 alertas e pontuação AIM de 6,6 em 10, com pendências
+  de contraste das escalas do registro do dia e de associação dos
+  respectivos rótulos, sem decisão.
