@@ -509,3 +509,12 @@ substituí-los por marcas de caminho e frases de reconhecimento.
   Reflexão, Enfrente, Contemple, Celebre). Estrutura, identificadores
   e progresso salvo preservados; conteúdo de todos os módulos segue
   em construção, aguardando consolidação clínica.
+- **18/12/2026:** suspensão da sugestão automática de módulo a
+  partir do registro do dia (check-in de energia, tensão e sono),
+  após a redefinição dos assuntos dos módulos-letra: o roteamento
+  anterior ficou desencontrado dos novos títulos e descrições. As
+  escalas permanecem como registro do dia, salvo apenas no
+  aparelho e válido para o dia; o destino final do instrumento —
+  registro, reorientação das escalas ou aposentadoria — aguarda
+  deliberação com a autoria clínica, junto da consolidação do
+  conteúdo dos módulos.

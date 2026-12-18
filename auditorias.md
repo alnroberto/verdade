@@ -446,6 +446,15 @@ Sem decisão, aguardando deliberação do projeto:
   sugestões que tocam linguagem e conteúdo aguardam deliberação
   com a autoria clínica.
 
+- Destino final do registro do dia (check-in de energia, tensão e
+  sono): a sugestão automática de módulo foi suspensa em
+  18/12/2026, após a redefinição dos assuntos dos módulos-letra,
+  por desencontro entre o roteamento anterior e os novos títulos.
+  As escalas seguem como registro do dia; manter como registro,
+  reorientar as escalas para a jornada ou aposentar o instrumento
+  é decisão a deliberar com a autoria clínica, junto da
+  consolidação do conteúdo.
+
 ## Histórico deste documento
 
 - **17/12/2026:** criação do documento consolidado de auditorias,
@@ -458,3 +467,8 @@ Sem decisão, aguardando deliberação do projeto:
   registradas sem implementação; tensões principais em métricas de
   desempenho, ajuda e contato pouco periféricos e peso tecnológico
   acima do necessário.
+- **18/12/2026:** suspensão da sugestão automática de módulo a
+  partir do registro do dia, após a redefinição dos assuntos dos
+  módulos-letra; escalas mantidas como registro e destino final do
+  instrumento registrado como pendência de deliberação com a
+  autoria clínica.

@@ -23,8 +23,7 @@ Atualizado em 18/12/2026.
 ## Jornada
 
 - ✓ Seis etapas: Reconhecer · Nomear · Compreender · Regular · Agir · Sustentar
-- ✓ Check-in de hoje: energia · tensão · sono
-- ✓ Sugestão de por onde começar
+- ✓ Check-in de hoje, como registro do dia: energia · tensão · sono
 - ✓ Progresso e "Continuar de onde parei"
 - ✓ Selos de constância
 

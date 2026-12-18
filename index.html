@@ -144,11 +144,6 @@
   .scale button[aria-pressed="true"]{background:var(--teal); border-color:var(--teal); color:#fff}
   @media (prefers-color-scheme: dark){ .scale button[aria-pressed="true"]{color:#0b1d21} }
   .scale-ends{display:flex; justify-content:space-between; color:var(--muted); font-size:.78rem}
-  .suggestion{
-    display:none; margin-top:6px; background:var(--surface2); border-radius:14px; padding:16px;
-  }
-  .suggestion.show{display:block}
-  .suggestion strong{color:var(--teal)}
 
   /* progress */
   .progress-num{font-family:"Lora",serif; font-size:2.4rem; font-weight:700; color:var(--teal); line-height:1}
@@ -365,10 +360,8 @@
     <div class="grid grid-2" style="margin-top:26px">
       <div class="card checkin">
         <h3>Check-in de hoje</h3>
-        <p class="sub">Trinta segundos de honestidade. A partir daqui, sugerimos por onde começar.</p>
+        <p class="sub">Trinta segundos de honestidade. Um registro de como você chega hoje — sem diagnóstico, só para você se perceber.</p>
         <div id="checkinScales"></div>
-        <button class="btn btn-amber" id="checkinBtn" disabled>Ver minha sugestão</button>
-        <div class="suggestion" id="suggestion" role="status"></div>
       </div>
 
       <div class="card">
@@ -953,8 +946,6 @@ function apagarDados(){
   MODULES = JSON.parse(JSON.stringify(MODULOS_OFICIAIS));
   estruturaImportada = false; ultimoSalvamento = null;
   renderCheckin(); atualizarTudo();
-  $("#suggestion").classList.remove("show");
-  $("#checkinBtn").disabled = true;
   mostrar("inicio");
   toast("Dados apagados deste aparelho. Jornada zerada.");
 }
@@ -1031,31 +1022,9 @@ function renderCheckin(){
       state.checkinData = hojeISO();
       salvar();
       renderCheckin();
-      $("#checkinBtn").disabled = CHECKIN.some(function(c){ return !state.checkin[c.id]; });
     });
   });
 }
-$("#checkinBtn").addEventListener("click", function(){
-  var c = state.checkin, alvo, texto;
-  if (c.tensao >= 4) {
-    alvo = "respirar";
-    texto = "Sua tensão está alta agora. Antes de qualquer análise, vale baixar a ativação do corpo: comece pela respiração 4–4–6, no módulo <strong>Duvide dos pensamentos solidificados</strong>.";
-  } else if (c.sono <= 2 || c.energia <= 2) {
-    alvo = "corpo";
-    texto = "Energia e sono pedem atenção. O módulo <strong>Revoluções se iniciam com humildes começos</strong> ajuda a olhar para a base antes de cobrar mais de si.";
-  } else if (c.tensao === 3) {
-    alvo = "sinais";
-    texto = "Há sinais para observar, sem alarme. <strong>Você deseja mudar?</strong> ajuda a mapear o que o corpo já está avisando.";
-  } else {
-    alvo = "sentido";
-    texto = "Você parece num bom momento para olhar mais fundo. <strong>Desenvolva suas habilidades</strong> combina com dias assim.";
-  }
-  var box = $("#suggestion");
-  box.innerHTML = "<p>" + texto + '</p><p class="muted small" style="margin:8px 0 12px">Isto é uma sugestão de por onde começar — não é diagnóstico.</p>' +
-    '<button class="btn btn-primary" id="suggestionGo">Abrir o módulo</button>';
-  box.classList.add("show");
-  document.getElementById("suggestionGo").addEventListener("click", function(){ abrirModulo(alvo); });
-});
 
 /* ================= jornada ================= */
 function renderJornada(){
@@ -1413,7 +1382,6 @@ $("#btnEraseYes").addEventListener("click", function(){
 /* ================= início ================= */
 carregar();
 renderCheckin();
-if (CHECKIN.every(function(c){ return state.checkin[c.id]; })) $("#checkinBtn").disabled = false;
 atualizarTudo();
 if (totalConcluidas() > 0)
   toast("Bem-vindo de volta. Seu progresso foi retomado neste aparelho.");
