@@ -190,7 +190,10 @@ deliberação do projeto.
 
 A verificação de qualidade da aplicação combina auditoria externa de
 código, testes automatizados internos e ferramentas públicas de
-medição, em rotina diária de revisão.
+medição, em rotina diária de revisão. O registro consolidado de
+todas as auditorias — método, achados, correções aplicadas e
+pendências — consta do documento `auditorias.md`, neste
+repositório.
 
 O método adotado para correções decorrentes de auditoria externa é o
 seguinte: cada apontamento é conferido item a item contra o código
@@ -426,3 +429,8 @@ projeto e confrontados com o teste com cinco pessoas usuárias.
   contraste, 4 alertas e pontuação AIM de 6,6 em 10, com pendências
   de contraste das escalas do registro do dia e de associação dos
   respectivos rótulos, sem decisão.
+- **17/12/2026:** criação do documento consolidado de auditorias
+  (`auditorias.md`), reunindo auditoria de segurança, auditoria
+  externa de código, medições externas, avaliação heurística e
+  rotina diária de revisão; mapa atômico (`fluxo-geral.md`) acrescido
+  da seção de verificação, com o que roda na rotina.

@@ -69,6 +69,14 @@ Atualizado em 17/12/2026.
 - ✓ SAMU 192 discável por toque
 - ✓ Rodapé com CVV 188 discável
 
+## Verificação
+
+- ✓ Revisão diária: completude · estado · segurança e governança
+- ✓ Testes externos diários: W3C · PageSpeed · WAVE
+- ✓ Auditoria de segurança do código e da importação
+- ✓ Heurísticas de usabilidade de Nielsen
+- ✓ Registro consolidado em auditorias.md
+
 ## Dados no aparelho
 
 - ✓ Progresso salvo só no aparelho, sem conta e sem coleta
