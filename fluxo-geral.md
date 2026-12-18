@@ -1,7 +1,8 @@
 # Terapia Verdade
 
 Foto atômica da versão atual da aplicação, em árvore Markdown (Markmap).
-Legenda: ✓ funcional · (em construção) estrutura sem conteúdo firme.
+Legenda: ✓ funcional · (em construção) conteúdo em elaboração.
+Nos módulos, a estrutura é funcional e o conteúdo está em construção.
 Editar: colar a árvore alterada ou pedir ajustes no canal do projeto.
 Atualizado em 17/12/2026.
 
@@ -11,9 +12,12 @@ Atualizado em 17/12/2026.
 - ✓ Resumo Existencial-Humanista
 - ✓ Dimensões: Existencial · Humanista · Crescimento
 - ✓ "Saiba mais" com texto integral
+- ✓ Ilustração principal
 - ✓ Botão "Começar a Jornada — Módulos"
 - ✓ Botão "Temas da hipermodernidade"
 - ✓ Navegação: Início · Jornada · Módulos · Temas · Quem somos · Cuidado
+- ✓ Barra inferior de navegação no celular
+- ✓ Tema claro e escuro, conforme o aparelho
 - ✓ Sem instalação, sem cadastro
 
 ## Jornada
@@ -26,16 +30,21 @@ Atualizado em 17/12/2026.
 
 ## Módulos V·E·R·D·A·D·E
 
+- ✓ Estrutura funcional; conteúdo em construção
+- ✓ Aviso de primeira versão na tela de módulos
+- ✓ Filtros por etapa
 - ✓ Passos curtos: Conteúdo · Reflexão · Exercício · Check-in
+- ✓ Reflexão escrita em cada módulo
+- ✓ Respiração guiada 4–4–6 no módulo D — Regular
 - ✓ Pontuação dentro de cada módulo, sem placar global
 - ✓ Autoavaliação de percepção ao concluir (1 a 5)
 - ✓ Faixa de letras preenchida conforme conclusão
-- ✓ V — Reconhecer os sinais
-- ✓ E — Nomear o que sinto
-- ✓ R — Corpo, sono e energia
-- ✓ D — Regular a ativação
-- ✓ A — Limites e comunicação
-- ✓ D — Valores, sentido e próximos passos
+- (em construção) V — Reconhecer os sinais
+- (em construção) E — Nomear o que sinto
+- (em construção) R — Corpo, sono e energia
+- (em construção) D — Regular a ativação
+- (em construção) A — Limites e comunicação
+- (em construção) D — Valores, sentido e próximos passos
 - (em construção) E — sétimo módulo, sem título definido
 
 ## Temas da hipermodernidade
@@ -58,10 +67,12 @@ Atualizado em 17/12/2026.
 - ✓ Sinais para buscar ajuda profissional
 - ✓ CVV 188 discável por toque
 - ✓ SAMU 192 discável por toque
+- ✓ Rodapé com CVV 188 discável
 
 ## Dados no aparelho
 
 - ✓ Progresso salvo só no aparelho, sem conta e sem coleta
+- ✓ Indicação de salvamento com horário
 - ✓ Reflexões, autoavaliações e check-in salvos localmente
 - ✓ Apagar dados salvos, com confirmação em duas etapas
 - ✓ Exportar e importar cópia do progresso, com validação

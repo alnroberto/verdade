@@ -258,3 +258,4 @@ deliberação do projeto.
   reescrito como foto atômica da versão atual da aplicação — árvore
   enxuta, só com o essencial do que existe, sem itens planejados nem
   frente de trabalho.
+- **17/12/2026:** revisão da foto atômica (`fluxo-geral.md`): recolocados itens essenciais da versão atual omitidos no enxugamento e registrada a distinção entre estrutura funcional e conteúdo dos módulos V·E·R·D·A·D·E em construção, aguardando consolidação e revisão clínica.
