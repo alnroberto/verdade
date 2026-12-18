@@ -132,21 +132,28 @@ coleta dados centrais, qualquer que seja o modelo adotado.
 - **Camada gratuita:** apresentação institucional, módulos iniciais e
   temas introdutórios, voltados à formação de confiança e ao alcance
   público. É a porta de entrada do projeto e permanece sem cadastro.
-- **Serviços remunerados:** atendimento terapêutico individual, de
-  casal e familiar, e palestras, treinamentos e eventos destinados a
-  organizações. Dispensam nova estrutura tecnológica na aplicação;
-  pagamento, quando houver, é processado externamente a ela.
+- **Frentes de remuneração:** o projeto caminha para três frentes —
+  (1) venda de materiais de apoio e de aprofundamento, ofertados
+  fora da aplicação como camada intermediária; (2) consultas, com
+  atendimento terapêutico individual, de casal e familiar; e
+  (3) palestras e mentorias, incluindo treinamentos e eventos
+  destinados a organizações, com potencial de atuação também junto
+  a igrejas, incluindo cursos de liderança pastoral. As três frentes
+  dispensam nova estrutura tecnológica na aplicação; agendamento e
+  pagamento, quando houver, são processados externamente a ela.
 - **Conteúdo remunerado na aplicação:** temas mensais ou módulos
   avançados mediante assinatura exigiriam autenticação de pessoas
   usuárias e pagamento recorrente, incompatíveis com a hospedagem
   estática atual e condicionados às exigências de proteção de dados
-  da seção 5. Como alternativa intermediária, considera-se área de
-  membros em plataforma externa, mantida a aplicação gratuita como
-  vitrine do projeto.
-- **Sequência prevista:** a remuneração inicial decorre dos serviços;
-  a assinatura de conteúdo somente é considerada após a consolidação
-  dos textos dos módulos e a formação de audiência. O modelo final
-  permanece a ser definido em deliberação do projeto.
+  da seção 5. Como alternativa intermediária, considera-se a oferta
+  de materiais e de conteúdo remunerado em área de membros em
+  plataforma externa, mantida a aplicação gratuita como vitrine do
+  projeto.
+- **Sequência prevista:** a remuneração inicial decorre das três
+  frentes; a assinatura de conteúdo dentro da aplicação somente é
+  considerada após a consolidação dos textos dos módulos e a
+  formação de audiência. Valores, formatos e prazos de cada frente
+  permanecem a ser definidos em deliberação do projeto.
 
 O agendamento de atendimento profissional não está implementado e
 nenhum canal de agenda ou formulário de contato consta da aplicação.
@@ -225,3 +232,11 @@ não duplica a lista de pendências.
   registradas como pendentes; estado atual atualizado para as sete
   etapas espelhadas e para o registro do dia sem sugestão automática;
   pendências remetidas à fonte única em `auditorias.md`.
+- **18/12/2026:** definição das três frentes de remuneração na seção
+  de sustentabilidade e agendamento: venda de materiais fora da
+  aplicação, como camada intermediária; consultas com agendamento e
+  pagamento externos; e palestras e mentorias, com potencial de
+  atuação junto a igrejas, incluindo cursos de liderança pastoral.
+  Mantidas as condições de autenticação, pagamento recorrente e
+  proteção de dados para eventual conteúdo remunerado dentro da
+  aplicação.

@@ -222,27 +222,34 @@ A camada gratuita constitui a porta de entrada do projeto:
 apresentação institucional, módulos iniciais e temas introdutórios,
 voltados à formação de confiança e ao alcance público.
 
-Os serviços remunerados dispensam nova estrutura tecnológica:
-atendimento terapêutico individual, de casal e familiar, com
-agendamento incorporado à aplicação e pagamento processado
-externamente a ela; e palestras, treinamentos e eventos destinados a
-organizações.
+A remuneração do projeto caminha para três frentes:
+
+1. **Venda de materiais** — materiais de apoio e de aprofundamento
+   vinculados aos módulos e aos temas, ofertados fora da aplicação,
+   como camada intermediária, sem exigir autenticação nem coleta
+   central de dados na aplicação gratuita.
+2. **Consultas** — atendimento terapêutico individual, de casal e
+   familiar, com agendamento e pagamento processados externamente à
+   aplicação, dispensando nova estrutura tecnológica nela.
+3. **Palestras e mentorias** — palestras, treinamentos, mentorias e
+   eventos destinados a organizações, com potencial de atuação
+   também junto a igrejas, incluindo cursos de liderança pastoral.
 
 O conteúdo remunerado dentro da própria aplicação — temas mensais ou
 módulos avançados mediante assinatura — exigiria autenticação de
 pessoas usuárias e pagamento recorrente, recursos incompatíveis com a
 hospedagem estática atual e condicionados às exigências de proteção de
 dados já registradas neste documento. Como alternativa intermediária,
-considera-se a oferta de conteúdo remunerado em área de membros de
-plataforma externa, mantida a aplicação gratuita como vitrine do
-projeto.
+considera-se a oferta de materiais e de conteúdo remunerado em área
+de membros de plataforma externa, mantida a aplicação gratuita como
+vitrine do projeto.
 
-A sequência prevista é a seguinte: a remuneração inicial decorre dos
-serviços — atendimento terapêutico e palestras ou treinamentos —, ao
-passo que a assinatura de conteúdo somente é considerada após a
-consolidação dos textos dos módulos e a formação de audiência. O
-modelo final de sustentabilidade permanece a ser definido em
-deliberação do projeto.
+A sequência prevista é a seguinte: a remuneração inicial decorre das
+três frentes acima — materiais, consultas e palestras ou mentorias
+—, ao passo que a assinatura de conteúdo dentro da aplicação somente
+é considerada após a consolidação dos textos dos módulos e a
+formação de audiência. Valores, formatos e prazos de cada frente
+permanecem a ser definidos em deliberação do projeto.
 
 ## Verificação de qualidade
 
@@ -590,3 +597,12 @@ das pendências do projeto.
   remoção da aba separada e dos filtros por etapa, redundantes com
   a lista única ordenada pelas letras. Identificadores dos módulos,
   progresso salvo e retomada do percurso preservados.
+- **18/12/2026:** definição das três frentes de remuneração do
+  projeto na seção de sustentabilidade: venda de materiais fora da
+  aplicação, como camada intermediária; consultas com agendamento e
+  pagamento externos; e palestras e mentorias, com potencial de
+  atuação junto a igrejas, incluindo cursos de liderança pastoral.
+  Mantidas as ressalvas de que conteúdo remunerado dentro da
+  aplicação exige autenticação, pagamento recorrente e etapa prévia
+  de proteção de dados; valores, formatos e prazos a definir em
+  deliberação do projeto.
