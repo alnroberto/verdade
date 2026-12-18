@@ -186,6 +186,55 @@ consolidação dos textos dos módulos e a formação de audiência. O
 modelo final de sustentabilidade permanece a ser definido em
 deliberação do projeto.
 
+## Verificação de qualidade
+
+A verificação de qualidade da aplicação combina auditoria externa de
+código, testes automatizados internos e ferramentas públicas de
+medição, em rotina diária de revisão.
+
+O método adotado para correções decorrentes de auditoria externa é o
+seguinte: cada apontamento é conferido item a item contra o código
+vigente antes de qualquer aplicação, de modo a descartar itens já
+resolvidos ou decorrentes de leitura imprecisa do arquivo; as
+correções confirmadas são aplicadas em lotes pequenos, cada lote com
+teste próprio e registro de versão independente, o que torna cada
+lote reversível sem prejuízo dos demais. Em 17/12/2026, foram
+aplicados três lotes: correções visuais e de texto; correções de
+comportamento; e correção de governança do conteúdo, pela qual a
+restauração da cópia de segurança importa somente o progresso — o
+conteúdo clínico nunca é substituído por importação.
+
+As medições externas mais recentes, realizadas em 17/12/2026 sobre o
+endereço público, são as seguintes:
+
+- **PageSpeed Insights:** em telefone celular, Desempenho 68,
+  Acessibilidade 96, Práticas recomendadas 100 e SEO 91; em
+  computador, Desempenho 96, Acessibilidade 96, Práticas recomendadas
+  100 e SEO 91. O maior conteúdo visível (LCP) em celular foi medido
+  em 5,6 segundos, com peso total de rede de 653 KiB. As fontes
+  externas bloqueiam a renderização inicial, com custo estimado de
+  aproximadamente 700 milissegundos em celular. Foram apontados,
+  ainda, contraste insuficiente em três pontos da interface e
+  ausência de metadescrição do documento.
+- **Validador W3C (Nu Html Checker):** 2 erros, 2 avisos e 4
+  mensagens informativas. Os erros referem-se a rótulos de
+  acessibilidade (`aria-label`) em elementos sem papel (`role`)
+  correspondente; os avisos, a seções sem título (`heading`).
+
+Os testes externos — medição de desempenho e acessibilidade e
+validação de marcação — foram incorporados à rotina diária de
+revisão da aplicação. A automação de testes de navegador em
+integração contínua (GitHub Actions com Playwright) foi avaliada e
+registrada como etapa futura, a ser considerada quando o conteúdo
+dos módulos estiver consolidado e a frequência de alterações a
+justificar.
+
+Permanecem registradas, sem decisão, as seguintes pendências de
+qualidade: o uso de fontes externas, em tensão entre tipografia,
+privacidade e velocidade; o peso da imagem principal; o contraste
+nos três pontos apontados; a inclusão de metadescrição; e a correção
+dos erros de rotulagem de acessibilidade.
+
 ## Histórico de versões
 
 - **11/12/2026:** primeira versão funcional da aplicação, com módulos
@@ -279,3 +328,9 @@ deliberação do projeto.
   aparelho passou a ser ignorada no carregamento — o conteúdo exibido
   é sempre o oficial da aplicação. Arquivos em formato antigo, sem
   assinatura, são recusados.
+- **17/12/2026:** medições externas de qualidade sobre o endereço
+  público — PageSpeed Insights e validador W3C — registradas na seção
+  "Verificação de qualidade", com incorporação dos testes externos à
+  rotina diária de revisão e registro das pendências de fontes
+  externas, peso da imagem principal, contraste, metadescrição e
+  rotulagem de acessibilidade, sem decisão.
