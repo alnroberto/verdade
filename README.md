@@ -38,6 +38,12 @@ relações facilitadoras. A síntese conceitual do projeto é formulada nos
 seguintes termos: "Do autoconhecimento à transformação: tornando-se
 pessoa, construindo relações e desenvolvendo possibilidades."
 
+As fontes bibliográficas de embasamento técnico estão registradas em
+[`referencias/README.md`](referencias/README.md), em formato ABNT,
+com identificador persistente oficial e indicação de acesso aberto
+quando a própria publicação o disponibiliza; textos completos
+protegidos não são redistribuídos neste repositório.
+
 Registram-se, ainda, como referenciais institucionais:
 
 - **Missão:** promover desenvolvimento humano e saúde psicológica.
@@ -518,3 +524,10 @@ substituí-los por marcas de caminho e frases de reconhecimento.
   registro, reorientação das escalas ou aposentadoria — aguarda
   deliberação com a autoria clínica, junto da consolidação do
   conteúdo dos módulos.
+- **18/12/2026:** criação da pasta `referencias/`, com registro
+  bibliográfico impessoal das fontes de embasamento técnico da
+  linha Existencial-Humanista — Kierkegaard, Rogers e a articulação
+  entre as tradições existencial e humanista — em formato ABNT,
+  com identificador persistente oficial e indicação de acesso
+  aberto legal quando a própria publicação o disponibiliza; textos
+  completos protegidos não são redistribuídos no repositório.
