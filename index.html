@@ -927,25 +927,7 @@ function carregar(){
   try {
     var dados = JSON.parse(bruto);
     if (!dados || dados.app !== "VERDADE") { atualizarStatusSalvamento(); return; }
-    var est = dados.estrutura || {};
-    if (est.importada && Array.isArray(est.modulos)) {
-      MODULES = sanitizarModulos(est.modulos);
-      estruturaImportada = true;
-    } else {
-      if (est.telasExtras) Object.keys(est.telasExtras).forEach(function(id){
-        var m = acharModulo(id);
-        if (m && Array.isArray(est.telasExtras[id])) {
-          sanitizarModulos([{ titulo: m.titulo, telas: est.telasExtras[id] }])[0].telas.forEach(function(t){
-            t.extra = true; m.telas.push(t);
-          });
-        }
-      });
-      if (Array.isArray(est.modulosExtras) && est.modulosExtras.length) {
-        sanitizarModulos(est.modulosExtras).forEach(function(m){
-          if (!acharModulo(m.id)) MODULES.push(m);
-        });
-      }
-    }
+    /* o conteúdo é sempre o oficial do código: estrutura salva antiga é ignorada */
     var pr = dados.progresso || {};
     state.concluidas = (pr.concluidas && typeof pr.concluidas === "object") ? pr.concluidas : {};
     state.reflexoes = (pr.reflexoes && typeof pr.reflexoes === "object") ? pr.reflexoes : {};
@@ -1381,14 +1363,10 @@ $("#restoreFile").addEventListener("change", function(ev){
   leitor.onload = function(){
     try {
       var dados = JSON.parse(String(leitor.result));
-      /* formato atual de cópia traz assinatura própria; lista pura é o formato antigo de estrutura */
-      if (!Array.isArray(dados) && (!dados || dados.app !== "VERDADE" || dados.tipo !== "backup"))
+      /* só o progresso é importado; o conteúdo clínico é sempre o oficial do código */
+      if (!dados || Array.isArray(dados) || dados.app !== "VERDADE" || dados.tipo !== "backup")
         throw new Error("assinatura");
-      var listaModulos = Array.isArray(dados) ? dados : dados.modulos;
-      var limpos = sanitizarModulos(listaModulos);
-      MODULES = limpos;
-      estruturaImportada = true;
-      var pr = (!Array.isArray(dados) && dados.progresso) ? dados.progresso : null;
+      var pr = dados.progresso || null;
       if (pr) {
         var objeto = function(v){ return (v && typeof v === "object" && !Array.isArray(v)) ? v : {}; };
         state.concluidas = objeto(pr.concluidas);

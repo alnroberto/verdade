@@ -272,3 +272,10 @@ deliberação do projeto.
   de respiração ao sair da tela do passo, percentual de progresso
   restrito aos passos da jornada e atualização do indicador de
   salvamento também diante de dado local inválido.
+- **17/12/2026:** terceiro lote de correções da auditoria externa de
+  código, de governança do conteúdo: a restauração da cópia de
+  segurança passou a importar somente o progresso, sem substituir os
+  textos dos módulos, e estrutura de módulos eventualmente salva no
+  aparelho passou a ser ignorada no carregamento — o conteúdo exibido
+  é sempre o oficial da aplicação. Arquivos em formato antigo, sem
+  assinatura, são recusados.
