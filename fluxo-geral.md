@@ -4,7 +4,7 @@ Foto atômica da versão atual da aplicação, em árvore Markdown (Markmap).
 Legenda: ✓ funcional · (em construção) conteúdo em elaboração.
 Nos módulos, a estrutura é funcional e o conteúdo está em construção.
 Fonte única do aplicativo: `index.html`, neste repositório.
-Atualizado em 18/12/2026.
+Atualizado em 19/12/2026.
 
 ## Início
 

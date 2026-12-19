@@ -288,36 +288,42 @@ comportamento; e correção de governança do conteúdo, pela qual a
 restauração da cópia de segurança importa somente o progresso — o
 conteúdo clínico nunca é substituído por importação.
 
-As medições externas mais recentes, realizadas em 17/12/2026 sobre o
+As medições externas mais recentes, realizadas em 19/12/2026 sobre o
 endereço público, são as seguintes:
 
-- **PageSpeed Insights:** em telefone celular, Desempenho 68,
-  Acessibilidade 96, Práticas recomendadas 100 e SEO 91; em
-  computador, Desempenho 96, Acessibilidade 96, Práticas recomendadas
-  100 e SEO 91. O maior conteúdo visível (LCP) em celular foi medido
-  em 5,6 segundos, com peso total de rede de 653 KiB. As fontes
-  externas bloqueiam a renderização inicial, com custo estimado de
-  aproximadamente 700 milissegundos em celular. Foram apontados,
-  ainda, contraste insuficiente em três pontos da interface e
-  ausência de metadescrição do documento.
-- **Validador W3C (Nu Html Checker):** 2 erros, 2 avisos e 4
-  mensagens informativas. Os erros referem-se a rótulos de
-  acessibilidade (`aria-label`) em elementos sem papel (`role`)
-  correspondente; os avisos, a seções sem título (`heading`).
-- **WAVE (WebAIM):** 0 erros, 16 erros de contraste, 4 alertas e
-  pontuação AIM de 6,6 em 10. Os erros de contraste concentram-se na
-  palavra "transformação", do título da tela inicial, e nos 15 botões
-  numéricos das três escalas do registro do dia (check-in). Os
-  alertas referem-se a 3 rótulos de formulário órfãos nas escalas do
-  registro do dia e a 1 texto alternativo longo.
+- **PageSpeed Insights:** em telefone celular, Desempenho 90,
+  Acessibilidade 100, Práticas recomendadas 100 e SEO 100; em
+  computador, Desempenho 100, Acessibilidade 100, Práticas
+  recomendadas 100 e SEO 100. O maior conteúdo visível (LCP) em
+  celular foi medido em 3,4 segundos, com peso total de rede de
+  212 KiB. As fontes externas seguem bloqueando a renderização
+  inicial, com custo estimado de aproximadamente 730 milissegundos
+  em celular. Nenhuma auditoria de acessibilidade, práticas
+  recomendadas ou SEO foi reprovada: contraste e metadescrição,
+  apontados na linha de base de 17/12/2026, não constam mais.
+- **Validador W3C (Nu Html Checker):** 0 erros e 2 avisos. Os erros
+  de rótulos de acessibilidade (`aria-label`) em elementos sem papel
+  (`role`) correspondente, apontados em 17/12/2026, não constam
+  mais; os avisos referem-se às seções de detalhe de módulo e de
+  leitura de passos, cujos títulos são inseridos durante o uso.
+- **WAVE (WebAIM):** 0 erros, 0 erros de contraste, 2 alertas e
+  pontuação AIM de 10 em 10. Os 16 erros de contraste e os 3 rótulos
+  de formulário órfãos das escalas do registro do dia, apontados em
+  17/12/2026, não constam mais; os alertas restantes referem-se a
+  1 texto alternativo longo, na ilustração principal, e a 1 ligação
+  redundante em elemento visualmente oculto.
 
 Os testes externos — medição de desempenho e acessibilidade e
 validação de marcação — foram incorporados à rotina diária de
 revisão da aplicação. As medições de 17/12/2026 do PageSpeed
-Insights, do validador W3C e do WAVE constituem a linha de base
-para comparação nas revisões seguintes: registram-se apenas
-mudanças relevantes, como queda de nota, erro novo ou erro
-anteriormente apontado e corrigido. A automação de testes de navegador em
+Insights (celular 68/96/100/91, computador 96/96/100/91, LCP em
+celular de 5,6 segundos e peso de rede de 653 KiB), do validador W3C
+(2 erros, 2 avisos e 4 mensagens informativas) e do WAVE (0 erros,
+16 erros de contraste, 4 alertas e pontuação AIM de 6,6 em 10)
+constituem a linha de base original, superada nas medições de
+19/12/2026 acima, que passam a ser a referência de comparação nas
+revisões seguintes: registram-se apenas mudanças relevantes, como
+queda de nota, erro novo ou erro anteriormente apontado e corrigido. A automação de testes de navegador em
 integração contínua (GitHub Actions com Playwright) foi avaliada e
 registrada como etapa futura, a ser considerada quando o conteúdo
 dos módulos estiver consolidado e a frequência de alterações a
@@ -606,3 +612,22 @@ das pendências do projeto.
   aplicação exige autenticação, pagamento recorrente e etapa prévia
   de proteção de dados; valores, formatos e prazos a definir em
   deliberação do projeto.
+- **19/12/2026:** revisão diária nos três ciclos — completude do mapa
+  atômico, estado correto e segurança e governança —, com testes
+  internos aprovados (13 de 13) e duas correções de consistência: a
+  grade da barra inferior de navegação do celular, que mantinha seis
+  colunas para as cinco abas vigentes desde a unificação das telas
+  de jornada e de módulos, passou a cinco colunas; e as barras de
+  fechamento dos elementos vazios do cabeçalho do documento foram
+  removidas. Medições externas do mesmo dia sobre o endereço público
+  registraram PageSpeed Insights em celular 90/100/100/100 e em
+  computador 100/100/100/100, com LCP em celular de 3,4 segundos e
+  peso total de rede de 212 KiB; validador W3C com 0 erros e
+  2 avisos; e WAVE com 0 erros, 0 erros de contraste, 2 alertas e
+  pontuação AIM de 10 em 10 — superando a linha de base de
+  17/12/2026, que passa a ter as medições de 19/12/2026 como
+  referência de comparação. Pendências correspondentes a contraste,
+  associação de rótulos das escalas do registro do dia,
+  metadescrição, erros de rotulagem de acessibilidade e peso da
+  imagem principal foram retiradas da lista consolidada em
+  `auditorias.md` por constarem resolvidas na medição.

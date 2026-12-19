@@ -174,6 +174,46 @@ Pendências registradas, sem decisão: contraste dos botões numéricos
 das escalas e associação dos respectivos rótulos de formulário aos
 campos correspondentes.
 
+## Medições externas — 19/12/2026
+
+Medições públicas sobre o endereço da aplicação, na revisão diária,
+comparadas à linha de base de 17/12/2026 registrada acima.
+
+- **PageSpeed Insights:** telefone celular com Desempenho 90,
+  Acessibilidade 100, Práticas recomendadas 100 e SEO 100 (linha de
+  base: 68/96/100/91); computador com 100 nas quatro categorias
+  (linha de base: 96/96/100/91). Maior conteúdo visível (LCP) em
+  celular de 3,4 segundos (linha de base: 5,6 segundos) e peso total
+  de rede de 212 KiB (linha de base: 653 KiB). Nenhuma auditoria de
+  acessibilidade, práticas recomendadas ou SEO reprovada. Persiste o
+  apontamento de fontes externas bloqueando a renderização inicial,
+  com custo estimado de aproximadamente 730 milissegundos em celular;
+  apontamentos menores de desempenho: minificação de JavaScript com
+  economia estimada de 5 KiB e 1 elemento com animação não composta.
+- **Validador W3C (Nu Html Checker):** 0 erros (linha de base:
+  2 erros de `aria-label` sem `role`, resolvidos), 2 avisos de seção
+  sem título — detalhe de módulo e leitura de passos, cujos títulos
+  são inseridos durante o uso — e 5 mensagens informativas sobre
+  barra de fechamento em elementos vazios do cabeçalho, removidas na
+  mesma revisão.
+- **WAVE (WebAIM):** 0 erros, 0 erros de contraste (linha de base:
+  16, resolvidos), 2 alertas (linha de base: 4) e pontuação AIM de
+  10 em 10 (linha de base: 6,6 em 10). Os rótulos de formulário
+  órfãos das escalas do registro do dia não constam mais; os alertas
+  restantes são 1 texto alternativo longo, na ilustração principal,
+  e 1 ligação redundante em elemento visualmente oculto.
+
+Com essas medições, constam resolvidas e foram retiradas das
+pendências consolidadas: contraste nos pontos apontados, associação
+dos rótulos das escalas do registro do dia, metadescrição do
+documento, erros de rotulagem de acessibilidade do validador W3C e
+peso da imagem principal embutida. As medições de 19/12/2026 passam
+a ser a referência de comparação das revisões seguintes. Na mesma
+revisão, a grade da barra inferior de navegação do celular foi
+corrigida de seis para cinco colunas, correspondentes às cinco abas
+vigentes, resíduo da unificação das telas de jornada e de módulos;
+testes internos aprovados (13 de 13).
+
 ## Usabilidade — heurísticas de Nielsen, 17/12/2026
 
 Avaliação heurística da experiência de uso com base nas dez
@@ -432,8 +472,9 @@ A verificação é contínua, em rotina diária à meia-noite:
    em `testes/` (`node testes/executar.mjs`, sem dependências
    externas) são executados a cada lote de correção.
 4. Testes externos: validador W3C, PageSpeed Insights e WAVE sobre o
-   endereço público, comparados à linha de base de 17/12/2026
-   registrada neste documento. Registram-se apenas mudanças
+   endereço público, comparados às medições mais recentes registradas
+   neste documento — referência atual: 19/12/2026, que superou a
+   linha de base original de 17/12/2026. Registram-se apenas mudanças
    relevantes; noite sem mudança não gera registro nem relatório.
 
 A automação de testes de navegador em integração contínua (GitHub
@@ -486,15 +527,11 @@ deliberação, salvo indicação diversa:
 ### Qualidade, interface e segurança
 
 - Fontes externas, em tensão entre tipografia, privacidade e
-  velocidade.
-- Peso da imagem principal embutida.
-- Contraste nos pontos apontados pelo PageSpeed Insights e pelo
-  WAVE, incluídos os botões numéricos das escalas do registro do
-  dia.
-- Associação dos rótulos de formulário das escalas aos campos
-  correspondentes.
-- Metadescrição do documento.
-- Erros de rotulagem de acessibilidade apontados pelo validador W3C.
+  velocidade, com bloqueio da renderização inicial medido em
+  aproximadamente 730 milissegundos em celular em 19/12/2026.
+- Alertas restantes do WAVE medidos em 19/12/2026: texto alternativo
+  longo da ilustração principal e ligação redundante em elemento
+  visualmente oculto.
 - Achados da avaliação heurística de usabilidade registrados neste
   documento, a priorizar e a confrontar com o teste com cinco
   pessoas do público-alvo, ainda não realizado.
@@ -615,3 +652,17 @@ deliberação, salvo indicação diversa:
   de distinção pouco evidente entre Jornada e Módulos fica
   definitivamente superado; permanece em aberto apenas o lugar do
   ciclo da verdade, nas pendências.
+- **19/12/2026:** medições externas da revisão diária registradas
+  neste documento — PageSpeed Insights em celular 90/100/100/100 e
+  em computador 100/100/100/100, LCP em celular de 3,4 segundos e
+  peso total de rede de 212 KiB; validador W3C com 0 erros e
+  2 avisos; WAVE com 0 erros, 0 erros de contraste, 2 alertas e
+  pontuação AIM de 10 em 10 —, superando a linha de base de
+  17/12/2026 e passando a ser a referência de comparação. Pendências
+  de contraste, associação de rótulos das escalas, metadescrição,
+  erros de rotulagem de acessibilidade e peso da imagem principal
+  retiradas das pendências consolidadas por constarem resolvidas;
+  correção da grade da barra inferior de navegação do celular, de
+  seis para cinco colunas, e remoção das barras de fechamento dos
+  elementos vazios do cabeçalho, com testes internos aprovados
+  (13 de 13).
